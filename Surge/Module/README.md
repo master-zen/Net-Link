@@ -4,7 +4,6 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 
 | Module | Version | Subscription |
 |---|---|---|
-| Adblock4limbo Ads Only | — | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/Adblock4limbo.sgmodule) |
 | Amap AD Blacklist | 1.1.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AmapADBlacklist.sgmodule) |
 | App Start Up AD Blacklist | 2.3.1 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
 | Bilibili AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/BilibiliADBlacklist.sgmodule) |
