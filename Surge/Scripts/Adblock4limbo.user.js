@@ -261,8 +261,6 @@ checkDOMLoaded();
 // 是否（默认）显示导航🧭按钮🔘
 // 如【不需要显示导航🧭按钮🔘】 可将 cookie 的值从 true 改为 false
 
-settingCookie('daohangMode_global', 'true', '400');
-console.log('是否（默认）显示导航🧭按钮🔘：' + getCookie_('daohangMode'))
 // 是否（默认）开启成人🔞网站保护模式
 // 如【不需要开启成人网站保护模式】 可将 cookie 的值从 true 改为 false
 settingCookie('adultMode', 'false', '400');
@@ -591,16 +589,6 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         }
                     }, 1000)
                 }, 100)
-                let cssText = "font-size: smaller !important; background: #2563eb !important; left: 0px; top: 110px; margin-right: 5px; margin-top: 5px;" + "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
-                setTimeout(() => {
-                    if (document.getElementById('download_pornhub') == null) {
-                        ele_dynamicAppend("div.ratingInfo, div.categoryRow.ratingDetails.sectionPadding", "href", "如何下载本视频？", cssText, "https://limbopro.com/archives/M3U8-Downloader.html", "download_pornhub", 2, "a")
-                        if (document.getElementById("download_pornhub")) {
-                            document.getElementById("download_pornhub").style = "display: inline !important;";
-                            document.getElementById("download_pornhub").target = "_blank !important;";
-                        }
-                    }
-                }, 3000)
                 pornhub_sidebar_ads();
             });
             break;
@@ -1042,7 +1030,6 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     ele_dynamicAppend("div.header-left > h6", "onclick", "", cssText, "", "copy", 15, "input");
                     ele_dynamicAppend("div.header-left > h6", "onclick", "复制M3U8文件地址", cssText, "", "jablex", 16, "button")
                     ele_dynamicAppend("div.header-left > h6", "onclick", "在线下载本视频", cssText, "", "onlinedl", 17, "button");
-                    ele_dynamicAppend("div.header-left > h6", "onclick", "如何下载本视频？", cssText, "window.open(\"https://limbopro.com/archives/M3U8-Downloader.html\", \"_blank\")", "how", 18, "button");
                     var regex = /[a-zA-Z]{3,5}\-\d{3,5}/i
                     var avCode = document.querySelectorAll('h4')[0].innerText.match(regex)[0]
                     //let avCode = window.location.pathname.replace('/videos/', '').replace('/', '')
@@ -1177,7 +1164,6 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         <h3>✅ 已复制M3U8文件地址</h3>
                         <p>1.点击下方按钮<span>跳转到在线解析网站 anyconv</>，<span>2.粘贴M3U8文件地址</>，3.然后点击<span>转换为MP4格式</>进行下载即可！<br><br>(P.S. 需要注意的是，使用在线解析下载长视频(大于128Mb)可能体验不佳或不如App，可查看更多下载方法选择合适的App下载长视频；点击页面上的非弹窗部分关闭本弹窗)</p>
                         <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">跳转到下载网站 anyconv</a><br>
-                        <a href="https://limbopro.com/archives/M3U8-Downloader.html" target="_blank">查看更多下载方法</a>
                         <!-- <br><button class="close-btn" onclick="closeModal()">关闭</button> --!>
                             `;
                         // 添加到页面
@@ -2341,14 +2327,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 }))
                 let cssText = "font-size: smaller !important; background: #2563eb !important; left: 0px; top: 110px; margin-right: 5px; margin-top: 5px;" + "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
                 if (ua_missav.indexOf(mobile_missav) === -1) {
-                    if (document.querySelector('div.mt-4') !== null && document.querySelector('div.mt-4').querySelector('h1') !== null && document.querySelector('#how') === null) {
+                    if (document.querySelector('div.mt-4') !== null && document.querySelector('div.mt-4').querySelector('h1') !== null && document.querySelector('#missavX') === null) {
                         ele_dynamicAppend("div.mt-4", "onclick", "离开页面视频继续播放", cssText, "", "missavX", 2, "button");
                         ele_dynamicAppend("div.mt-4", "onclick", "暂停", cssText, "", "missavP", 3, "button");
                         document.querySelector('div.mt-4').insertBefore(button_download, document.querySelector('div.mt-4').children[3])
-                        ele_dynamicAppend("div.mt-4", "href", "如何下载本视频？", cssText, "https://limbopro.com/archives/M3U8-Downloader.html", "how", 5, "a");
-                    }
-                    if (document.getElementById("how") !== null) {
-                        document.getElementById("how").target = "_blank";
                     }
                     // 添加监听器
                     if (document.getElementById("missavX")) {
@@ -2362,13 +2344,9 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     ele_dynamicAppend("div.mt-4", "onclick", "免广告播放", cssText, "video_Play()", "missavX", 0, "button");
                     ele_dynamicAppend("div.mt-4", "onclick", "进入全屏", cssText, "fullscreen()", "missavFullScreen", 2, "button");
                     ele_dynamicAppend("div.mt-4", "onclick", "暂停", cssText, "video_pause()", "missavPause", 1, "button");
-                    ele_dynamicAppend("div.mt-4", "href", "如何下载本视频？", cssText, "https://limbopro.com/archives/M3U8-Downloader.html", "how", 4, "a");
                     if (document.querySelector('div.mt-4') !== null) {
                         document.querySelector('div.mt-4').insertBefore(button_download, document.querySelector('div.mt-4').children[3])
                         // 添加监听器
-                    }
-                    if (document.getElementById("how") !== null) {
-                        document.getElementById("how").target = "_blank";
                     }
                     addListenerById("missavX", () => { video_Play() }, 1000);
                     addListenerById("missavFullScreen", () => { fullscreen() }, 1000);
@@ -2661,10 +2639,6 @@ function _91porny_dl() {
                 button_download.style = 'font-size:12px; padding:10px; position:static;right:0px;top:216px;border:0px; background:#3286cd;color:white;font-weight:bolder;height:38px;'
                 button_download.textContent = '复制本视频的M3U8文件地址'
                 button_download.id = 'copyURL'
-                var button_alert = document.createElement('button')
-                button_alert.style = 'font-size:12px; padding:10px; position:static;right:0px;top:337px;border:0px; background:yellowgreen;color:white;font-weight:bolder;height:38px;'
-                button_alert.textContent = '如何下载M3U8视频?'
-                button_alert.id = 'alertDownload'
                 var button_downloadOnline = document.createElement('button')
                 button_downloadOnline.style = 'font-size:12px; padding:10px; position:static;right:0px;top:337px;border:0px; background:rgb(34, 90, 137);color:white;font-weight:bolder;height:38px;'
                 button_downloadOnline.textContent = '在线下载本视频'
@@ -2673,9 +2647,6 @@ function _91porny_dl() {
                 button_hidden.style = 'font-size:12px; padding:10px; position:static;right:0px;top:482px;border:0px; background:black;color:white;font-weight:bolder;height:38px;'
                 button_hidden.textContent = '隐藏按钮'
                 button_hidden.id = 'hiddenButton'
-                button_alert.addEventListener('click', (() => {
-                    window.open('https://limbopro.com/archives/M3U8-Downloader.html', '_blank')
-                }))
                 const downloadOnlineurl = 'https://anyconv.com/m3u8-to-mp4-converter/' + "#" + mp4URL
                 /* button_downloadOnline.addEventListener('click', (() => {
                     window.open(downloadOnlineurl, '_blank')
@@ -2683,7 +2654,6 @@ function _91porny_dl() {
                 button_hidden.addEventListener('click', (() => {
                     document.getElementById('mp4Download').style.display = 'none'
                     document.getElementById('copyURL').style.display = 'none'
-                    document.getElementById('alertDownload').style.display = 'none'
                     document.getElementById('hiddenButton').style.display = 'none'
                 }))
                 button_download.addEventListener('click', (() => {
@@ -2710,7 +2680,6 @@ function _91porny_dl() {
                 const container_el = document.querySelectorAll('h4.container-title')[0]
                 container_el.parentNode.insertBefore(button_download, container_el)
                 container_el.parentNode.insertBefore(button_downloadOnline, container_el)
-                container_el.parentNode.insertBefore(button_alert, container_el)
             }
             // online download button script
             // 获取按钮
@@ -2818,7 +2787,6 @@ function _91porny_dl() {
                         <h3>✅ 已复制M3U8文件地址</h3>
                         <p>1.点击下方按钮<span>跳转到在线解析网站 anyconv</>，<span>2.粘贴M3U8文件地址</>，3.然后点击<span>转换为MP4格式</>进行下载即可！<br><br>(P.S. 需要注意的是，使用在线解析下载长视频(大于128Mb)可能体验不佳或不如App，可查看更多下载方法选择合适的App下载长视频；点击页面上的非弹窗部分关闭本弹窗)</p>
                         <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">跳转到下载网站 anyconv</a><br>
-                        <a href="https://limbopro.com/archives/M3U8-Downloader.html" target="_blank">查看更多下载方法</a>
                         <!-- <br><button class="close-btn" onclick="closeModal()">关闭</button> --!>
                             `;
                 // 添加到页面
@@ -2937,21 +2905,6 @@ function xchinadl() { // 小黄书下载m3u8视频
                 button_download.textContent = '复制M3U8文件地址'
             }
             button_download.id = 'copyURL'
-            var button_alert = document.createElement('button')
-            button_alert.style = 'padding:12px; border:0px; background:yellowgreen;color:white;font-weight:bolder;width:60px;'
-            button_alert.textContent = '如何下载本视频？'
-            button_alert.id = 'alertDownload'
-            if (mp4URL.indexOf('.mp4') !== -1) {
-                button_alert.addEventListener('click', (() => {
-                    //alert(' 1.复制视频下载地址；2.iOS用户推荐使用名叫 "Documents" 的 app 下载视频，打开 Documents app -> 浏览器 - 粘贴视频下载地址；Android 暂无建议；桌面浏览器用户在新的标签页打开下载地址，然后右键另存为即可；')
-                    confirmndExecute('1.复制视频下载地址；2.iOS用户推荐使用名叫 "Documents" 的 app 下载视频，打开 Documents app -> 浏览器 - 粘贴视频下载地址；Android 暂无建议；桌面浏览器用户在新的标签页打开下载地址，然后右键另存为即可；', (() => {
-                    }));
-                }))
-            } else {
-                button_alert.onclick = function () {
-                    window.open('https://limbopro.com/archives/M3U8-Downloader.html', '_blank');
-                }
-            }
             button_download.addEventListener('click', (() => {
                 if (document.querySelectorAll('source')[0].src.match('\.mp4') !== null) {
                     const textarea = document.createElement('textarea') // 创建 textarea 元素 并将选中内容填充进去
@@ -2976,7 +2929,6 @@ function xchinadl() { // 小黄书下载m3u8视频
             const ele_parent = document.querySelectorAll('div.content-box.player-container')[0]
             myContainer.appendChild(mp4Download)
             myContainer.appendChild(button_download)
-            myContainer.appendChild(button_alert)
             ele_parent.parentNode.insertBefore(myContainer, ele_parent)
         }
     }
@@ -3510,11 +3462,9 @@ function tmd_land(parentSelector, code, titleText) {
         addLinkToContainer('MissAV[720P]', 'https://missav.ws/search', '/' + code); // 添加各个搜索链接
         addLinkToContainer('Jable[HD]', 'https://jable.tv/search', '/' + code + '/');
         addLinkToContainer('Supjav[ultraHD]', 'https://supjav.com/?s=', code);
-        addLinkToContainer('番号搜索[聚合]', 'https://limbopro.com/btsearch.html#gsc.tab=0&gsc.q=', code + '&gsc.sort=');
         addLinkToContainer('谷歌搜索🔍', 'https://www.google.com/search?q=', code);
         addLinkToContainer('Javbus📖', 'https://www.javbus.com/search/', code + '&type=&parent=ce');
         addLinkToContainer('DMM🇯🇵', 'https://video.dmm.co.jp/av/list/?key=', formattedCode);
-        addLinkToContainer('🔞今晚看什么呢？', 'https://limbopro.com/tools/jwksm/', '');
         console.log('Online preview links generated 🔗');
     }
     if (!document.querySelector('#previewContainer')) {
