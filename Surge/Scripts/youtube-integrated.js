@@ -799,7 +799,7 @@
           if(field.number!==1||!field.child)return true;
           const section=field.child;
           const shelf=child(section,51845067);
-          if(shelf&&(playableShelfEvidence(shelf)||child(child(shelf,5)||{fields:[]},51431404)))return false;
+          if(shelf&&!child(section,50195462)&&(playableShelfEvidence(shelf)||child(child(shelf,5)||{fields:[]},51431404)))return false;
           if(!shelf&&!child(section,50195462)&&playableShelfEvidence(section))return false;
           return true;
         });
