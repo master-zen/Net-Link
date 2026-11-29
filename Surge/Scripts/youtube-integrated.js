@@ -526,9 +526,9 @@
   });
   function hiddenLayout(value) {
     const layout = value.split('|')[0];
-    return /^(?:.*_)?(?:shorts_shelf|inline_shorts|shorts_grid|shorts_video_cell|shorts_video|reel_shelf|horizontal_gaming_shelf|mini_game_card)(?:_[a-z0-9_]+)?\.eml(?:-fe)?$/.test(layout);
+    return /^(?:.*_)?(?:shorts_shelf|inline_shorts|shorts_grid|shorts_video_cell|shorts_video|reel_shelf|horizontal_gaming_shelf|mini_game_card|mini_game_shelf|mini_game_carousel|mini_app_shelf|mini_app_card|playables_shelf|playables_card|playables_carousel|playable_game_card)(?:_[a-z0-9_]+)?\.eml(?:-fe)?$/.test(layout);
   }
-  const HIDDEN_LAYOUTS = ['shorts_shelf', 'inline_shorts', 'shorts_grid', 'shorts_video_cell', 'shorts_video', 'reel_shelf', 'horizontal_gaming_shelf', 'mini_game_card'];
+  const HIDDEN_LAYOUTS = ['shorts_shelf', 'inline_shorts', 'shorts_grid', 'shorts_video_cell', 'shorts_video', 'reel_shelf', 'horizontal_gaming_shelf', 'mini_game_card', 'mini_game_shelf', 'mini_game_carousel', 'mini_app_shelf', 'mini_app_card', 'playables_shelf', 'playables_card', 'playables_carousel', 'playable_game_card'];
   function rawMarker(data, markers) {
     if (data.length > 262144) return false;
     let token = '';
@@ -543,6 +543,20 @@
       }
     }
     return false;
+  }
+  const PLAYABLE_FEED_LABELS=['Playables','YouTube Playables','游戏大本营','遊戲大本營','遊戲角落','遊戲專區'].map(utf8);
+  const PLAYABLE_FEED_IDS=['FEmini_app_destination','miniAppEndpoint','miniAppPlayEndpoint','playablesEndpoint','miniGameEndpoint'].map(utf8);
+  function playableShelfEvidence(item) {
+    let label=false, layout=false, endpoint=false;
+    walk(item,node=>{
+      for(const field of node.fields){
+        if(field.child||field.wire!==2)continue;
+        if(menuEvidence(field.data,PLAYABLE_FEED_LABELS))label=true;
+        if(menuEvidence(field.data,PLAYABLE_FEED_IDS))endpoint=true;
+        if(rawMarker(field.data,HIDDEN_LAYOUTS))layout=true;
+      }
+    });
+    return layout||(label&&endpoint);
   }
   function hiddenElement(item) {
     let blocked = false;
@@ -778,17 +792,27 @@
   function filterFeed(node) {
     walk(node, current => {
       if (current.type === 'response_browse_Content') {
-        current.fields = current.fields.filter(field => field.number !== 153515154 || !field.child || !(hiddenElement(field.child) || adContent(field.child) || hiddenMenuElement(field.child)));
+        current.fields = current.fields.filter(field => field.number !== 153515154 || !field.child || !(hiddenElement(field.child) || adContent(field.child) || hiddenMenuElement(field.child) || playableShelfEvidence(field.child)));
+      }
+      if (current.type === 'response_browse_SectionListRenderer') {
+        current.fields=current.fields.filter(field=>{
+          if(field.number!==1||!field.child)return true;
+          const section=field.child;
+          const shelf=child(section,51845067);
+          if(shelf&&(playableShelfEvidence(shelf)||child(child(shelf,5)||{fields:[]},51431404)))return false;
+          if(!shelf&&!child(section,50195462)&&playableShelfEvidence(section))return false;
+          return true;
+        });
       }
       if (current.type === 'response_browse_SectionListSupportedRenderer') {
         current.fields = current.fields.filter(field => {
           if (field.number !== 51845067 || !field.child) return true;
           const shelf = child(field.child, 5);
-          return !shelf || !child(shelf, 51431404);
+          return (!shelf || !child(shelf, 51431404)) && !playableShelfEvidence(field.child);
         });
       }
       if (current.type === 'response_browse_ItemSectionRenderer' || current.type === 'response_browse_ReelShelfRenderer') {
-        current.fields = current.fields.filter(field => field.number !== 1 || !field.child || !(adContent(field.child) || hiddenElement(field.child) || hiddenMenuElement(field.child)));
+        current.fields = current.fields.filter(field => field.number !== 1 || !field.child || !(adContent(field.child) || hiddenElement(field.child) || hiddenMenuElement(field.child) || playableShelfEvidence(field.child)));
       }
     });
   }
@@ -869,6 +893,35 @@
     const content=item.richItemRenderer&&item.richItemRenderer.content;
     return !!content&&Object.keys(content).some(k=>JSON_AD_RENDERERS.has(k));
   }
+  const JSON_PLAYABLE_RENDERERS=new Set(['miniAppRenderer','miniAppCardRenderer','miniAppShelfRenderer','miniGameRenderer','miniGameCardRenderer','miniGameShelfRenderer','playablesShelfRenderer','playablesCardRenderer','playableGameRenderer','playableGameCardRenderer']);
+  const JSON_SHELF_RENDERERS=new Set(['richShelfRenderer','shelfRenderer','horizontalCardListRenderer','reelShelfRenderer','carouselShelfRenderer']);
+  const JSON_PLAYABLE_LABELS=new Set(['playables','youtube playables','游戏大本营','遊戲大本營','遊戲角落','遊戲專區']);
+  function jsonText(v){
+    if(typeof v==='string')return v;
+    if(!v||typeof v!=='object')return '';
+    if(typeof v.simpleText==='string')return v.simpleText;
+    if(typeof v.content==='string')return v.content;
+    if(Array.isArray(v.runs))return v.runs.map(x=>typeof x.text==='string'?x.text:'').join('');
+    return '';
+  }
+  function playableHeader(v,depth=0){
+    if(!v||typeof v!=='object'||depth>5)return false;
+    for(const [k,x] of Object.entries(v)){
+      if(['title','headline','headerText','label','text'].includes(k)&&JSON_PLAYABLE_LABELS.has(jsonText(x).trim().toLowerCase()))return true;
+      if(['header','shelfHeaderRenderer','richShelfHeaderRenderer','dynamicTextViewModel','title','content'].includes(k)&&playableHeader(x,depth+1))return true;
+    }
+    return false;
+  }
+  function playableJsonItem(item,depth=0){
+    if(!item||typeof item!=='object'||Array.isArray(item)||depth>5)return false;
+    for(const [k,v] of Object.entries(item)){
+      if(JSON_PLAYABLE_RENDERERS.has(k))return true;
+      if(JSON_SHELF_RENDERERS.has(k)&&playableHeader(v))return true;
+      if(['richSectionRenderer','richItemRenderer','content','elementRenderer'].includes(k)&&playableJsonItem(v,depth+1))return true;
+      if(['layout','layoutName','eml','template'].includes(k)&&typeof v==='string'&&hiddenLayout(v))return true;
+    }
+    return false;
+  }
   function cleanJsonAds(root) {
     let changed=false;
     const stack=[root];
@@ -876,11 +929,11 @@
       const obj=stack.pop();
       if(!obj||typeof obj!=='object')continue;
       if(Array.isArray(obj)){
-        for(let i=obj.length-1;i>=0;i--){if(isJsonAd(obj[i])){obj.splice(i,1);changed=true;}else stack.push(obj[i]);}
+        for(let i=obj.length-1;i>=0;i--){if(isJsonAd(obj[i])||playableJsonItem(obj[i])){obj.splice(i,1);changed=true;}else stack.push(obj[i]);}
       }else{
         for(const k of Object.keys(obj)){
-          if(JSON_AD_FIELDS.has(k)||JSON_AD_RENDERERS.has(k)){delete obj[k];changed=true;}
-          else if(isJsonAd(obj[k])){delete obj[k];changed=true;}
+          if(JSON_AD_FIELDS.has(k)||JSON_AD_RENDERERS.has(k)||JSON_PLAYABLE_RENDERERS.has(k)){delete obj[k];changed=true;}
+          else if(isJsonAd(obj[k])||playableJsonItem(obj[k])){delete obj[k];changed=true;}
           else stack.push(obj[k]);
         }
       }
