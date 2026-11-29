@@ -6,13 +6,13 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 |---|---|---|
 | Adblock4limbo Ads Only | — | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/Adblock4limbo.sgmodule) |
 | Amap AD Blacklist | 1.1.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AmapADBlacklist.sgmodule) |
-| App Start Up AD Blacklist | 2.3.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
+| App Start Up AD Blacklist | 2.3.1 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
 | Bilibili AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/BilibiliADBlacklist.sgmodule) |
 | CaiYun AD Blacklist | 2.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CaiYunADBlacklist.sgmodule) |
 | Ctrip AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CtripADBlacklist.sgmodule) |
 | Dianping AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DianpingADBlacklist.sgmodule) |
 | Didi AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DidiADBlacklist.sgmodule) |
-| Douban AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DoubanADBlacklist.sgmodule) |
+| Douban AD Blacklist | 1.0.1 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DoubanADBlacklist.sgmodule) |
 | Douyin AD Blacklist | 0.1.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DouyinADBlacklist.sgmodule) |
 | Facebook AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FacebookADBlacklist.sgmodule) |
 | Fliggy AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FliggyADBlacklist.sgmodule) |
