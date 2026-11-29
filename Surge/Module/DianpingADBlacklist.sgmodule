@@ -1,11 +1,9 @@
 #!name=Dianping AD Blacklist
-#!desc=V1.0.0 - Dianping native app splash and dedicated promotion endpoints.
-#!version=1.0.0
+#!desc=V1.0.1 - Dianping native app splash and dedicated promotion endpoints. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 
 [URL Rewrite]
-^https?://mapi\.dianping\.com/mapi/operating/loadsplashconfig(?:\?[^#]*)?$ _ reject
-^https?://mapi\.dianping\.com/mapi/operating/loadsplashconfig/(?:\?[^#]*)?$ _ reject
 ^https?://mapi\.dianping\.com/adshopping/?(?:\?[^#]*)?$ _ reject
 ^https?://www\.dpfile\.com/sc/indexpromotion/?(?:\?[^#]*)?$ _ reject
 

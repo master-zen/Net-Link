@@ -1,11 +1,12 @@
 #!name=Didi AD Blacklist
-#!desc=V1.0.0 - Didi passenger app scoped advertising and homepage promotions.
-#!version=1.0.0
+#!desc=V1.0.1 - Didi passenger app scoped advertising and homepage promotions. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/Didi.png
 
 [Rule]
 DOMAIN,adtrack.xiaojukeji.com,REJECT,extended-matching,pre-matching
+DOMAIN-SUFFIX,adtrack.xiaojukeji.com,REJECT
 
 [Map Local]
 ^https?://hd\.xiaojukeji\.com/d/?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

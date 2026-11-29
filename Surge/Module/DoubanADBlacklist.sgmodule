@@ -1,12 +1,12 @@
 #!name=Douban AD Blacklist
-#!desc=V1.0.1 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace.
-#!version=1.0.1
+#!desc=V1.0.2 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]
-DOMAIN,ad.doubanio.com,REJECT
 AND,((DOMAIN,api.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 AND,((DOMAIN,frodo.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
+DOMAIN-SUFFIX,ad.doubanio.com,REJECT
 
 [URL Rewrite]
 ^https?://img1\.doubanio\.com/view/dale-online/dale_ad/[^?#]+(?:\?[^#]*)?$ _ reject
@@ -16,8 +16,6 @@ AND,((DOMAIN,frodo.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 ^https?://qnmob3\.doubanio\.com/view/dale-online/dale_ad/[^?#]+(?:\?[^#]*)?$ _ reject
 
 [Map Local]
-^https?://api\.douban\.com/v[0-9]+/app_ads/splash[A-Za-z0-9_]*(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-^https?://api\.douban\.com/v[0-9]+/app_ads/splash[A-Za-z0-9_]*/(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 ^https?://api\.douban\.com/b[0-9]+/common_ads(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 ^https?://api\.douban\.com/b[0-9]+/common_ads/(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 ^https?://frodo\.douban\.com/api/v[0-9]+/erebor/feed_ad(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

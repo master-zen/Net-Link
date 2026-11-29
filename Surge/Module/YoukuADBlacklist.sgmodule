@@ -1,6 +1,6 @@
 #!name=Youku AD Blacklist
-#!desc=V1.0.0 - Youku splash, video ad data and scoped feed filtering.
-#!version=1.0.0
+#!desc=V1.0.1 - Youku splash, video ad data and scoped feed filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/Youku.png
 
@@ -14,6 +14,14 @@ DOMAIN,adx-open-service.youku.com,REJECT,extended-matching,pre-matching
 DOMAIN,cad.youku.com,REJECT,extended-matching,pre-matching
 DOMAIN,yk-ssp.ad.youku.com,REJECT,extended-matching,pre-matching
 DOMAIN,ykad-data.youku.com,REJECT,extended-matching,pre-matching
+DOMAIN-SUFFIX,ad.api.3g.tudou.com,REJECT
+DOMAIN-SUFFIX,ad.api.3g.youku.com,REJECT
+DOMAIN-SUFFIX,ad.api.mobile.youku.com,REJECT
+DOMAIN-SUFFIX,ad.mobile.youku.com,REJECT
+DOMAIN-SUFFIX,adx-open-service.youku.com,REJECT
+DOMAIN-SUFFIX,cad.youku.com,REJECT
+DOMAIN-SUFFIX,ad.youku.com,REJECT
+DOMAIN-SUFFIX,ykad-data.youku.com,REJECT
 
 [Map Local]
 ^https?://acs\.youku\.com/gw/mtop\.youku\.xspace\.poplayer\.position\.query(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

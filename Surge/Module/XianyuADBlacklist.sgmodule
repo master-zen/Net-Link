@@ -1,18 +1,10 @@
 #!name=Xianyu AD Blacklist
-#!desc=V1.0.0 - Goofish splash, prefetch and explicit feed/search ads.
-#!version=1.0.0
+#!desc=V1.0.1 - Goofish splash, prefetch and explicit feed/search ads. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/Xianyu.png
 
 [Map Local]
-^https?://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads/[^?#]*(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-^https?://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.async\.ads/[^?#]*(?:\?[^#]*)?$ data-type=text data="" status-code=200
-^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads(?:\?[^#]*)?$ data-type=text data="" status-code=200
-^https?://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-^https?://acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.async\.ads(?:\?[^#]*)?$ data-type=text data="" status-code=200
-^https?://g-acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-^https?://g-acs\.m\.goofish\.com/gw/mtop\.taobao\.idlecommerce\.splash\.async\.ads(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ data-type=text data="" status-code=200
-^https://acs\.m\.taobao\.com/gw/mtop\.taobao\.idlecommerce\.splash\.ads/[0-9]+(?:\.[0-9]+)*/?(?:\?[^#]*)?$ data-type=text data="" status-code=200
 ^https?://(?:g-)?acs\.m\.goofish\.com/gw/mtop\.taobao\.idle\.live\.home\.ads\.material\.get(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]

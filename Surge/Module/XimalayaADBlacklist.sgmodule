@@ -1,6 +1,6 @@
 #!name=Ximalaya AD Blacklist
-#!desc=V1.0.0 - Ximalaya splash, feed, banner and player ad filtering.
-#!version=1.0.0
+#!desc=V1.0.1 - Ximalaya splash, feed, banner and player ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 
 [Rule]
@@ -12,6 +12,10 @@ DOMAIN,adse.test.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adwbs.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adweb.test.ximalaya.com,REJECT,extended-matching,pre-matching
 DOMAIN,adweb.ximalaya.com,REJECT,extended-matching,pre-matching
+DOMAIN-SUFFIX,adbehavior.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adbs.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adse.test.ximalaya.com,REJECT
+DOMAIN-SUFFIX,adwbs.ximalaya.com,REJECT
 
 [URL Rewrite]
 ^https?://(?:mobile|mobilehera|mobwsa)\.ximalaya\.com(?::(?:80|443))?/api/v[0-9]+/adRealTime(?:/[^?#]*)?(?:\?[^#]*)?$ _ reject

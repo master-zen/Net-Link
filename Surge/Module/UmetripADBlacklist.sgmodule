@@ -1,10 +1,9 @@
 #!name=Umetrip AD Blacklist
-#!desc=V1.0.0 - Umetrip startup assets and scoped native ad filtering.
-#!version=1.0.0
+#!desc=V1.0.1 - Umetrip startup assets and scoped native ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.1
 #!category=Advertising
 
 [URL Rewrite]
-^https?://startup\.umetrip\.com/gateway/api/umetrip/native(?:\?[^#]*)?$ _ reject
 ^https?://discardrp\.umetrip\.com/gateway/api/umetrip/native(?:\?[^#]*)?$ _ reject
 ^https?://oss\.umetrip\.com/fs/advert/polite(?:/[^?#]*|)(?:\?[^#]*)?$ _ reject
 

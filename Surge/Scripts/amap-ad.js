@@ -57,10 +57,6 @@ function transform(url,body){
     break;
    case 'profile':filter(d,'cardList',ad);break;
    case 'config':
-    for(const k of ['SplashScreenControl','splashscreen','splashview_config']){
-     const o=d?.[k];if(obj(o)&&own(o,'value')&&(o.value!==''||o.status!==1||o.version!=='')){o.status=1;o.version='';o.value='';changed=true;}
-    }
-    config('amap_basemap_config',['splash','ai_splash']);
     config('engine_render',['can_show_advert','advert_note_num']);
     config('navi_cloud',['long_trip_service_coupon','long_trip_service_coupon_enter','long_trip_service_coupon_links','QQMusicVipText','ETCGuide','etc_banner']);
     config('taxi',['denghuo_ad','dache_toolbox_promo','dache_toolbox_marketing']);
