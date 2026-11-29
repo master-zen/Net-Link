@@ -15,7 +15,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | Douyin AD Blacklist | 0.1.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/DouyinADBlacklist.sgmodule) |
 | Facebook AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FacebookADBlacklist.sgmodule) |
 | Fliggy AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FliggyADBlacklist.sgmodule) |
-| General AD Blacklist | 1.1.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/GeneralADBlacklist.sgmodule) |
+| General AD Blacklist | 1.1.1 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/GeneralADBlacklist.sgmodule) |
 | JD AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/JDADBlacklist.sgmodule) |
 | Meituan AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/MeituanADBlacklist.sgmodule) |
 | QQ Music AD Blacklist | 1.0.0 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/QQMusicADBlacklist.sgmodule) |
