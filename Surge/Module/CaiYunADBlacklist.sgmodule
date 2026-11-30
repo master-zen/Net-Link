@@ -1,6 +1,6 @@
 #!name=CaiYun AD Blacklist
-#!desc=V2.0.1 - Caiyun weather ads, activity promotions and operational cards; preserve forecasts and account. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=2.0.1
+#!desc=V2.0.2 - Caiyun weather ads, activity promotions and operational cards; preserve forecasts and account. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=2.0.2
 #!category=Advertising
 
 [Rule]

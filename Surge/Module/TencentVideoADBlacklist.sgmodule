@@ -1,6 +1,6 @@
 #!name=Tencent Video AD Blacklist
-#!desc=V1.2.1 - Tencent Video scoped splash preload, QUIC fallback and tRPC/JCE filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.2.1
+#!desc=V1.2.2 - Tencent Video scoped splash preload, QUIC fallback and tRPC/JCE filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.2.2
 #!category=Advertising
 
 [Rule]

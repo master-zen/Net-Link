@@ -1,6 +1,6 @@
 #!name=Douban AD Blacklist
-#!desc=V1.0.2 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
 [Rule]

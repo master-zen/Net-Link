@@ -1,6 +1,6 @@
 #!name=Ximalaya AD Blacklist
-#!desc=V1.0.1 - Ximalaya splash, feed, banner and player ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Ximalaya splash, feed, banner and player ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]
@@ -26,7 +26,6 @@ DOMAIN-SUFFIX,adwbs.ximalaya.com,REJECT
 ^https?://(?:mobile|mobilehera|mobwsa)\.ximalaya\.com(?::(?:80|443))?/business-sale-promotion-guide-mobile-web/popup(?:/[^?#]*)?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [Script]
-ximalaya.ad-loading = type=http-response,pattern=^https?://(?:adse(?:\.wsa)?|adsehera)\.ximalaya\.com(?::(?:80|443))?/ting/loading(?:/ts-[0-9]+)?/?(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/ximalaya-ad.js?v=1.0.0,requires-body=true,max-size=8388608,timeout=15
 ximalaya.ad-slots = type=http-response,pattern=^https?://(?:adse(?:\.wsa)?|adsehera)\.ximalaya\.com(?::(?:80|443))?/adx/ad(?:/ts-[0-9]+)?/?(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/ximalaya-ad.js?v=1.0.0,requires-body=true,max-size=8388608,timeout=15
 ximalaya.feed = type=http-response,pattern=^https?://(?:mobile|mobilehera|mobwsa)\.ximalaya\.com(?::(?:80|443))?/discovery-feed/v[0-9]+/mix(?:/[^?#]*)?(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/ximalaya-ad.js?v=1.0.0,requires-body=true,max-size=8388608,timeout=15
 ximalaya.focus = type=http-response,pattern=^https?://(?:mobile|mobilehera|mobwsa)\.ximalaya\.com(?::(?:80|443))?/focus-mobile/focusPic(?:/[^?#]*)?(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/ximalaya-ad.js?v=1.0.0,requires-body=true,max-size=8388608,timeout=15

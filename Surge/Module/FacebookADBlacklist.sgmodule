@@ -1,6 +1,6 @@
 #!name=Facebook AD Blacklist
-#!desc=V1.0.1 - Facebook web sponsored feed, search and Marketplace filtering; Audience Network domain blocking. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Facebook web sponsored feed, search and Marketplace filtering; Audience Network domain blocking. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/MetaFacebook.png
 

@@ -1,6 +1,6 @@
 #!name=QQ Music AD Blacklist
-#!desc=V1.0.1 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]

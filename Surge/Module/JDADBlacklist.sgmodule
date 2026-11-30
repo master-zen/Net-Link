@@ -1,6 +1,6 @@
 #!name=JD AD Blacklist
-#!desc=V1.0.1 - JD splash and scoped promotional advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - JD splash and scoped promotional advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]

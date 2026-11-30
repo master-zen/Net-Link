@@ -27,7 +27,7 @@ function transform(url,body){
   }
   if(id==='mixer'){
    if(r.errorCode!==0&&r.errorCode!=='0')return body;
-   for(const k of ['adSlots','splashLottieFile','splashUiConfig'])del(r,k);
+   del(r,'adSlots');
   }else if(id==='config'){
    const c=r.content;if(!obj(c))return body;
    del(c.resource,'cast_device_ad');

@@ -1,6 +1,6 @@
 #!name=Dianping AD Blacklist
-#!desc=V1.0.1 - Dianping native app splash and dedicated promotion endpoints. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Dianping native app splash and dedicated promotion endpoints. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [URL Rewrite]

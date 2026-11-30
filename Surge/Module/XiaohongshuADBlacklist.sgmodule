@@ -1,6 +1,6 @@
 #!name=Xiaohongshu AD Blacklist
-#!desc=V1.0.1 - Xiaohongshu splash, sponsored feed and promotional popup filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Xiaohongshu splash, sponsored feed and promotional popup filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]

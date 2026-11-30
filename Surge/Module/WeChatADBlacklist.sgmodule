@@ -1,6 +1,6 @@
 #!name=WeChat AD Blacklist
-#!desc=V1.0.1 - Official account and mini-program ads; external link assistance. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Official account and mini-program ads; external link assistance. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]

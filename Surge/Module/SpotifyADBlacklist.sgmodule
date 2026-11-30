@@ -1,6 +1,6 @@
 #!name=Spotify AD Blacklist
-#!desc=V3.0.1 - Spotify ads and playback controls; complete configuration response handling. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=3.0.1
+#!desc=V3.0.2 - Spotify ads and playback controls; complete configuration response handling. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=3.0.2
 #!category=Advertising
 
 [Rule]

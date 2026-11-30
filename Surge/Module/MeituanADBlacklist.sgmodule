@@ -1,6 +1,6 @@
 #!name=Meituan AD Blacklist
-#!desc=V1.0.1 - Meituan and shared delivery splash and dedicated ad material filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.1
+#!desc=V1.0.2 - Meituan and shared delivery splash and dedicated ad material filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.2
 #!category=Advertising
 
 [Rule]
