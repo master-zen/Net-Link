@@ -2053,6 +2053,7 @@ payload:
   - 'IP-CIDR,217.30.10.18/32,no-resolve'
   - 'IP-CIDR,217.30.10.77/32,no-resolve'
   - 'IP-CIDR,217.60.21.180/32,no-resolve'
+  - 'IP-CIDR,217.60.21.96/32,no-resolve'
   - 'IP-CIDR,220.130.15.27/32,no-resolve'
   - 'IP-CIDR,220.130.15.30/32,no-resolve'
   - 'IP-CIDR,220.200.35.117/32,no-resolve'
