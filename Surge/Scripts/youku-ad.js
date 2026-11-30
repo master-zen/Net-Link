@@ -1,7 +1,7 @@
 (() => {
 'use strict';
 const ROUTES=[["startup","^https?://un-acs\\.youku\\.com/gw/mtop\\.youku\\.play\\.ups\\.appinfo\\.get(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["popup","^https?://push\\.m\\.youku\\.com/collect-api/get_push_interval_config_wx/?(?:\\?[^#]*)?$"],["detail","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.columbus\\.gateway\\.new\\.execute(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["feed","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.columbus\\.home\\.feed(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["channel","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.columbus\\.home\\.query(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["profile","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.columbus\\.uc\\.query(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["comments","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.columbus\\.ycp\\.query(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"],["search","^https?://acs\\.youku\\.com/gw/mtop\\.youku\\.soku\\.yksearch(?:/[0-9]+(?:\\.[0-9]+)*)?/?(?:\\?[^#]*)?$"]].map(([id,p])=>[id,new RegExp(p)]);
-const TYPES=new Set(["PHONE_FEED_CARD_B_AD","PHONE_FEED_CARD_S_AD","PHONE_H_UC_AD","PHONE_YK_AD_BANNER","UC广告抽屉","橱窗广告","播放页广告组件"]);
+const TYPES=new Set(["PHONE_FEED_CARD_B_AD","PHONE_FEED_CARD_S_AD","PHONE_H_UC_AD","PHONE_YK_AD_BANNER","UC\u5e7f\u544a\u62bd\u5c49","\u6a71\u7a97\u5e7f\u544a","\u64ad\u653e\u9875\u5e7f\u544a\u7ec4\u4ef6"]);
 const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
 const own=(o,k)=>obj(o)&&Object.prototype.hasOwnProperty.call(o,k);
 const yes=v=>v===true||v===1||v==='1';

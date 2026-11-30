@@ -3,8 +3,8 @@
 const HOSTS=new Set(["activity.umetrip.com","appmsg.umetrip.com","bkclient.umetrip.com.cn","home.umetrip.com","opactivity.umetrip.com","sns.umetrip.com","umehome.umetrip.com","umerp.umetrip.com","umerp.umetrip.com.cn","umeflightstatus.umetrip.com","umestartup.umetrip.com","114.115.217.129"]);
 const EMPTY=new Set(['1000019','1420002','1370286','1430064']);
 const FILTER=new Set(['1000002','1100001','1000029','1370126']);
-const HOME_NAMES=new Set(['机上闭门购虚拟卡片','机上内购-weex包更新虚拟卡片','无行程机票直销卡片8.4.7','中秋国庆活动','回归礼包_无行程首页底部条']);
-const MINE_NAMES=new Set(['我的页面-会员卡片V3','我的页-腰部banner第四帧','礼金中心','票券权益','特价专区-个人中心','机票-31-推荐管']);
+const HOME_NAMES=new Set(['\u673a\u4e0a\u95ed\u95e8\u8d2d\u865a\u62df\u5361\u7247','\u673a\u4e0a\u5185\u8d2d-weex\u5305\u66f4\u65b0\u865a\u62df\u5361\u7247','\u65e0\u884c\u7a0b\u673a\u7968\u76f4\u9500\u5361\u72478.4.7','\u4e2d\u79cb\u56fd\u5e86\u6d3b\u52a8','\u56de\u5f52\u793c\u5305_\u65e0\u884c\u7a0b\u9996\u9875\u5e95\u90e8\u6761']);
+const MINE_NAMES=new Set(['\u6211\u7684\u9875\u9762-\u4f1a\u5458\u5361\u7247V3','\u6211\u7684\u9875-\u8170\u90e8banner\u7b2c\u56db\u5e27','\u793c\u91d1\u4e2d\u5fc3','\u7968\u5238\u6743\u76ca','\u7279\u4ef7\u4e13\u533a-\u4e2a\u4eba\u4e2d\u5fc3','\u673a\u7968-31-\u63a8\u8350\u7ba1']);
 function route(url){
  const m=/^https?:\/\/([a-z0-9.-]+)\/gateway\/api\/umetrip\/native(?:\?[^#]*)?$/i.exec(String(url));
  return !!m&&HOSTS.has(m[1].toLowerCase());
@@ -84,7 +84,7 @@ function walk(b,id,depth,budget){
   if(cardSection(f,id)){changed=true;continue;}
   if((id==='1370126'||id==='1000029')&&f.n===8){
    const s=txt(f.data);
-   if(id==='1370126'&&s.includes('付费会员')&&s.includes('更早历史行程待解锁')||id==='1000029'&&/瀑布流_(?:特价机票|酒店|租车卡片|权益)/.test(s)){changed=true;continue;}
+   if(id==='1370126'&&s.includes('\u4ed8\u8d39\u4f1a\u5458')&&s.includes('\u66f4\u65e9\u5386\u53f2\u884c\u7a0b\u5f85\u89e3\u9501')||id==='1000029'&&/\u7011\u5e03\u6d41_(?:\u7279\u4ef7\u673a\u7968|\u9152\u5e97|\u79df\u8f66\u5361\u7247|\u6743\u76ca)/.test(s)){changed=true;continue;}
   }
   let data=f.data;
   if((data[0]===123||data[0]===91)&&data.length>2){

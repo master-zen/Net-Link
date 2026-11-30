@@ -4,7 +4,7 @@
   const CFG = /^https?:\/\/starplucker\.cyapi\.cn\/v[0-9]+\/(?:config|config\/cypage\/[A-Za-z0-9_-]+\/conditions|operation\/(?:homefeatures|banners|feeds|features)|campaigns)\/?(?:\?[^#]*)?$/;
   const obj = x => x !== null && typeof x === 'object' && !Array.isArray(x);
   const marker = /^(?:ad|ads|advert|advertisement|advertising|sponsored|promotion|commercial)(?:[_-][a-z0-9_-]+)?$/i;
-  const critical = /(?:weather[_-]?alert|weather[_-]?warning|disaster|emergency|typhoon|(?:气象|暴雨|暴雪|台风|大风|高温|寒潮|雷电|地质|洪水|灾害|天气)?预警|避险|防灾|避灾)/i;
+  const critical = /(?:weather[_-]?alert|weather[_-]?warning|disaster|emergency|typhoon|(?:\u6c14\u8c61|\u66b4\u96e8|\u66b4\u96ea|\u53f0\u98ce|\u5927\u98ce|\u9ad8\u6e29|\u5bd2\u6f6e|\u96f7\u7535|\u5730\u8d28|\u6d2a\u6c34|\u707e\u5bb3|\u5929\u6c14)?\u9884\u8b66|\u907f\u9669|\u9632\u707e|\u907f\u707e)/i;
   const feature = /^(?:weather|forecast|radar|precipitation|rain|aqi|air_quality|temperature|wind|humidity|uv|sunrise|sunset|driveweather|driving_weather|aichat|weather_assistant)(?:$|[_-])/i;
   const weatherRoute = /^cy:\/\/(?:page_)?(?:driving_weather|weather|forecast|radar|precipitation|rain|aqi|air_quality|warning|alert|typhoon|aichat|weather_assistant)(?:$|[/?#_-])/i;
   const own = (o,k) => Object.prototype.hasOwnProperty.call(o,k);
@@ -68,7 +68,7 @@
           }else if(route==='operation/features'){
             for(const k of ['data','features','items'])filter(o,k,v=>obj(v)&&!safe(v)&&(ad(v)||(!normal(v)&&typeof v.url==='string'&&/^https?:\/\//i.test(v.url))));
           }else if(route==='operation/feeds'){
-            for(const k of ['data','feeds','items'])filter(o,k,v=>obj(v)&&!safe(v)&&(ad(v)||(!normal(v)&&typeof v.category_times_text==='string'&&!v.category_times_text.includes('人查看'))));
+            for(const k of ['data','feeds','items'])filter(o,k,v=>obj(v)&&!safe(v)&&(ad(v)||(!normal(v)&&typeof v.category_times_text==='string'&&!v.category_times_text.includes('\u4eba\u67e5\u770b'))));
           }
         }
       }

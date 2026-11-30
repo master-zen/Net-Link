@@ -1,8 +1,5 @@
 # Surge Icons
 
-This folder stores icon source assets used to generate `Surge/Icon.json`.
+Read the [repository disclaimer](../../README.md#disclaimer) before use.
 
-## Notes
-
-- Keep icon filenames stable and descriptive.
-- `Icon.json` is generated from this directory and should not be maintained by hand unless a recovery workflow requires it.
+This directory contains icon assets used by the generated [icon index](../Icon.json). Third-party names, marks, and visual assets remain subject to their respective rights.

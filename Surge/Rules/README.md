@@ -1,12 +1,7 @@
 # Surge Rules
 
-This folder contains generated rule lists for Surge.
+Read the [repository disclaimer](../../README.md#disclaimer) before use.
 
-## Typical Outputs
+This directory contains generated Surge rule lists for domain, IP, DNS-related, advertising, and tracker filtering. Outputs are normalized, deduplicated, and checked against reviewed exclusions before distribution.
 
-- `AdblockSet.list`
-- `ChinaDomain.list`
-- `httpDNS_Block.list`
-- `Trackers.list`
-
-These files are expected to be normalized, deduplicated, and filtered against local allowlists before publication.
+Rule matching depends on the client configuration and may affect legitimate traffic. Review changes and disable affected rules if necessary.

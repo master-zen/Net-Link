@@ -3,7 +3,7 @@
 // @namespace    https://github.com/limbopro/Adblock4limbo/raw/main/Adguard/Adblock4limbo.user.js
 // @version      0.2026.11.14
 // @license      CC BY-NC-SA 4.0
-// @description  毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.新增页面右下角导航；2.通过 JavaScript 移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/Njav/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频&ACG&小说&漫画网站上的弹窗广告&视频广告&Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue
+// @description  Web advertising and intrusive page-element filtering.
 // @author       limbopro
 // @match        https://m.baidu.com/*
 // @match        https://www.baidu.com/*
@@ -181,55 +181,55 @@
 // @run-at       document-end
 // @grant        none
 // ==/UserScript==
-// 为避免不必要的麻烦，Adblock4limbo.user.js 只匹配以上 @match 部分网站；
-// 🤔如需在所有网站应用本脚本及其自带“导航功能”，
-// ✅建议直接安装导航功能脚本 https://github.com/limbopro/Adblock4limbo/raw/refs/heads/main/Adguard/Adblock4limbo.function.user.js （Adblock4limbo——导航及各类功能函数合集.[github]）
-// 🙅不要在上方 // @match https://*/*
-/**
- * ---------------------------
- * 毒奶去网页广告计划
- * Author: limbopro
- * 使用教程：https://limbopro.com/archives/12904.html
- * 联系博主：https://t.me/limboprobot
- * 电报群组：https://t.me/Adblock4limbo
- * FAQ：https://t.me/Adblock4limbo/21 常见问题与回答
- * 提交 issue：https://github.com/limbopro/Adblock4limbo/issues 有问题 欢迎提 对于能提出好的建议或意见的用户，我们热烈欢迎，赞赏；
- * 查看 Adblock4limbo.user.js 内容：https://github.com/limbopro/Adblock4limbo/blob/main/Adguard/Adblock4limbo.user.js
- * 安装 Adblock4limbo.user.js 脚本：https://github.com/limbopro/Adblock4limbo/raw/refs/heads/main/Adguard/Adblock4limbo.user.js
- * ---------------------------
- */
-/* 使用技巧最后更新于 11.25.2025；
-/* 新增反馈&导航按钮&划词搜索&执行JS&成人保护模式
-/* 移除特定网站目录（详见 https://github.com/limbopro/Adblock4limbo/blob/main/Adguard/Adblock4limbo.user.js @match 部分）广告/弹窗/
-/* 并新增额外特性（提取视频mp4&m3u8地址/在线下载/快进快退10s 1m 10m...）
-// **【导航】使用指南（PC/Mac）**
-/// 按教程安装好油猴脚本
-/// 访问特定网站（详见 Adblock4limbo.user.js @match 部分）
-/// 1.1 1秒内连续按2次 ESC键 可唤出【导航页面】；
-/// 1.2 当处于导航页面时，按ESC键 或1秒内点击2次导航页的空白处 可退出【导航页面】；
-// **【导航】使用指南（iOS）**
-/// 按教程配置好相应重写/去广告分流
-/// 访问【目前在维护的网站目录】里的（绝大多数）网站
-/// 1.1 页面空白处1秒内连续点击4次及以上亦可唤出【导航页面】；
-// **【导航】使用指南（PC/Mac/iOS）**
-/// **成人保护模式**[开启的情况下，见导航详情页左上角设置部分]
-/// 仅针对部分主要成人网站生效
-/// 当你浏览成人网站时，切换到别的应用或页面再返回时，网站页面将被模糊
-/// 可在 导航 - **反馈/建议/功能设置//** 开启或关闭成人保护模式(ON/OFF)；
-// **如何【全局禁用右下角导航功能以及成人保护模式（iOS）】**
-/// iOS QX/Stash/Surge/等用户
-/// 1.添加主机名， **limbopro.com**
-/// 3.全局禁用右下角导航功能以及成人保护模式：添加重写，匹配URL直接填写 Adblock4limbo.function.js ，类型选 reject，即可禁用导航及其附带feature；
-// **如何【全局隐藏/禁用右下角导航按钮以及成人保护模式/使导航功能失效（PC/Mac）】**
-/// PC/Mac 油猴用户...
-/// 进入 Tampermonkey 管理面板 - 找到 **Adblock4limbo.[github]**
-/// 1.1找到 daohang_build()  大概在 210 多行
-/// 1.2然后将 daohangMode/adultMode 的值修改成 false 即可
-/// 1.3或直接注释掉 daohang_build() 即可（注释后将无法快捷唤起导航详情页，导航功能及其附带feature失效）
-// **如何卸载毒奶去广告计划**
-/// 删除相关引用即可；
-/// ! 隐藏页面右下角导航🧭按钮🔘不影响PC/Mac端快捷键使用，移动端仍可1秒内连续点击页面空白处4次及以上唤出【导航页面】；
-*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -240,52 +240,52 @@
 
 function checkDOMLoaded() {
     if (document.readyState === 'complete' || document.readyState === 'interactive') {
-        console.log('DOM 已加载');
-        // 在此处运行您的代码
+        console.log('DOM \u5df2\u52a0\u8f7d');
+        
     } else {
         document.addEventListener('DOMContentLoaded', () => {
-            console.log('DOM 已加载（通过事件触发）');
-            // 在此处运行您的代码
+            console.log('DOM \u5df2\u52a0\u8f7d（\u901a\u8fc7\u4e8b\u4ef6\u89e6\u53d1）');
+            
         });
     }
 }
 
 checkDOMLoaded();
-// 全局设置
-// 代理工具识别符
-/*ProxyTools*/
-/**
- * 为网页增加导航按钮，将位于页面右下角呈现；
- * 如需取消该按钮，请将如上调用代码注释；
-*/
-// 是否（默认）显示导航🧭按钮🔘
-// 如【不需要显示导航🧭按钮🔘】 可将 cookie 的值从 true 改为 false
 
-// 是否（默认）开启成人🔞网站保护模式
-// 如【不需要开启成人网站保护模式】 可将 cookie 的值从 true 改为 false
+
+/*ProxyTools*/
+
+
+
+
+
+
+
+
+
 settingCookie('adultMode', 'false', '400');
-console.log('是否（默认）开启成人🔞网站保护模式：' + getCookie_('adultMode'))
-// 是否开启导航🧭按钮🔘 // 完全开启或禁用导航功能
-// 如【不需要开启导航🧭按钮🔘】可直接将 daohang_build() 进行注释
-// //daohang_build() 就像这样
-// 注释后将【无法快捷唤起导航详情页】且导航功能无法使用
-// 获取当前页面是否被嵌入在 iframe 中
+console.log('\u662f\u5426（\u9ed8\u8ba4）\u5f00\u542f\u6210\u4eba🔞\u7f51\u7ad9\u4fdd\u62a4\u6a21\u5f0f：' + getCookie_('adultMode'))
+
+
+
+
+
 // const isIframe = window.self !== window.top;
-// 只要当前页面不是在 iframe 中运行，就执行函数
+
 //if (!isIframe) {
 //}
-// 一些常量
+
 /* Start */
 
 var uBlockOrigin = {
-    // uBlockOrigin 默认脚本
+    
     // https://github.com/uBlockOrigin/uBOL-home/tree/main/chromium/rulesets/scripting/scriptlet
     // uBO Lite (uBOL), a permission-less MV3 API-based content blocker.
     // uBOL is entirely declarative, meaning there is no need for a permanent uBOL process for the filtering to occur, and CSS/JS injection-based content filtering is performed reliably by the browser itself rather than by the extension. This means that uBOL itself does not consume CPU/memory resources while content blocking is ongoing -- uBOL's service worker process is required only when you interact with the popup panel or the option pages.
     // uBOL does not require broad "read/modify data" permission at install time, hence its limited capabilities out of the box compared to uBlock Origin or other content blockers requiring broad "read/modify data" permissions at install time.
-    /*如若需同步至 https://greasyfork.org/zh-CN 则需将本常量删除；
-     这将导致审核不通过且脚本有被 GreasyFork 管理员 删除的风险；
-    */
+    
+
+
     chn0abortcurrentscript: "https://limbopro.com/Adguard/scripting/scriptlet/chn-0.abort-current-script.js", // chn-0.abort-current-script.js
     chn0setconstant: "https://limbopro.com/Adguard/scripting/scriptlet/chn-0.set-constant.js", // chn-0.set-constant.js
     abortcurrentscript: "https://limbopro.com/Adguard/scripting/scriptlet/default.abort-current-script.js", // abort-current-script
@@ -326,38 +326,38 @@ var uBlockOrigin = {
 }
 
 var js_common = {
-    crisp: 'https://limbopro.com/Adguard/crisp.js' // crisp 聊天系统 chat
+    crisp: 'https://limbopro.com/Adguard/crisp.js' 
 }
 
 var css_common = {
     //General element hiding rules
-    /*如若需同步至 https://greasyfork.org/zh-CN 则需将本常量删除；
-     这将导致审核不通过且脚本有被 GreasyFork 管理员 删除的风险；
-    */
+    
+
+
     gehr: "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/CSS/Adblock4limbo.user.css"
 }
-// 暂时 third_party_fileX('link', css_common.gehr, 'head'); // 动态引入 ublcok origin 通用去广告样式；
-// third_party_fileX("script", js_common.crisp, "head"); // 动态引入 crisp 聊天系统；
-// 油猴用户（桌面浏览器用户）可通过 // 注释上述代码来禁用Crisp；
-// Qx/Shadrowrocket/Surge/Loon 等代理软件用户可通过添加分流来禁用Crisp；（分流类型选择 host-keyword, crisp, reject）;
+
+
+
+
 /* End */
 
 var adsMax = {
     js: {
         //functionx: "https://greasyfork.org/scripts/477474-functionx4limbo-x/code/functionx4limboX.user.js",
-        //duboku: "https://limbopro.com/Adguard/duboku.js", // 独播库
-        avple: "https://limbopro.com/Adguard/avple.js", // avple 同步至 Greasy 时需注释
-        contentFarm: "https://limbopro.com/Adguard/contentFarm.js", // 内容农场
+        
+        avple: "https://limbopro.com/Adguard/avple.js", 
+        contentFarm: "https://limbopro.com/Adguard/contentFarm.js", 
         //contentFarm: 'https://greasyfork.org/scripts/442253-%E5%B1%8F%E8%94%BD%E5%86%85%E5%AE%B9%E5%86%9C%E5%9C%BA-with-%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC/code/%E5%B1%8F%E8%94%BD%E5%86%85%E5%AE%B9%E5%86%9C%E5%9C%BA%EF%BC%88with%20%E6%B2%B9%E7%8C%B4%E8%84%9A%E6%9C%AC%EF%BC%89.user.js',
     },
     css: {
-        globalcss: "https://limbopro.com/CSS/Adblock4limbo.user.css", // 全局
-        weblistads: "https://limbopro.com/CSS/Adblock4limbo.weblist.user.css", // 全局
-        othercss: ".jable_css { background: rgb(0, 172, 106) important; border-right:6px solid #28a745 !important;} .fontColor {color:green !important}", // 按钮输入框块等元素类
+        globalcss: "https://limbopro.com/CSS/Adblock4limbo.user.css", 
+        weblistads: "https://limbopro.com/CSS/Adblock4limbo.weblist.user.css", 
+        othercss: ".jable_css { background: rgb(0, 172, 106) important; border-right:6px solid #28a745 !important;} .fontColor {color:green !important}", 
         libvio: ".container > .t-img-box:first-child, .hidden-log ,a[target=\"_blank\"] > .img-responsive ,.advertise ,#adsbox ,.t-img-box ,.inner-advertise ,.advertise  {display: none! important;}", // libvio
-        goole: "#tvcap,[data-text-ad] {display:none !important}", // 谷歌搜索广告
+        goole: "#tvcap,[data-text-ad] {display:none !important}", 
         avple: "#adsbox,.asg-overlay,.jss20,.jss13,iframe,span[class*=MuiSkeleton-root],.jss16 ,.MuiSkeleton-pulse.jss12.MuiSkeleton-rect.MuiSkeleton-root,[id*=KnvW],img[src*=\".gif\"],iframe[data-width] {display: none! important;}", // avple
-        btbdys: "div[style*='z-index:999'],.artplayer-plugin-ads, .artplayer-plugin-ads, *#ad-float, a[href*='z2py'], a[href*='dodder'], .ayx[style^=\"position\: fixed;bottom\"],#ad-index,#adsbox,.ayx[style=\"display:block;\"],.ayx[style^=\"position: fixed;bottom\"],a[target*=_new] {display:none !important;}", // 哔滴影视
+        btbdys: "div[style*='z-index:999'],.artplayer-plugin-ads, .artplayer-plugin-ads, *#ad-float, a[href*='z2py'], a[href*='dodder'], .ayx[style^=\"position\: fixed;bottom\"],#ad-index,#adsbox,.ayx[style=\"display:block;\"],.ayx[style^=\"position: fixed;bottom\"],a[target*=_new] {display:none !important;}", // \u54d4\u6ef4\u5f71\u89c6
         switch: ".switch {display:none !important}",
         ddrk: "div#afc_sidebar_2842, div.cfa_popup, div[class*='popup'], #sajdhfbjwhe, #kasjbgih, #fkasjgf, img[src*='bcebos'] {opacity:0% !important; pointer-events: none !important;}",
         baidu_zhidao: "div[class$='-ecom-ads'], div[class*='fc-'][tplid], .wgt-ads {display :none !important; pointer-events: none !important;}",
@@ -366,11 +366,11 @@ var adsMax = {
         ddrk2: "body,div.post-content,a {overflow-x:hidden !important;}", // ddys
         jable: "#footer1,#btimgid1,body {overflow-x:hidden;} div.site-content {overflow-x:hidden!important;} div.text-center > a[target=_blank], li[class*='nav-item'] >  a[target=_blank], div.asg-interstitial, div.asg-interstitial__mask, div[class*=\"exo\"], .exo-native-widget-outer-container, a[href*=\"trwl1\"], div[data-width=\"300\"], div.text-center.mb-e-30, div[data-width*=\"300\"], div[style*=\"300px\"], section[class*=\"justify\"], iframe[width=\"728\"][height=\"90\"], #site-content > div.container > section.pb-3.pb-e-lg-40.text-center, a[href*=\"\?banner=\"],[class*=\"root--\"],.badge,a[href=\"http\:\/\/uus52\.com/\"] {display :none !important; pointer-events: none !important;}", // Jable.tv
         tvn: "img[src*='gif'] {display:none !important; pointer-events:none important;}",
-        comic_18: "div.div2_sticky2, p > a[target=_blank], div.modal-body > a[target=_blank], li[class*='pop'] > a[target=_blank], li[class*='top'] > a[target=_blank], .modal-backdrop,[data-height*='90'],div[data-height='250'][data-width='300'],a[href^='http']:not([href*='18comic.']) > img ,#adsbox ,a[target='_blank'][rel*='nofollow'] > img[src*='.gif'] ,#guide-modal ,iframe[width='300'][height='250'] ,.modal-body > ul.pop-list,.adsbyexoclick,div[data-group^='skyscraper_'],.bot-per,.top-a2db,a[href*='.taobao.com'],div[data-height='264'][data-width='956'],div[style^='position: fixed; top:'],.bot-per.visible-xs.visible-sm  {display: none !important; pointer-events: none !important;}", // 555电影网
-        dy555: "div.module {z-index:1!important} div.popup.popup-tips.none.popupShow, a[target=\"_blank\"] img,.playtop.col-pd,a[href*=\"?channelCode=\"] > img[src*=\".com:\"],#adsbox,div.myui-panel.myui-panel-bg.clearfix.wapad {display:none !important}", // 555影院
-        wnacg: "div > img[src*='gif'],div.sh,div > a[target='_blank'] > img {display:none !important}", // 绅士漫画
-        manhuapicanone: "li[class*=lindex],.row.alert,.my-insert-flag,[role=alert],img[src*=gif] {display:none !important; pointer-events: none !important;} ", // 嗶咔picacg免費網頁版
-        manhuapicaheight: "/*li[class*=lindex],*/.row.alert,.my-insert-flag,[role=alert],img[src*=gif] {height:0px !important} ", // 嗶咔picacg免費網頁版
+        comic_18: "div.div2_sticky2, p > a[target=_blank], div.modal-body > a[target=_blank], li[class*='pop'] > a[target=_blank], li[class*='top'] > a[target=_blank], .modal-backdrop,[data-height*='90'],div[data-height='250'][data-width='300'],a[href^='http']:not([href*='18comic.']) > img ,#adsbox ,a[target='_blank'][rel*='nofollow'] > img[src*='.gif'] ,#guide-modal ,iframe[width='300'][height='250'] ,.modal-body > ul.pop-list,.adsbyexoclick,div[data-group^='skyscraper_'],.bot-per,.top-a2db,a[href*='.taobao.com'],div[data-height='264'][data-width='956'],div[style^='position: fixed; top:'],.bot-per.visible-xs.visible-sm  {display: none !important; pointer-events: none !important;}", 
+        dy555: "div.module {z-index:1!important} div.popup.popup-tips.none.popupShow, a[target=\"_blank\"] img,.playtop.col-pd,a[href*=\"?channelCode=\"] > img[src*=\".com:\"],#adsbox,div.myui-panel.myui-panel-bg.clearfix.wapad {display:none !important}", 
+        wnacg: "div > img[src*='gif'],div.sh,div > a[target='_blank'] > img {display:none !important}", 
+        manhuapicanone: "li[class*=lindex],.row.alert,.my-insert-flag,[role=alert],img[src*=gif] {display:none !important; pointer-events: none !important;} ", 
+        manhuapicaheight: "/*li[class*=lindex],*/.row.alert,.my-insert-flag,[role=alert],img[src*=gif] {height:0px !important} ", 
         dmm: "",
         /* @media (min-width:640px){.sm\\:hidden{margin:6px 0 0;padding:0;display:flex !important}} */
         missav: 'div.lg\\:hidden,div.space-y-5 > div, ul.mb-4 > li > a {display:none !important;pointer-events:none !important}body{overflow-x:hidden}', //  MissAVX
@@ -388,13 +388,13 @@ var adsMax = {
         pornhubx: ".clearfix.watchpageAd,ins.adsbytrafficjunky,ins.adsbytrafficjunky~.tjLinksWrapper{display:none!important}  div.y20lkk9odsf6bxapqkvaa.clearfix > ins.adsbytrafficjunky[data-spot-id=\"981\"][data-site-id=\"23\"][data-height=\"99px\"][data-width=\"305px\"],.topAdContainter, a[href*='ads'], div.adContainer.clearfix.noBottom, .adContainer.clearfix.middleVideoAdContainer, div.adContainer.clearfix.noBottom, a[href*='fuck'][target='_blank'], [data-href][target='_blank'],iframe, a.ad#link, #header.hasAdAlert {grid-template-rows:60px 40px 0px !important} div.hd.clear, div > img[data-title][srcset], #js-networkBar,div#abAlert, .adsbytrafficjunky, #pb_template, .sponsor-text, #adsbox, .abAlertShown, .abAlertInner, #main-container > .abovePlayer, [rel*='noopener nofollow'],a[href^=\"http://ads.trafficjunky.net/\"], .topAdContainter,.adsbytrafficjunky,.ad-link  {height:0px !important; display:none !important; pointer-events:none;}", // pornhub
         t66y: "div.content-box > div.static-container-4,div.tips[style*='auto'],div[class*=ftad-item] {height:0px !important; display:none !important; pointer-events:none;}", // pornhub
         xchina: "div.static-container-5, div.static-container-8 {display:none !important; pointer-events:none !important;}",
-        instagram: "div._aagw {display:none !important}", // 网页版Instagram不能复制图片的问题
+        instagram: "div._aagw {display:none !important}", 
         ttsp: "div#playad1,a[href*=\"8616.tech\"],.play_list_adbox,#adsbox,.ads_all > .ads_w,.ads_box,.right_ads {display:none !important}",
         tz659: "img[src*='mt2.jpg'],img[src*='pf.gif'],[src*='.gif'] {display:none !important}",
         anime: "div[id*=ad] {display:none !important}",
-        yhdmp: ".yrtjbmnk_b, .hvitsutz_b {display :none !important; pointer-events: none !important;}", // 樱花动漫
-        //nivod: "[style='text-align: center; margin-top: 30px;'], iframe, img[src*=gif], .video-ad, .nav-ads, #adDiv, .v-ad, .ad-text, #video-container + ul[style^=\"width:\"] > li > img {display: none !important; pointer-events:none important;}", // 泥巴影视视频左上角水印贴片 nivod
-        nivod: "img[src*='1a732eeb1adb'], img[src*='49e8abd32d13'], span[style*='1a2d'],span[style*='0891'],[style='text-align: center; margin-top: 30px;'],.qy20-h-carousel__li:nth-child(-n+2), .qy20-h-carousel__li:nth-child(-1n+2), span[style*='d92ea585-0'],span[style*='3db8c0fd-218f-491f-b2b0-2057bd401a2d'], iframe, img[src*=gif], .video-ad, .nav-ads, #adDiv, .v-ad, .ad-text, #video-container + ul[style^=\"width:\"] > li > img {display: none !important; pointer-events:none important;}", // 泥巴影视视频左上角水印贴片 nivod
+        yhdmp: ".yrtjbmnk_b, .hvitsutz_b {display :none !important; pointer-events: none !important;}", 
+        
+        nivod: "img[src*='1a732eeb1adb'], img[src*='49e8abd32d13'], span[style*='1a2d'],span[style*='0891'],[style='text-align: center; margin-top: 30px;'],.qy20-h-carousel__li:nth-child(-n+2), .qy20-h-carousel__li:nth-child(-1n+2), span[style*='d92ea585-0'],span[style*='3db8c0fd-218f-491f-b2b0-2057bd401a2d'], iframe, img[src*=gif], .video-ad, .nav-ads, #adDiv, .v-ad, .ad-text, #video-container + ul[style^=\"width:\"] > li > img {display: none !important; pointer-events:none important;}", 
         _91short: "a[href*=lhiefl], a[href*=lol], div.shortcuts-mobile-overlay,div.xtbhkpvx_b,a[href*=cpa],img[src*=gif],#adsbox, div.adm {display:none !important; pointer-events: none !important;}",
         xiaobaotv: "",
         cupfoxapp: ".head_ad {display:none !important; pointer-events: none !important;}",
@@ -429,24 +429,24 @@ var adsMax = {
         diyibanzhu: "#adsbox, .slide-ad {height:0px; display:none !important; pointer-events: none !important;}",
         alicesw: "ul.itemg {display:none !important; pointer-events: none !important;} a[target='_zblank'] {height:0px; display:none !important; pointer-events: none !important;}",
         novel543: "iframe, div#adfoot, div.px-3.py-3, #adfoot, .gadBlock {height:0px; display:none !important; pointer-events: none !important;}"
-        //button_common: "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;" // 按钮/输入框通用样式
+        
     },
     function: {
     }
 }
-/*
-loadCSS(adsMax.css.globalcss, () => {
-    //   console.log('CSS 已生效');
-    //  自行去导航里的工具箱开启
-})
-*/
-/*
-loadCSS(adsMax.css.weblistads, () => {
-    console.log('CSS 已生效');
-})
-*/
 
-css_adsRemove(adsMax.css.othercss, 0, 'othercss') // 引用全局样式
+
+
+
+
+
+
+
+
+
+
+
+css_adsRemove(adsMax.css.othercss, 0, 'othercss') 
 
 function values() {
     var adsDomain = [
@@ -550,12 +550,12 @@ function values() {
         "zhihu"
     ]
     var url = document.location.href;
-    console.log("URL : " + url); // 看看当前 URL
+    console.log("URL : " + url); 
     var i;
     for (i = 0; i < adsDomain.length; i++) {
         if (url.indexOf(adsDomain[i]) !== -1) {
-            var values = adsDomain[i]; // 释放参数值
-            console.log("Catch it : " + values) // 看看控制台输出了个啥
+            var values = adsDomain[i]; 
+            console.log("Catch it : " + values) 
         }
     }
     return values;
@@ -563,7 +563,7 @@ function values() {
 
 
 
-function adsDomain_switch(x) { // 匹配参数值 执行相应函数
+function adsDomain_switch(x) { 
     switch (x) {
         case 'pornhub':
             window.addEventListener('load', function () {
@@ -571,10 +571,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 //tag_adsRemove("script", "ads_batch");
                 const custom_style_values_pb = "right: 0px !important; padding: 0 !important; position: relative !important;"
                 css_adsRemove(adsMax.css.pornhubx, 500, "pornhubX");
-                // 页面加载完成后执行
-                // 精准选中所有 TJ 广告容器
+                
+                
                 document.querySelectorAll('ins.adsbytrafficjunky').forEach(ins => {
-                    // 移除整个外层 div（包含随机 class 的那个）
+                    
                     const container = /*ins.closest('div.clearfix') ||*/ ins.parentElement;
                     if (container) container.remove();
                 });
@@ -582,10 +582,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     let ads_selector = [".topAdContainter", "a[href*='ads']", "a[href*='fuck']", "a[href*='ad']", "div.adContainer.clearfix.noBottom", ".adContainer.clearfix.middleVideoAdContainer"];
                     let ads = setInterval(() => {
                         ads_selector.forEach((x) => { selector_one_by_one(x) })
-                        console.log("清理还在继续..." + x)
+                        console.log("\u6e05\u7406\u8fd8\u5728\u7ee7\u7eed..." + x)
                         if (document.querySelectorAll(ads_selector).length == 0) {
                             clearInterval(ads)
-                            console.log("清理计时器，ads移除完毕...")
+                            console.log("\u6e05\u7406\u8ba1\u65f6\u5668，ads\u79fb\u9664\u5b8c\u6bd5...")
                         }
                     }, 1000)
                 }, 100)
@@ -598,7 +598,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case 'xchina.co':
             css_adsRemove(adsMax.css.xchina);
             window.addEventListener('load', function () {
-                // 小说页面广告
+                
                 if (document.querySelectorAll('div.fiction-banner')) {
                     document.querySelectorAll('div.fiction-banner').forEach(box => {
                         if (box.querySelector('iframe[src*="magsrv.com"]')) {
@@ -606,7 +606,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         }
                     })
                 }
-                // 包含 static-container-4 或包含 magsrv.com iframe 的 content-box 都删掉
+                
                 if (document.querySelectorAll('.content-box')) {
                     document.querySelectorAll('.content-box').forEach(box => {
                         if (box.querySelector('.static-container-4')) {
@@ -621,7 +621,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             //cloudflare_captchaBypass();
             css_adsRemove(adsMax.css.porna91);
             //_91porn_videoplay_ads();
-            // 播放页空白
+            
             document.querySelectorAll("br").forEach((x) => {
                 if (x.clientHeight = 0) {
                     x.remove()
@@ -632,40 +632,40 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             //cloudflare_captchaBypass();
             css_adsRemove(adsMax.css.porny91);
             //_91porn_videoplay_ads();
-            // 播放页空白
+            
             document.querySelectorAll("br").forEach((x) => {
                 if (x.clientHeight = 0) {
                     x.remove()
                 }
             })
-            /**
- * 关闭指定的 Bootstrap 模态框（仅使用官方 API：BS5 / BS4）
- *
- * @param {string} selector - 必需的 CSS 选择器，支持多个用逗号分隔
- *                            示例: '#myModal', '.modal', '#m1, #m2'
- * @returns {void}
- *
- * @example
- * closeBootstrapModal('#loginModal');
- * closeBootstrapModal('.modal.show, #alertModal');
- */
+            
+
+
+
+
+
+
+
+
+
+
             function closeBootstrapModal(selector) {
                 'use strict';
-                // 1. 参数校验
+                
                 if (typeof selector !== 'string' || !selector.trim()) {
-                    console.warn('closeBootstrapModal: 必须提供有效的选择器字符串');
+                    console.warn('closeBootstrapModal: \u5fc5\u987b\u63d0\u4f9b\u6709\u6548\u7684\u9009\u62e9\u5668\u5b57\u7b26\u4e32');
                     return;
                 }
-                // 2. 解析多个选择器
+                
                 const selectors = selector
                     .split(',')
                     .map(s => s.trim())
                     .filter(s => s);
                 if (!selectors.length) {
-                    console.warn('closeBootstrapModal: 解析后无有效选择器');
+                    console.warn('closeBootstrapModal: \u89e3\u6790\u540e\u65e0\u6709\u6548\u9009\u62e9\u5668');
                     return;
                 }
-                // 3. 获取所有匹配元素并去重
+                
                 const elements = Array.from(
                     new Set(
                         selectors.flatMap(sel =>
@@ -674,27 +674,27 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     )
                 );
                 if (!elements.length) {
-                    console.log('closeBootstrapModal: 未找到匹配的元素');
+                    console.log('closeBootstrapModal: \u672a\u627e\u5230\u5339\u914d\u7684\u5143\u7d20');
                     return;
                 }
-                // 4. 逐个尝试关闭（仅使用官方 API）
+                
                 elements.forEach(modal => {
                     let closed = false;
-                    // === Bootstrap 5 原生 API ===
+                    
                     if (!closed && typeof bootstrap !== 'undefined' && bootstrap.Modal) {
                         const instance = bootstrap.Modal.getInstance(modal);
                         if (instance) {
                             instance.hide();
-                            console.log('Bootstrap 5: instance.hide() 已调用', modal);
+                            console.log('Bootstrap 5: instance.hide() \u5df2\u8c03\u7528', modal);
                             closed = true;
                         } else {
-                            // 尝试创建新实例并关闭（适用于未初始化但结构正确的 modal）
+                            
                             try {
                                 new bootstrap.Modal(modal).hide();
-                                console.log('Bootstrap 5: 新实例 hide() 已调用', modal);
+                                console.log('Bootstrap 5: \u65b0\u5b9e\u4f8b hide() \u5df2\u8c03\u7528', modal);
                                 closed = true;
                             } catch (e) {
-                                console.warn('Bootstrap 5: 创建实例失败', e, modal);
+                                console.warn('Bootstrap 5: \u521b\u5efa\u5b9e\u4f8b\u5931\u8d25', e, modal);
                             }
                         }
                     }
@@ -702,41 +702,41 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     if (!closed && typeof $ !== 'undefined' && $.fn.modal) {
                         try {
                             $(modal).modal('hide');
-                            console.log('jQuery: modal("hide") 已调用', modal);
+                            console.log('jQuery: modal("hide") \u5df2\u8c03\u7528', modal);
                             closed = true;
                         } catch (e) {
-                            console.warn('jQuery modal("hide") 失败', e, modal);
+                            console.warn('jQuery modal("hide") \u5931\u8d25', e, modal);
                         }
                     }
-                    // === 若都失败，仅记录警告 ===
+                    
                     if (!closed) {
-                        console.warn('closeBootstrapModal: 无法关闭模态框（无可用 Bootstrap API）', modal);
+                        console.warn('closeBootstrapModal: \u65e0\u6cd5\u5173\u95ed\u6a21\u6001\u6846（\u65e0\u53ef\u7528 Bootstrap API）', modal);
                     }
                 });
             }
-            // 或者绑定到某个事件
+            
             document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBootstrapModal('.modal.show,div.skip-btn'); });
             setTimeout(() => {
-                closeBootstrapModal('.modal.show,div.skip-btn') // 关闭模态框
-                _91porny_dl() // 下载按钮
-                if (document.querySelector('div.skip-btn.cursor-p')) { // 跳过广告按钮
+                closeBootstrapModal('.modal.show,div.skip-btn') 
+                _91porny_dl() 
+                if (document.querySelector('div.skip-btn.cursor-p')) { 
                     document.querySelector('div.skip-btn.cursor-p').click()
                 }
             }, 2000);
             document.addEventListener('DOMContentLoaded', function () {
                 this.setTimeout(() => {
-                    closeBootstrapModal('.modal.show,div.skip-btn') // 关闭模态框
-                    _91porny_dl() // 下载按钮
-                    if (document.querySelector('div.skip-btn.cursor-p')) { // 跳过广告按钮
+                    closeBootstrapModal('.modal.show,div.skip-btn') 
+                    _91porny_dl() 
+                    if (document.querySelector('div.skip-btn.cursor-p')) { 
                         document.querySelector('div.skip-btn.cursor-p').click()
                     }
                 });
             });
             window.addEventListener('load', function () {
                 this.setTimeout(() => {
-                    closeBootstrapModal('.modal.show,div.skip-btn') // 关闭模态框
-                    _91porny_dl() // 下载按钮
-                    if (document.querySelector('div.skip-btn.cursor-p')) { // 跳过广告按钮
+                    closeBootstrapModal('.modal.show,div.skip-btn') 
+                    _91porny_dl() 
+                    if (document.querySelector('div.skip-btn.cursor-p')) { 
                         document.querySelector('div.skip-btn.cursor-p').click()
                     }
                 });
@@ -757,16 +757,16 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             //cloudflare_captchaBypass();
             css_adsRemove(adsMax.css.porn91);
             let url91 = document.location.href;
-            if (url91.includes('view_')) {  // 推荐用 includes，更简洁
+            if (url91.includes('view_')) {  
                 const timer = setInterval(() => {
                     const skipBtn = document.querySelector('div.preroll-skip-button');
                     if (skipBtn) {
                         skipBtn.click();
-                        clearInterval(timer);  // 点击成功后立即停止轮询
-                        console.log('广告已自动跳过');
+                        clearInterval(timer);  
+                        console.log('\u5e7f\u544a\u5df2\u81ea\u52a8\u8df3\u8fc7');
                     }
-                }, 500);  // 500ms 比 1000ms 更灵敏，用户体验更好
-                // 可选：设置最长等待时间（如15秒后自动停止，防止死循环）
+                }, 500);  
+                
                 setTimeout(() => clearInterval(timer), 15000);
             }
             setTimeout(() => {
@@ -802,13 +802,13 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                          document.querySelector('video').setAttribute('loop', '')
                      }
                      */
-                    console.log("画面增强设置成功...")
+                    console.log("\u753b\u9762\u589e\u5f3a\u8bbe\u7f6e\u6210\u529f...")
                     clearInterval(www)
                 }
             }, 1000)
             document.querySelectorAll('div.module').forEach((x) => { x.style.zIndex = 1 });
             css_adsRemove(adsMax.css.dy555, 0, "555dy")
-            document.querySelectorAll('.popup-btn.close-pop')[0].click(); //模拟点击
+            document.querySelectorAll('.popup-btn.close-pop')[0].click(); 
             break;
         case 'wnacg':
             css_adsRemove(adsMax.css.wnacg);
@@ -850,11 +850,11 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 window.location.href.search(regex) !== -1
                 if (window.location.href.search(regex) !== -1) {
                     css_adsRemove(adsMax.css.baidu_search);
-                    console.log('移除搜索结果广告🪧...')
+                    console.log('\u79fb\u9664\u641c\u7d22\u7ed3\u679c\u5e7f\u544a🪧...')
                 } else {
                     adsDomain_switch("zhidao")
                     css_adsRemove(adsMax.css.baidu_index);
-                    console.log('移首页广告🪧...')
+                    console.log('\u79fb\u9996\u9875\u5e7f\u544a🪧...')
                 }
             });
             break;
@@ -884,7 +884,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case 'ntdm9':
             css_adsRemove(adsMax.css.ntdm9);
             const a = document.getElementsByClassName("yammohxz_b");
-            addEventListener_defuser("touchend"); // 打断监听器
+            addEventListener_defuser("touchend"); 
             for (i = 0; i < a.length; i++) {
                 a[i].style = "display: none !important; z-index:-114154; display:block; width:0vw; height:0";
             }
@@ -894,11 +894,11 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             break;
         case 'jable': // 2333
             console.log("IT'S JABLE");
-            // 父节点
+            
             function removeAllIframesAndParents() {
                 const iframes = document.querySelectorAll('iframe');
                 iframes.forEach(iframe => {
-                    // 防止误删 document.body 或 document.documentElement
+                    
                     const parent = iframe.parentElement;
                     if (parent && parent !== document.body && parent !== document.documentElement) {
                         parent.remove();
@@ -907,107 +907,107 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     }
                 });
             }
-            // 1. 立即执行一次清空现有 iframe
+            
             removeAllIframesAndParents();
-            // 2. 创建观察者，持续监听后续动态插入的 iframe
+            
             const observer = new MutationObserver((mutations) => {
                 removeAllIframesAndParents();
             });
-            // 开始监听整个页面 DOM 树的变化
+            
             observer.observe(document.documentElement, {
                 childList: true,
                 subtree: true
             });
-            autoRemoveElements('iframe,footer#footer1,div#btimgid1,div[style*="position: fixed"][style*="bottom: 0px"]') // 给镜像站用
-            window_open_defuser(); // 打断 window.open 施法
+            autoRemoveElements('iframe,footer#footer1,div#btimgid1,div[style*="position: fixed"][style*="bottom: 0px"]') 
+            window_open_defuser(); 
 
-            /*
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
             window.onload = function () {
-                // 移除广告
-                // 找到包含特定跳转链接的 <a> 标签
+                
                 const targetLink = document.querySelector('a[href*="9432b3b0-661c-4d05-9552-29757dafc4cb"]');
-                // 如果存在，则向上找到外层 col-6 容器并移除
                 if (targetLink) {
                     const container = targetLink.closest('.col-6.col-sm-4.col-lg-12');
                     if (container) {
                         container.remove();
-                        console.log('广告元素已移除');
+                        console.log('\u5e7f\u544a\u5143\u7d20\u5df2\u79fb\u9664');
                     }
                 }
-                // 新增快进快退
-                (function () {
-                    fastForward('#player', 'section.pb-3.pb-e-lg-30');
-                })();
-                // 快进快退结束
-                if (document.location.href.search('search') !== -1) {
-                    let regex = /.*\/search\//;
-                    let code = window.location.pathname.replace(regex, '').replace('/', '').toLowerCase()
-                    setTimeout(() => {
-                        tmd('#list_videos_videos_list_search_result > nav', code, '试试其他搜索：');
-                    }, 2000)
-                    console.log("生成搜索链接🔗");
-                }
-                if (document.querySelector('.plyr__poster') !== null) { // 在其他站点播放
-                    let regex = /.*\/videos\//;
-                    let code = window.location.pathname.replace(regex, '').replace('/', '').toLowerCase();
-                    setTimeout(() => {
-                        if (document.querySelector('#p1') == null) {
-                            console.log('开始生成在线预览链接...')
-                            tmd('h4', code, '在其他站点播放：');
-                        }
-                        console.log("生成在其他站点播放链接🔗");
-                    }, 3000)
-                }
-            }() */
-
-            window.onload = function () {
-                // 1. 移除广告
-                const targetLink = document.querySelector('a[href*="9432b3b0-661c-4d05-9552-29757dafc4cb"]');
-                if (targetLink) {
-                    const container = targetLink.closest('.col-6.col-sm-4.col-lg-12');
-                    if (container) {
-                        container.remove();
-                        console.log('广告元素已移除');
-                    }
-                }
-                // 2. 新增快进快退
+                
                 if (typeof fastForward === 'function') {
                     fastForward('#player', 'section.pb-3.pb-e-lg-30');
                 }
-                // 3. 搜索页处理
+                
                 if (document.location.href.search('search') !== -1) {
                     let regex = /.*\/search\//;
                     let code = window.location.pathname.replace(regex, '').replace('/', '').toLowerCase();
                     setTimeout(() => {
                         if (typeof tmd === 'function') {
-                            tmd('#list_videos_videos_list_search_result > nav', code, '试试其他搜索：');
+                            tmd('#list_videos_videos_list_search_result > nav', code, '\u8bd5\u8bd5\u5176\u4ed6\u641c\u7d22：');
                         }
                     }, 2000);
-                    console.log("生成搜索链接🔗");
+                    console.log("\u751f\u6210\u641c\u7d22\u94fe\u63a5🔗");
                 }
-                // 4. 视频播放页处理
+                
                 if (document.querySelector('.plyr__poster') !== null) {
                     let regex = /.*\/videos\//;
                     let code = window.location.pathname.replace(regex, '').replace('/', '').toLowerCase();
                     setTimeout(() => {
                         if (document.querySelector('#p1') === null) {
-                            console.log('开始生成在线预览链接...');
+                            console.log('\u5f00\u59cb\u751f\u6210\u5728\u7ebf\u9884\u89c8\u94fe\u63a5...');
                             if (typeof tmd === 'function') {
-                                tmd('h4', code, '在其他站点播放：');
+                                tmd('h4', code, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e：');
                             }
                         }
-                        console.log("生成在其他站点播放链接🔗");
+                        console.log("\u751f\u6210\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e\u94fe\u63a5🔗");
                     }, 3000);
                 }
             };
-            // 子域名跳转至主域名 jable.tv
+            
             if (/\b(.*\.)(jable\.tv.*)\b/i.test(window.location.href.toLowerCase())) {
                 console.log(window.location.href.toLowerCase())
                 let url_jable_rewrite = window.location.href.toLowerCase().replace(/https:\/\/\w{2,3}\./i, "https://")
                 console.log(url_jable_rewrite)
                 window.location.replace(url_jable_rewrite)
             }
-            // 去除首页广告
+            
             if (document.querySelectorAll('div.col-6.col-sm-4.col-lg-3').length > 0) {
                 document.querySelectorAll('div.col-6.col-sm-4.col-lg-3').forEach((x) => { // xxx
                     if (x.querySelectorAll("[target='_blank']").length > 0) {
@@ -1026,33 +1026,33 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     let cssText = "margin-left: 5px; margin-top: 5px; position: static; font-size: smaller !important; background: #2563eb !important; margin-right: 5px; padding: 6px 6px 6px 6px; display: inline-block; color: white; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
                     let cssText2 = "width:72px; margin-left: 5px; margin-top: 5px; position: static; font-size: smaller !important; background: #2563eb !important; margin-right: 5px; padding: 6px 6px 6px 6px; display: inline-block; color: white; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
                     ele_dynamicAppend("div.header-left > h6", "onclick", "code", cssText2, "", "avCodeCopy", 13, "input");
-                    ele_dynamicAppend("div.header-left > h6", "onclick", "复制番号", cssText, "", "copyavCode", 14, "button");
+                    ele_dynamicAppend("div.header-left > h6", "onclick", "\u590d\u5236\u756a\u53f7", cssText, "", "copyavCode", 14, "button");
                     ele_dynamicAppend("div.header-left > h6", "onclick", "", cssText, "", "copy", 15, "input");
-                    ele_dynamicAppend("div.header-left > h6", "onclick", "复制M3U8文件地址", cssText, "", "jablex", 16, "button")
-                    ele_dynamicAppend("div.header-left > h6", "onclick", "在线下载本视频", cssText, "", "onlinedl", 17, "button");
+                    ele_dynamicAppend("div.header-left > h6", "onclick", "\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740", cssText, "", "jablex", 16, "button")
+                    ele_dynamicAppend("div.header-left > h6", "onclick", "\u5728\u7ebf\u4e0b\u8f7d\u672c\u89c6\u9891", cssText, "", "onlinedl", 17, "button");
                     var regex = /[a-zA-Z]{3,5}\-\d{3,5}/i
                     var avCode = document.querySelectorAll('h4')[0].innerText.match(regex)[0]
                     //let avCode = window.location.pathname.replace('/videos/', '').replace('/', '')
                     let input = document.querySelector('#avCodeCopy')
                     input.value = avCode
-                    // 添加监听器
-                    addListenerById("jablex", () => { copyText("copy", "jablex", "复制M3U8文件地址") }, 0);
+                    
+                    addListenerById("jablex", () => { copyText("copy", "jablex", "\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740") }, 0);
                     addListenerById("copyavCode", () => { avCodeCopy() }, 0);
                 }, 3000)
                 function avCodeCopy() {
-                    // 复制工作开始
+                    
                     let civ = document.querySelector('#avCodeCopy')
                     civ.select()
                     document.execCommand('copy')
-                    // 复制工作结束
-                    // 取消文本选中
+                    
+                    
                     window.getSelection().removeAllRanges();
-                    // 移除焦点，防止键盘弹出
+                    
                     document.activeElement.blur();
-                    document.querySelector('#copyavCode').innerHTML = '复制成功!'
+                    document.querySelector('#copyavCode').innerHTML = '\u590d\u5236\u6210\u529f!'
                     document.querySelector('#copyavCode').setAttribute('class', 'jable_css')
                     setTimeout(() => {
-                        document.querySelector('#copyavCode').innerHTML = '复制番号'
+                        document.querySelector('#copyavCode').innerHTML = '\u590d\u5236\u756a\u53f7'
                         document.querySelector('#copyavCode').className = ''
                     }, 1500)
                     //}, 0)
@@ -1060,13 +1060,13 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 setTimeout(() => {
                     repeat_regex.forEach(m3u8_tempt)
                     // online download button script
-                    // 获取按钮
+                    
                     const button = document.getElementById('onlinedl');
-                    // 动态创建样式
+                    
                     function createStyles() {
                         const style = document.createElement('style');
                         style.textContent = `
-                        /* 遮罩层样式 */
+                        /* \u906e\u7f69\u5c42\u6837\u5f0f */
                         .overlay {
                             display: none;
                         position: fixed;
@@ -1077,7 +1077,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         background: rgba(0, 0, 0, 0.5);
                         z-index: 999;
                 }
-                        /* 悬浮窗样式 */
+                        /* \u60ac\u6d6e\u7a97\u6837\u5f0f */
                         .modal {
                         height: 65%;
                         align-content: center;
@@ -1097,7 +1097,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         width: 90%;
                         animation: modalFadeIn 0.3s ease-out;
                 }
-                        /* 动画效果 */
+                        /* \u52a8\u753b\u6548\u679c */
                         @keyframes modalFadeIn {
                             from {
                             opacity: 0;
@@ -1150,58 +1150,58 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         document.head.appendChild(style);
                         return style;
                     }
-                    // 动态创建DOM元素
+                    
                     function createModalElements() {
-                        // 创建遮罩层
+                        
                         const overlay = document.createElement('div');
                         overlay.id = 'overlay';
                         overlay.className = 'overlay';
-                        // 创建悬浮窗
+                        
                         const modal = document.createElement('div');
                         modal.id = 'modal';
                         modal.className = 'modal';
                         modal.innerHTML = `
-                        <h3>✅ 已复制M3U8文件地址</h3>
-                        <p>1.点击下方按钮<span>跳转到在线解析网站 anyconv</>，<span>2.粘贴M3U8文件地址</>，3.然后点击<span>转换为MP4格式</>进行下载即可！<br><br>(P.S. 需要注意的是，使用在线解析下载长视频(大于128Mb)可能体验不佳或不如App，可查看更多下载方法选择合适的App下载长视频；点击页面上的非弹窗部分关闭本弹窗)</p>
-                        <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">跳转到下载网站 anyconv</a><br>
-                        <!-- <br><button class="close-btn" onclick="closeModal()">关闭</button> --!>
+                        <h3>✅ \u5df2\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740</h3>
+                        <p>1.\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae<span>\u8df3\u8f6c\u5230\u5728\u7ebf\u89e3\u6790\u7f51\u7ad9 anyconv</>，<span>2.\u7c98\u8d34M3U8\u6587\u4ef6\u5730\u5740</>，3.\u7136\u540e\u70b9\u51fb<span>\u8f6c\u6362\u4e3aMP4\u683c\u5f0f</>\u8fdb\u884c\u4e0b\u8f7d\u5373\u53ef！<br><br>(P.S. \u9700\u8981\u6ce8\u610f\u7684\u662f，\u4f7f\u7528\u5728\u7ebf\u89e3\u6790\u4e0b\u8f7d\u957f\u89c6\u9891(\u5927\u4e8e128Mb)\u53ef\u80fd\u4f53\u9a8c\u4e0d\u4f73\u6216\u4e0d\u5982App，\u53ef\u67e5\u770b\u66f4\u591a\u4e0b\u8f7d\u65b9\u6cd5\u9009\u62e9\u5408\u9002\u7684App\u4e0b\u8f7d\u957f\u89c6\u9891；\u70b9\u51fb\u9875\u9762\u4e0a\u7684\u975e\u5f39\u7a97\u90e8\u5206\u5173\u95ed\u672c\u5f39\u7a97)</p>
+                        <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">\u8df3\u8f6c\u5230\u4e0b\u8f7d\u7f51\u7ad9 anyconv</a><br>
+                        <!-- <br><button class="close-btn" onclick="closeModal()">\u5173\u95ed</button> --!>
                             `;
-                        // 添加到页面
+                        
                         document.body.appendChild(overlay);
                         document.body.appendChild(modal);
                         return { overlay, modal };
                     }
-                    // 执行函数
+                    
                     function executeFunction() {
                         document.getElementById('jablex').click()
-                        console.log('函数已执行');
-                        // 创建样式（只创建一次）
+                        console.log('\u51fd\u6570\u5df2\u6267\u884c');
+                        
                         if (!document.querySelector('style[data-modal-styles]')) {
                             const style = createStyles();
                             style.setAttribute('data-modal-styles', 'true');
                         }
-                        // 创建DOM元素（只创建一次）
+                        
                         if (!document.getElementById('modal')) {
                             createModalElements();
                         }
-                        // 显示悬浮窗
+                        
                         showModal();
                     }
-                    // 按钮点击事件
+                    
                     button.addEventListener('click', executeFunction);
-                    // 点击遮罩层关闭悬浮窗
+                    
                     document.addEventListener('click', function (e) {
                         if (e.target.id === 'overlay') {
                             closeModal();
                         }
                     });
-                    // ESC键关闭悬浮窗
+                    
                     document.addEventListener('keydown', function (e) {
                         if (e.key === 'Escape') {
                             closeModal();
                         }
                     });
-                    // 显示悬浮窗
+                    
                     function showModal() {
                         const overlay = document.getElementById('overlay');
                         const modal = document.getElementById('modal');
@@ -1210,7 +1210,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         if (modal !== null)
                             modal.style.display = 'block';
                     }
-                    // 关闭悬浮窗
+                    
                     function closeModal() {
                         const overlay = document.getElementById('overlay');
                         const modal = document.getElementById('modal');
@@ -1225,8 +1225,8 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case 'bdys':
             css_adsRemove(adsMax.css.btbdys, 0, "siwtch_button");
             css_adsRemove(adsMax.css.switch, 0, "switch_class")
-            //videoAds_accelerateSkip(0.1); // 视频广告加速
-            //setConstant(); // 视频广告加速
+            //videoAds_accelerateSkip(0.1); // \u89c6\u9891\u5e7f\u544a\u52a0\u901f
+            //setConstant(); // \u89c6\u9891\u5e7f\u544a\u52a0\u901f
             hrefAttribute_set();
             if (document.querySelectorAll('li[data-increase]')[1] !== null) {
                 document.querySelectorAll('li[data-increase]')[1].click()
@@ -1234,7 +1234,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             var url = document.location.href;
             if (url == "https://www.bdys10.com/" || url == "https://www.bdys03.com/") {
                 if (!document.getElementById("bdys")) {
-                    ele_dynamicAppend("div.container-xl", "onclick", "隐藏公告", "position:inherit; right:92px;" + "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;", "", "bdys", 1, "button");
+                    ele_dynamicAppend("div.container-xl", "onclick", "\u9690\u85cf\u516c\u544a", "position:inherit; right:92px;" + "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;", "", "bdys", 1, "button");
                     addListenerById("bdys", () => { notice_hidden("div.col-12") }, 2000);
                 }
                 if (getCookie_("hidden") == 1) {
@@ -1243,7 +1243,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             }
             break;
         case 'instagram':
-            // 解除 Instagram 桌面浏览器版禁用右键复制图片
+            
             css_adsRemove(adsMax.css.instagram);
             break;
         case 'ttsp':
@@ -1268,10 +1268,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 var userAgent = navigator.userAgent.toLowerCase();
                 if (/\b(mobile)\b/i.test(userAgent)) {
                     js_adsRemove(adsMax.js.contentFarm);
-                    console.log("getYou") // 手机用户 特别是苹果用户会正常加载内容农场脚本
+                    console.log("getYou") 
                 } else {
                     js_adsRemove(adsMax.js.contentFarm);
-                    console.log("PC端") // 啥也不做
+                    console.log("PC\u7aef") 
                 }
             });
             //var goole_selector = "h3,#bres,[class*='AuVD wHYlTd mnr-c']";
@@ -1284,12 +1284,12 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             css_adsRemove(adsMax.css.hltv);
             noWindowOpenIf(); // no-window-open-if
             break;
-        case 'nivod': // nbys 泥巴影视
+        case 'nivod': 
             css_adsRemove(adsMax.css.nivod);
             hrefAttribute_set();
-            setConstant('detailParams.is_ad_play', 'false'); // 泥巴影视PC版播放页视频广告加速
-            evaldataPrune(); // 泥巴影视移动版播放页视频广告加速
-            css_adsRemove(adsMax.css.nbys); // 网页图片广告
+            setConstant('detailParams.is_ad_play', 'false'); 
+            evaldataPrune(); 
+            css_adsRemove(adsMax.css.nbys); 
             setInterval(() => {
                 remove_parentElement_by_child('view.nut-swiper-item.slider-item', "img[src*='1a732eeb1adb']");
                 remove_parentElement_by_child('view.nut-swiper-item.slider-item', "img[src*='49e8abd32d13']");
@@ -1300,7 +1300,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             break;
         case '91short':
             css_adsRemove(adsMax.css._91short);
-            // 播放页GIF动图广告
+            
             const player_info = document.querySelectorAll("div.player-info,li.nav-menu-item")
             for (i = 0; i < player_info.length; i++) {
                 const selector = ['div > a[href][target=_blank]', 'a[href*=kyty]']
@@ -1308,9 +1308,9 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     player_info[i].style = "display: none !important;";
                 }
             }
-            // 多余的高
+            
             document.querySelector("div.highlight-box").style = "display: none !important;";
-            addEventListener_defuser("touchend"); // 打断监听器
+            addEventListener_defuser("touchend"); 
             break;
         case 'xiaobaotv':
             // nothing to do.
@@ -1349,9 +1349,9 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         if (x.className.search('vip|button') == -1) {
                             if (x.className !== 'active') {
                                 x.click()
-                                console.log('点击...')
+                                console.log('\u70b9\u51fb...')
                             }
-                            console.log('此前已点击...')
+                            console.log('\u6b64\u524d\u5df2\u70b9\u51fb...')
                             if (document.querySelector('.van-overlay').style.display !== 'none'
                             ) {
                                 document.querySelector('.van-overlay').click()
@@ -1368,10 +1368,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         a.href = 'https://www.iyf.tv/'
                         a.style = 'position:absolute;right:9px;top:0%;color:aqua;z-index:114154;'
                         a.id = id
-                        a.textContent = '返回首页🏠'
+                        a.textContent = '\u8fd4\u56de\u9996\u9875🏠'
                         let parentElement = document.querySelector(x)
                         parentElement.appendChild(a)
-                        console.log('生成首页按钮')
+                        console.log('\u751f\u6210\u9996\u9875\u6309\u94ae')
                     }
                     if (document.querySelector('#' + id)) {
                         console.log('Got u!')
@@ -1391,18 +1391,18 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             var currentUrl = window.location.href;
             setInterval(function () {
                 if (window.location.href !== currentUrl) {
-                    console.log('URL发生变化');
+                    console.log('URL\u53d1\u751f\u53d8\u5316');
                     newx();
                     currentUrl = window.location.href;
                 }
             }, 2000);
-            ////videoAds_accelerateSkip(0.1); // 视频广告加速
-            ////setConstant(); // 视频广告加速
+            
+            
             break;
         case 'cnys':
             // nothing to do.
-            //videoAds_accelerateSkip(0.1); // 视频广告加速
-            //setConstant(); // 视频广告加速
+            //videoAds_accelerateSkip(0.1); // \u89c6\u9891\u5e7f\u544a\u52a0\u901f
+            //setConstant(); // \u89c6\u9891\u5e7f\u544a\u52a0\u901f
             css_adsRemove(adsMax.css.cnys, 0, 'cnys')
             if (document.querySelectorAll('iframe')[2] !== null && document.querySelectorAll('iframe')[2] !== undefined) {
                 document.querySelectorAll('iframe')[2].style = 'opacity:0% !important; pointer-events: none !important;';
@@ -1443,7 +1443,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             break;
         case 'javbus':
             css_adsRemove(adsMax.css.javbus, 0, "javbus");
-            function javbus() { // 在番号详情页追加在线预览链接
+            function javbus() { 
                 setTimeout(() => {
                     let father = 'h3';
                     let code = window.location.pathname.replace('/', '')
@@ -1451,10 +1451,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     let regx = /[a-zA-Z]{2,6}\-\d{2,5}/i
                     if (url.search(regx) !== -1) {
                         setTimeout(() => {
-                            tmd(father, code, '在其他站点播放: ')
+                            tmd(father, code, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e: ')
                         }, 1000)
                     } else {
-                        console.log('当前网站不不匹配')
+                        console.log('\u5f53\u524d\u7f51\u7ad9\u4e0d\u4e0d\u5339\u914d')
                     }
                 }, 2000)
             }
@@ -1467,7 +1467,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     || document.querySelector('.panel-block.first-block .value')?.textContent.trim();
                 console.log(javCode); // NTSU-156
                 if (javCode !== null) {
-                    tmd_land('h2.title', javCode, '在其他站点播放: ')
+                    tmd_land('h2.title', javCode, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e: ')
                 }
             }, 1000)
             break;
@@ -1480,7 +1480,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 if (document.querySelectorAll('td[width="80%"]')[1] !== null) {
                     let code = document.querySelectorAll('td[width="80%"]')[1].textContent
                     setTimeout(() => {
-                        tmd_land('.col-md-6.col-sm-12.col-xs-12', code, '在线预览: ');
+                        tmd_land('.col-md-6.col-sm-12.col-xs-12', code, '\u5728\u7ebf\u9884\u89c8: ');
                     }, 100)
                 }
             }
@@ -1493,20 +1493,20 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case "play.ziziflix":
             (function () {
                 'use strict';
-                // 1. 劫持 window.open：从根源阻止弹出广告页面
+                
                 const rawOpen = window.open;
                 window.open = function (url, name, specs) {
                     if (url && (url.includes('decafeligiblyhad.com') || url.includes('abyss.to'))) {
-                        console.log('[防护] 已成功拦截广告弹窗跳转:', url);
-                        return null; // 阻止弹窗
+                        console.log('[\u9632\u62a4] \u5df2\u6210\u529f\u62e6\u622a\u5e7f\u544a\u5f39\u7a97\u8df3\u8f6c:', url);
+                        return null; 
                     }
                     return rawOpen.apply(this, arguments);
                 };
-                // 2. 清空/劫持配置中的弹窗 URL 数组
+                
                 Object.defineProperty(window, 'abyssConfig', {
                     set: function (config) {
                         if (config && config.popups) {
-                            config.popups = []; // 强行清空广告链接
+                            config.popups = []; 
                         }
                         this._abyssConfig = config;
                     },
@@ -1515,26 +1515,26 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     },
                     configurable: true
                 });
-                // 3. 动态监听 DOM：一旦发现 #overlay 节点出现，立即将其强行销毁
+                
                 const killOverlay = () => {
                     const overlay = document.getElementById('overlay');
                     if (overlay) {
-                        overlay.remove(); // 移除全屏透明遮罩
-                        console.log('[防护] 已成功移除广告遮罩节点');
+                        overlay.remove(); 
+                        console.log('[\u9632\u62a4] \u5df2\u6210\u529f\u79fb\u9664\u5e7f\u544a\u906e\u7f69\u8282\u70b9');
                     }
                 };
-                // 页面还在加载时，开启监听器
+                
                 const observer = new MutationObserver((mutations, obs) => {
                     const overlay = document.getElementById('overlay');
                     if (overlay) {
                         killOverlay();
-                        obs.disconnect(); // 销毁遮罩后停止监听
+                        obs.disconnect(); 
                     }
                 });
                 if (document.documentElement) {
                     observer.observe(document.documentElement, { childList: true, subtree: true });
                 }
-                // 兜底机制：文档加载完成后再次确认清理
+                
                 document.addEventListener('DOMContentLoaded', killOverlay);
             })();
             break;
@@ -1560,12 +1560,12 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     document.cookie = `zone-cap-5685590=1;${now}; path=/`;
                     created.push('zone-cap-5685590');
                 }
-                console.log('========== Cookie 状态 ==========');
-                console.log('当前时间戳:', now);
+                console.log('========== Cookie \u72b6\u6001 ==========');
+                console.log('\u5f53\u524d\u65f6\u95f4\u6233:', now);
                 if (created.length) {
-                    console.log('✅ 新创建:', created.join(', '));
+                    console.log('✅ \u65b0\u521b\u5efa:', created.join(', '));
                 } else {
-                    console.log('ℹ️ Cookie 已存在，未修改');
+                    console.log('ℹ️ Cookie \u5df2\u5b58\u5728，\u672a\u4fee\u6539');
                 }
                 console.log('ts_cwpop:', getCookie2('ts_cwpop'));
                 console.log('zone-cap-5685590:', getCookie2('zone-cap-5685590'));
@@ -1574,42 +1574,42 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             noWindowOpenIf('touchend')
             break;
         case "netflav":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             css_adsRemove(adsMax.css.netflav, 0, "4hu");
             break;
         case "filemoon":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "embedrise":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "mmfl02":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "mmsw02":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "emturbovid":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "netflavns1":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             css_adsRemove(adsMax.css.js_common, 50, 'common');
             break;
         case "netflavns2":
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "fc2stream":
         case "turbovidhls.com":
-        case 'trailerhg.xyz':            // 预告片/镜像站
-        case 'turboplayers.xyz':         // Turbo 播放器
-        case 'javggvideo.xyz':           // JAV 视频托管
+        case 'trailerhg.xyz':            
+        case 'turboplayers.xyz':         
+        case 'javggvideo.xyz':           
         case 'turtleviplay.xyz':         // Turtle VIPlay
-        case 'findjav.com':              // JAV 搜索站
-        case 'stbturbo.xyz':             // STB Turbo 视频
+        case 'findjav.com':              
+        case 'stbturbo.xyz':             
         case 'emturbovid.com':           // EM TurboVid
-            // 在这里添加你的处理逻辑（如注入 scriptlet）
-            window_open_defuser(); // 打断 window.open 施法
+            
+            window_open_defuser(); 
             abort_on_property_read('__Y');
             break;
         case "javplayer":
@@ -1623,24 +1623,24 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     let regex = /.*\/\?s=/;
                     let code = window.location.href.replace(regex, '').replace('/', '').toLowerCase();
                     setTimeout(() => {
-                        tmd('div.archive-title', code, '试试其他搜索：');
+                        tmd('div.archive-title', code, '\u8bd5\u8bd5\u5176\u4ed6\u641c\u7d22：');
                     }, 2000)
-                    console.log("生成搜索链接🔗");
+                    console.log("\u751f\u6210\u641c\u7d22\u94fe\u63a5🔗");
                 }
-                if (document.querySelector('#player-wrap') !== null) { // 在其他站点播放
+                if (document.querySelector('#player-wrap') !== null) { 
                     var regex = /[a-zA-Z]{3,5}\-\d{3,5}/i
                     var code = document.querySelectorAll('title')[0].innerText.match(regex)[0]
                     setTimeout(() => {
                         if (document.querySelector('#p1') == null) {
-                            console.log('开始生成在线预览链接...')
-                            tmd('h1', code, '在其他站点播放：');
+                            console.log('\u5f00\u59cb\u751f\u6210\u5728\u7ebf\u9884\u89c8\u94fe\u63a5...')
+                            tmd('h1', code, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e：');
                         }
                     }, 2000)
                 }
             }()
             noWindowOpenIf('window.open')
             noWindowOpenIf('touchend')
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "njav.com":
             css_adsRemove(adsMax.css.njav, 0, 'njav');
@@ -1648,7 +1648,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             js_adsRemove(uBlockOrigin.nowindowopenif);
             noWindowOpenIf('window.open')
             noWindowOpenIf('touchend')
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case "hitomi":
             css_adsRemove(adsMax.css.hitomi);
@@ -1661,7 +1661,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case "hanime1":
             css_adsRemove(adsMax.css.hanime1);
             const div = document.querySelectorAll('div.hidden-xs.hidden-sm')
-            // PC 端div元素广告移除
+            
             for (i = 0; i < div.length; i++) {
                 if (div[i].querySelectorAll('iframe').length > 0) {
                     div[i].style = "display: none !important;";
@@ -1672,10 +1672,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             window.addEventListener('load', function () {
                 async function onPageLoad() {
                     await waitForPageLoad();
-                    console.log('网页所有元素已加载完毕');
-                    // 在此执行你的代码
+                    console.log('\u7f51\u9875\u6240\u6709\u5143\u7d20\u5df2\u52a0\u8f7d\u5b8c\u6bd5');
+                    
                     css_adsRemove(adsMax.css.javlibrary)
-                    window_open_defuser(); // 打断 window.open 施法
+                    window_open_defuser(); 
                     abort_on_property_read();
                     js_adsRemove(uBlockOrigin.addEventListenerdefuser);
                     js_adsRemove(uBlockOrigin.noevalif);
@@ -1690,7 +1690,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         css_adsRemove(adsMax.css.javlibrary);
                         var target_ = ['#rightcolumn', '.videothumblist', '.titlebox', '.menutext']
                         if (window.innerWidth < 650) {
-                            console.log("现在执行缩小任务")
+                            console.log("\u73b0\u5728\u6267\u884c\u7f29\u5c0f\u4efb\u52a1")
                             function ifAdd(target) {
                                 if (document.querySelectorAll(target)[0]) {
                                     document.querySelectorAll(target)[0].classList.add('whenmobile')
@@ -1717,7 +1717,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                                 document.querySelector('div#video_favorite_edit').style.width = '250px'
                             }
                         } else {
-                            console.log("现在执行扩大任务")
+                            console.log("\u73b0\u5728\u6267\u884c\u6269\u5927\u4efb\u52a1")
                             if (document.querySelector('div#video_title')) {
                                 document.querySelector('#rightcolumn').style.width = window.innerWidth + "px"
                                 document.querySelector('div#video_favorite_edit').style.width = 'auto'
@@ -1733,7 +1733,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     javlibrary(); // 2333
                     zjpl()
                     function zjpl() {
-                        setTimeout(() => { // 最佳评论页 调换位置
+                        setTimeout(() => { 
                             javlibrary();
                             if (document.querySelectorAll('td.info')[0]) {
                                 document.querySelectorAll('td.info').forEach((x) => {
@@ -1749,7 +1749,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                             }
                         }, 1500)
                     }
-                    function javLibrary_links() { // 在番号详情页追加在线预览链接
+                    function javLibrary_links() { 
                         setTimeout(() => {
                             let father = 'div#video_title'
                             //let code = window.location.pathname.replace('/', '')
@@ -1758,9 +1758,9 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                             //let regx = /[a-zA-Z]{3,5}\-\d{3,5}/i
                             let regx = /www\.javlibrary\.com\/cn\/\?v\=jav/i
                             if (url.search(regx) !== -1) {
-                                tmd(father, code, '在线预览: ')
+                                tmd(father, code, '\u5728\u7ebf\u9884\u89c8: ')
                             } else {
-                                console.log('当前网站不不匹配')
+                                console.log('\u5f53\u524d\u7f51\u7ad9\u4e0d\u4e0d\u5339\u914d')
                             }
                         }, 2000)
                     }
@@ -1792,7 +1792,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             }, 500)
             break;
         case 'play.huaren.live':
-            //setConstant('ConFig.config.ads', '{}'); // huaren影视PC版播放页视频广告加速
+            
             css_adsRemove(adsMax.css.huaren_live, 200, 'huaren');
             ConFig.config.ads = {};
             break;
@@ -1804,13 +1804,13 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             css_adsRemove(adsMax.css.rouman, 100, 'roumanx');
 
 
-            // 动态点击首页弹窗
+            
 
             (() => {
                 'use strict';
 
                 const DIALOG_SELECTOR = 'div[role="dialog"]';
-                const CLOSE_SELECTOR = 'button[aria-label="關閉廣告"]';
+                const CLOSE_SELECTOR = 'button[aria-label="\u95dc\u9589\u5ee3\u544a"]';
 
                 let lastClickedButton = null;
                 let scheduled = false;
@@ -1838,7 +1838,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         return;
                     }
 
-                    // 同一个按钮只点击一次，避免重复触发
+                    
                     if (currentButton === lastClickedButton) return;
 
                     lastClickedButton = currentButton;
@@ -1852,10 +1852,10 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     queueMicrotask(checkAndClose);
                 }
 
-                // 先处理已经存在的广告弹窗
+                
                 checkAndClose();
 
-                // 监听弹窗的动态插入、移除和状态变化
+                
                 const observer = new MutationObserver(scheduleCheck);
 
                 observer.observe(document.documentElement, {
@@ -1873,27 +1873,27 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             css_adsRemove(adsMax.css.rouvideo, 100, 'rouman_video');
             css_adsRemove(adsMax.css.rouvideo, 500, 'rouman_video');
             autoRemoveElements('a[href^="/api/hop/"] > img[src*=".xyz/m/"],')
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             try {
-                // 可能会抛出异常的代码
+                
                 setTimeout(() => {
                     if (document.querySelector('.modalCloseButton') !== null) {
                         document.querySelector('.modalCloseButton').click()
                     }
-                    console.log('模态窗口已关闭');
+                    console.log('\u6a21\u6001\u7a97\u53e3\u5df2\u5173\u95ed');
                 }, 1500)
                 setTimeout(() => {
                     if (document.querySelector('button.close-button--wsOv0') !== null) {
                         document.querySelector('button.close-button--wsOv0').click()
                     }
-                    console.log('模态窗口已关闭');
+                    console.log('\u6a21\u6001\u7a97\u53e3\u5df2\u5173\u95ed');
                 }, 1500)
             } catch (error) {
-                // 发生异常时执行的代码
-                console.error('发生错误:', error);
+                
+                console.error('\u53d1\u751f\u9519\u8bef:', error);
             } finally {
-                // 可选，无论是否发生异常都会执行
-                console.log('finally 块总会执行');
+                
+                console.log('finally \u5757\u603b\u4f1a\u6267\u884c');
             }
             break;
         case 'novel543':
@@ -1901,7 +1901,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             break;
         case 'diyibanzhu':
             css_adsRemove(adsMax.css.diyibanzhu, 100, 'diyibanzhu');
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             break;
         case 'alicesw':
             css_adsRemove(adsMax.css.alicesw, 500, 'alicesw');
@@ -1920,69 +1920,69 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             js_adsRemove(uBlockOrigin.noevalif);
             break;
         case 'dmm.co.jp':
-            // 在番号详情页追加在线预览链接
+            
             // https://video.dmm.co.jp/
             window.addEventListener('load', function () {
-                // 在番号详情页追加在线预览链接
+                
                 // https://video.dmm.co.jp/
                 setTimeout(() => {
-                    extractAndGenerateLinks() // 执行函数
-                }, 1500); // 等待页面加载完成
+                    extractAndGenerateLinks() 
+                }, 1500); 
                 var currentUrl = location.href;
                 setInterval(function () {
                     if (currentUrl !== location.href) {
-                        console.log('URL 改变了！新 URL:', location.href);
+                        console.log('URL \u6539\u53d8\u4e86！\u65b0 URL:', location.href);
                         currentUrl = location.href;
-                        // 执行你的逻辑
+                        
                         setTimeout(() => {
-                            extractAndGenerateLinks() // 执行函数
-                        }, 1500); // 等待页面加载完成
+                            extractAndGenerateLinks() 
+                        }, 1500); 
                     }
-                }, 2000);  // 每 100ms 检查一次，频率可调整
+                }, 2000);  
                 function isMobile() {
-                    // 判断是否为移动设备
+                    
                     return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
                 }
                 function extractCodeFromUrl() {
                     const url = window.location.href;
-                    console.log(`当前URL: ${url}`);
+                    console.log(`\u5f53\u524dURL: ${url}`);
                     const match = url.match(/id=([^&#?]+)/);
                     if (!match || !match[1]) {
-                        console.warn("URL 中未找到有效的 id 参数");
+                        console.warn("URL \u4e2d\u672a\u627e\u5230\u6709\u6548\u7684 id \u53c2\u6570");
                         return null;
                     }
                     let idValue = match[1];
-                    // 移除前缀（如 h_1100），提取字母和数字部分
+                    
                     let cid = idValue.replace(/^(h_\d+)?([a-zA-Z]+)(\d+)$/, '$2$3');
                     if (!cid) {
-                        console.warn("处理后的 cid 为空");
+                        console.warn("\u5904\u7406\u540e\u7684 cid \u4e3a\u7a7a");
                         return null;
                     }
-                    // 分离字母和数字
+                    
                     const parts = cid.match(/([a-zA-Z]+)(\d+)/);
                     if (!parts) {
-                        console.warn("cid 格式不符合预期");
+                        console.warn("cid \u683c\u5f0f\u4e0d\u7b26\u5408\u9884\u671f");
                         return null;
                     }
-                    const prefix = parts[1]; // 字母部分
-                    const number = parseInt(parts[2], 10); // 转换为整数
-                    // 格式化为 3 位数字，补前导零
+                    const prefix = parts[1]; 
+                    const number = parseInt(parts[2], 10); 
+                    
                     const formattedNumber = number.toString().padStart(3, '0');
                     let code_dmm = `${prefix}-${formattedNumber}`;
                     console.log(`cid: ${cid}`);
                     console.log(`code_dmm: ${code_dmm}`);
                     return code_dmm;
                 }
-                function extractAndGenerateLinks() { // 番号提取及链接生成
-                    console.log("执行 extractAndGenerateLinks() 函数");
-                    // 如果 extractCodeFromUrl() 返回 false，直接退出
+                function extractAndGenerateLinks() { 
+                    console.log("\u6267\u884c extractAndGenerateLinks() \u51fd\u6570");
+                    
                     const code = extractCodeFromUrl();
                     if (!code) return;
                     const url = window.location.href;
                     const isMobileDevice = isMobile();
                     const isContentPage = url.includes('/content/') || url.includes('dightal');
                     const isMonthlyPage = url.includes('/monthly/');
-                    // 如果 #p1 存在，直接退出
+                    
                     if (document.querySelector('#p1')) return;
                     try {
                         let selector;
@@ -1993,15 +1993,15 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                             console.log(`${isContentPage ? '/content/' : '/monthly/'} ${selector}`);
                         }
                         if (selector) {
-                            console.log('开始生成在线预览链接...');
-                            tmd(selector, code, '在其他站点播放：');
+                            console.log('\u5f00\u59cb\u751f\u6210\u5728\u7ebf\u9884\u89c8\u94fe\u63a5...');
+                            tmd(selector, code, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e：');
                         }
                     } catch (e) {
                         console.error(`Error in ${isMobileDevice ? 'mobile' : 'PC'}:`, e);
                     }
                 }
-                // 在 DMM 同人页面添加搜索链接
-                // 获取 h1 文本（排除 <span> 内容和限定/版本等字眼，增强鲁棒性）
+                
+                
                 function getH1Text(selector) {
                     try {
                         const element = document.querySelector(selector);
@@ -2025,13 +2025,13 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                             console.warn('No valid text content found in element with selector:', selector);
                             return '';
                         }
-                        // 过滤包含“限定”“版本”等字眼的文本
+                        
                         const filterPatterns = [
-                            /【[^】]*限定[^】]*】/g, // 匹配如【FANZA限定版】
-                            /【[^】]*版[^】]*】/g,   // 匹配如【特别版】
-                            /限定版/g,                // 匹配限定版
-                            /特別版/g,                // 匹配特别版
-                            /版/g                     // 匹配单独的“版”
+                            /【[^】]*\u9650\u5b9a[^】]*】/g, 
+                            /【[^】]*\u7248[^】]*】/g,   
+                            /\u9650\u5b9a\u7248/g,                
+                            /\u7279\u5225\u7248/g,                
+                            /\u7248/g                     
                         ];
                         filterPatterns.forEach(pattern => {
                             textContent = textContent.replace(pattern, '').trim();
@@ -2046,39 +2046,39 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         return '';
                     }
                 }
-                // 添加搜索链接功能
+                
                 function addDmmDoujinSearchLink(parentsSelector, h1Text, linkLabel) {
-                    // 检查是否为 DMM 同人页面 URL
+                    
                     function isDmmDoujinUrl() {
                         return window.location.href.startsWith('https://www.dmm.co.jp/dc/doujin/');
                     }
-                    // 创建并添加搜索链接
+                    
                     function createSearchLinks(parentElement, textContent, h1Text) {
                         if (!parentElement) {
                             console.warn(`Parent element not found with selector: ${parentsSelector}`);
                             return;
                         }
-                        // 检查是否已存在 ID 为 p1 的元素
+                        
                         if (document.getElementById('p1')) {
                             console.log('Search links already exist, skipping.');
                             return;
                         }
-                        // 创建 p1 容器
+                        
                         const p1 = document.createElement('p');
                         p1.id = 'p1';
                         p1.style.cssText = 'height:fit-content; margin:10px 0px 0px 0px; border-left:6px solid #38a3fd; font-size:14px; border-radius:4px !important; box-shadow:rgb(151, 151, 151) 0px 0px 0px 0px inset; background:#10141f; color:chocolate; padding:0px; word-break:break-all; border-radius:0px';
-                        // 创建 p2 容器
+                        
                         const p2 = document.createElement('p');
                         p2.id = 'p2';
                         p2.style.cssText = 'background:black; padding-left:6px; font-weight:inherit; padding:6px; word-break:break-all; font-size:inherit; border-radius:0px';
                         p1.appendChild(p2);
                         parentElement.appendChild(p1);
-                        // 添加标题
+                        
                         const span = document.createElement('span');
                         span.style.cssText = 'font-weight:bolder; font-size:medium; color:bisque;';
                         span.textContent = textContent;
                         p2.appendChild(span);
-                        // 添加单个搜索链接
+                        
                         function appendSearchLink(siteName, url, query) {
                             const a = document.createElement('a');
                             const label = document.createElement('label');
@@ -2092,14 +2092,14 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         }
                         const searchSites = [
                             { name: 'Hitomi[HD]', url: 'https://www.google.com/search?q=', query: `site:hitomi.la ${h1Text}` },
-                            { name: '禁漫天堂[HD]', url: 'https://www.google.com/search?q=', query: `site:18comic.vip ${h1Text}` },
-                            { name: '绅士漫画[HD]', url: 'https://www.google.com/search?q=', query: `site:www.wnacg.com ${h1Text}` },
+                            { name: '\u7981\u6f2b\u5929\u5802[HD]', url: 'https://www.google.com/search?q=', query: `site:18comic.vip ${h1Text}` },
+                            { name: '\u7ec5\u58eb\u6f2b\u753b[HD]', url: 'https://www.google.com/search?q=', query: `site:www.wnacg.com ${h1Text}` },
                             { name: 'Google🔍', url: 'https://www.google.com/search?q=', query: `${h1Text}` }
                         ];
                         searchSites.forEach(site => appendSearchLink(site.name, site.url, site.query));
                         console.log('Search links generated successfully.');
                     }
-                    // 主逻辑：执行搜索链接添加
+                    
                     function executeSearch() {
                         if (!isDmmDoujinUrl()) {
                             console.log('This function can only be executed on https://www.dmm.co.jp/dc/doujin/ and its subpages.');
@@ -2108,7 +2108,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         const parentElement = document.querySelector(parentsSelector);
                         createSearchLinks(parentElement, linkLabel, h1Text);
                     }
-                    // 使用 MutationObserver 检测 DOM 加载
+                    
                     function observeDomLoad() {
                         const targetNode = document.body;
                         if (!targetNode) {
@@ -2126,22 +2126,22 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                             childList: true,
                             subtree: true
                         });
-                        // 超时 5 秒后停止观察
+                        
                         setTimeout(() => {
                             observer.disconnect();
                             executeSearch();
                         }, 5000);
                     }
-                    // 启动观察
+                    
                     observeDomLoad();
                 }
-                // 主逻辑：初始化脚本
+                
                 function initDmmSearchLinks() {
                     if (!window.location.href.startsWith('https://www.dmm.co.jp/dc/doujin/')) {
                         console.log('Page is not under https://www.dmm.co.jp/dc/doujin/, script not executed.');
                         return;
                     }
-                    // 尝试两种可能的 h1 选择器
+                    
                     const selectors = ['h1.productTitle__txt', 'header.detail_header'];
                     let h1Text = '';
                     let selectedSelector = '';
@@ -2156,9 +2156,9 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         console.warn('No valid h1 text found with selectors:', selectors.join(', '));
                         return;
                     }
-                    addDmmDoujinSearchLink(selectedSelector, h1Text, '试试其他搜索：');
+                    addDmmDoujinSearchLink(selectedSelector, h1Text, '\u8bd5\u8bd5\u5176\u4ed6\u641c\u7d22：');
                 }
-                // 执行脚本
+                
                 try {
                     initDmmSearchLinks();
                 } catch (error) {
@@ -2168,12 +2168,12 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
             break;
         case 'javtiful':
             css_adsRemove(adsMax.css.javtiful, 100, 'missavx');
-            window_open_defuser(); // 打断 window.open 施法
-            // 新增快进快退
+            window_open_defuser(); 
+            
             (function () {
                 fastForward('#front-player', 'div > h1');
             })();
-            // 快进快退结束
+            
             break;
         case 'kanav.ad':
 
@@ -2186,7 +2186,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
 
             //.home-ad
 
-            // 视频快进快退
+            
             if (typeof fastForward === 'function') {
 
                 fastForward('video', '.video-server-btn');
@@ -2214,20 +2214,20 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
         case 'missav':
             document.body.style.setProperty('background-color', '#000000', 'important');
             // window.addEventListener('load', function () {
-            // 将三个选择器用逗号连接传入（注意转义字符 lg\\:hidden）
-            // 示例 1：移除所有 ID 包含 "model" 的元素
+            
+            
             autoRemoveElements('[id*="model"]');
-            // 示例 2：同时移除多个选择器匹配的广告/弹窗元素
+            
             autoRemoveElements('div[style*="300px"], a[href*="//bit.ly/"], .pop-up-banner');
             autoRemoveElements('div.lg\\:hidden, div.space-y-5 > div, ul.mb-4 > li > a');
-            // 示例：仅移除包含外部跟踪链接，或者高度/宽度固定为特定广告尺寸的动态节点
+            
             const safeSelector = [
-                'div.space-y-5 > div:has(a[href*="//bit.ly/"])', // 仅当子元素包含特定的推广链接时才删除
-                'div.space-y-5 > div:has(iframe)',                // 仅当内部包含广告 iframe 时删除
-                'div.lg\\:hidden:has(a[target="_blank"])'         // 结合点击行为特征匹配
+                'div.space-y-5 > div:has(a[href*="//bit.ly/"])', 
+                'div.space-y-5 > div:has(iframe)',                
+                'div.lg\\:hidden:has(a[target="_blank"])'         
             ].join(',');
             autoRemoveElements(safeSelector);
-            // 你要追加的 CSS 内容
+            
             const css = `
                 @media (min-width: 640px) {
                .sm\\:hidden {
@@ -2235,7 +2235,7 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
       }
     }
   `
-            // 方法 1：使用 <style> 标签（推荐，兼容性好）
+            
             const styleSheet = document.createElement('style');
             styleSheet.textContent = css;
             //document.head.appendChild(styleSheet);
@@ -2244,37 +2244,37 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                     let regex = /.*\/search\//;
                     let code = window.location.pathname.replace(regex, '').replace('/', '').toLowerCase()
                     setTimeout(() => {
-                        tmd('h1', code, '试试其他搜索：');
+                        tmd('h1', code, '\u8bd5\u8bd5\u5176\u4ed6\u641c\u7d22：');
                     }, 2000)
-                    console.log("生成搜索链接🔗");
+                    console.log("\u751f\u6210\u641c\u7d22\u94fe\u63a5🔗");
                 }
                 setTimeout(() => {
-                    if (document.querySelector('.plyr__poster') !== null) { // 播放页插入其他站点播放链接
+                    if (document.querySelector('.plyr__poster') !== null) { 
                         let code = document.querySelectorAll('span.font-medium')[0].textContent;
                         if (document.querySelector('#p1') == null) {
-                            console.log('开始生成在线预览链接...')
-                            tmd('h1.text-base', code, '在其他站点播放：');
+                            console.log('\u5f00\u59cb\u751f\u6210\u5728\u7ebf\u9884\u89c8\u94fe\u63a5...')
+                            tmd('h1.text-base', code, '\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e：');
                         }
-                        console.log("生成在其他站点播放链接🔗");
+                        console.log("\u751f\u6210\u5728\u5176\u4ed6\u7ad9\u70b9\u64ad\u653e\u94fe\u63a5🔗");
                     }
                 }, 2500)
             }()
-            window_open_defuser(); // 打断 window.open 施法
+            window_open_defuser(); 
             var ua_missav = navigator.userAgent.toLowerCase();
             var mobile_missav = "mobile";
             //cloudflare_captchaBypass();
             setTimeout(() => {
-                // 在浏览器控制台直接运行即可
+                
                 (function () {
                     const videos = document.querySelectorAll('video');
                     for (let video of videos) {
                         if (video.src && video.src.includes('.m3u8')) {
-                            console.log('直接 src 是 m3u8:', video.src);
+                            console.log('\u76f4\u63a5 src \u662f m3u8:', video.src);
                             //alert(video.src);
-                            window.m3u8SRC = video.src // 获取src
+                            window.m3u8SRC = video.src 
                             return video.src; //
                         }
-                        // hls.js / video.js / 大部分播放器都会把实例挂在 video.hls 或 video.player 上
+                        
                         if (video.hls && video.hls.url) {
                             console.log('hls.js url:', video.hls.url);
                             //alert(video.hls.url);
@@ -2284,69 +2284,69 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         if (video.hls && typeof video.hls.currentLevel === 'object') {
                             console.log('hls.js url:', video.hls.config.loader.config.url || video.hls.levels[video.hls.currentLevel]?.url);
                         }
-                        // 有些站点用的是 xgplayer、dplayer、ckplayer 等
+                        
                         if (window.player && player.currentSrc) {
                             console.log('player.currentSrc:', player.currentSrc());
                         }
                         if (window.hls && hls.url) {
-                            console.log('全局 hls.url:', hls.url);
+                            console.log('\u5168\u5c40 hls.url:', hls.url);
                         }
                     }
                 })();
                 var button_download = document.createElement('button')
                 button_download.style = "margin-left: 0px; margin-top: 5px; position: static; font-size: smaller !important; background: #2563eb !important; margin-right: 5px; padding: 6px 6px 6px 6px; display: inline-block; color: white; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
-                /*if (hls.url.indexOf('.mp4') !== -1) {
-                    button_download.textContent = '复制视频下载地址'
-                } else {
-                    button_download.textContent = '复制M3U8文件地址'
-                }
-        */
-                button_download.textContent = '复制M3U8文件地址'
+                
+
+
+
+
+
+                button_download.textContent = '\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740'
                 button_download.id = 'copyURL'
                 button_download.addEventListener('click', (() => {
                     //alert('wtf')
                     if (window.m3u8SRC) {
-                        const textarea = document.createElement('textarea') // 创建 textarea 元素 并将选中内容填充进去
+                        const textarea = document.createElement('textarea') 
                         textarea.id = 'fuck91porn'
                         document.querySelector('#copyURL').appendChild(textarea)
                         textarea.value = window.m3u8SRC
                         textarea.select();
-                        document.execCommand('copy', true); // 执行复制
-                        document.querySelector('#copyURL').classList.add('copysuccess')  // 复制成功提醒
-                        document.querySelector('#copyURL').textContent = '复制成功'
-                        setTimeout(() => { // ↩️按钮恢复原状
+                        document.execCommand('copy', true); 
+                        document.querySelector('#copyURL').classList.add('copysuccess')  
+                        document.querySelector('#copyURL').textContent = '\u590d\u5236\u6210\u529f'
+                        setTimeout(() => { 
                             document.querySelector('#copyURL').classList.remove('copysuccess')
-                            document.querySelector('#copyURL').textContent = '复制M3U8文件地址'
+                            document.querySelector('#copyURL').textContent = '\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740'
                         }, 2500)
-                        if (document.getElementById('fuck91porn')) { // 删除刚刚创建的 textarea 元素
+                        if (document.getElementById('fuck91porn')) { 
                             document.getElementById('ffuck91porn').remove()
                         }
                     } else {
-                        alert('未找到视频下载地址！')
+                        alert('\u672a\u627e\u5230\u89c6\u9891\u4e0b\u8f7d\u5730\u5740！')
                     }
                 }))
                 let cssText = "font-size: smaller !important; background: #2563eb !important; left: 0px; top: 110px; margin-right: 5px; margin-top: 5px;" + "padding: 6px 6px 6px 6px; display: inline-block; color: white;z-index: 114154 !important; border-right: 6px solid #38a3fd; border-left: #292f33 !important; border-top: #292f33 !important; border-bottom: #292f33 !important; background: #2563eb; border-radius: 0px 0px 0px 0px; font-weight: 800 !important; text-align: right !important;"
                 if (ua_missav.indexOf(mobile_missav) === -1) {
                     if (document.querySelector('div.mt-4') !== null && document.querySelector('div.mt-4').querySelector('h1') !== null && document.querySelector('#missavX') === null) {
-                        ele_dynamicAppend("div.mt-4", "onclick", "离开页面视频继续播放", cssText, "", "missavX", 2, "button");
-                        ele_dynamicAppend("div.mt-4", "onclick", "暂停", cssText, "", "missavP", 3, "button");
+                        ele_dynamicAppend("div.mt-4", "onclick", "\u79bb\u5f00\u9875\u9762\u89c6\u9891\u7ee7\u7eed\u64ad\u653e", cssText, "", "missavX", 2, "button");
+                        ele_dynamicAppend("div.mt-4", "onclick", "\u6682\u505c", cssText, "", "missavP", 3, "button");
                         document.querySelector('div.mt-4').insertBefore(button_download, document.querySelector('div.mt-4').children[3])
                     }
-                    // 添加监听器
+                    
                     if (document.getElementById("missavX")) {
                         addListenerById("missavX", () => { video_loopPlay('loop') }, 1000);
                     }
                     if (document.getElementById("missavP")) {
                         addListenerById("missavP", () => { video_loopPlay('pause') }, 1000);
                     }
-                    fastForward('[playsinline][data-poster]', 'div.flex-1.order-first > div[x-init]') // 快进快退
+                    fastForward('[playsinline][data-poster]', 'div.flex-1.order-first > div[x-init]') // \u5feb\u8fdb\u5feb\u9000
                 } else if (ua_missav.indexOf(mobile_missav) > -1 && document.querySelector('#missavFullScreen') === null) {
-                    ele_dynamicAppend("div.mt-4", "onclick", "免广告播放", cssText, "video_Play()", "missavX", 0, "button");
-                    ele_dynamicAppend("div.mt-4", "onclick", "进入全屏", cssText, "fullscreen()", "missavFullScreen", 2, "button");
-                    ele_dynamicAppend("div.mt-4", "onclick", "暂停", cssText, "video_pause()", "missavPause", 1, "button");
+                    ele_dynamicAppend("div.mt-4", "onclick", "\u514d\u5e7f\u544a\u64ad\u653e", cssText, "video_Play()", "missavX", 0, "button");
+                    ele_dynamicAppend("div.mt-4", "onclick", "\u8fdb\u5165\u5168\u5c4f", cssText, "fullscreen()", "missavFullScreen", 2, "button");
+                    ele_dynamicAppend("div.mt-4", "onclick", "\u6682\u505c", cssText, "video_pause()", "missavPause", 1, "button");
                     if (document.querySelector('div.mt-4') !== null) {
                         document.querySelector('div.mt-4').insertBefore(button_download, document.querySelector('div.mt-4').children[3])
-                        // 添加监听器
+                        
                     }
                     addListenerById("missavX", () => { video_Play() }, 1000);
                     addListenerById("missavFullScreen", () => { fullscreen() }, 1000);
@@ -2354,11 +2354,11 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                 }
             }, 3000)
             if (window.innerWidth > 640) {
-                fastForward('[playsinline][data-poster]', 'div.flex-1.order-first > div[x-init]') // 快进快退
+                fastForward('[playsinline][data-poster]', 'div.flex-1.order-first > div[x-init]') // \u5feb\u8fdb\u5feb\u9000
             }
             document.querySelectorAll('div.grid').forEach(
                 (x) => {
-                    if (x.querySelector('img[src*="mio.jpg"]')) { // 移除 missav 播放页广告
+                    if (x.querySelector('img[src*="mio.jpg"]')) { 
                         x.style = 'display:none !important;'
                     }
                 }
@@ -2388,16 +2388,16 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
                         }
                     });
 
-                    // 两个目标均已点击，停止监控
+                    
                     if (clicked.size === selectors.length) {
                         observer.disconnect();
                     }
                 }
 
-                // 页面已有按钮则立即点击
+                
                 clickButtons();
 
-                // 尚有目标未出现时，动态监控 DOM
+                
                 const observer = new MutationObserver(clickButtons);
 
                 if (clicked.size < selectors.length) {
@@ -2410,11 +2410,11 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
 
             break;
         default:
-            // 修正 case 中 default 的匹配规则  10.25.203
+            
             if (/\b(netflav|missav|jable)\b/i.test(window.location.href.toLowerCase())) {
                 if (document.querySelector('video')) {
                     abort_on_property_read('__Y');
-                    window_open_defuser(); // 打断 window.open 施法
+                    window_open_defuser(); 
                 }
             }
             console.log("Catch Nothing! DEFAULT!");
@@ -2422,12 +2422,12 @@ function adsDomain_switch(x) { // 匹配参数值 执行相应函数
     }
 }
 
-adsDomain_switch(values()) // 动手吧
+adsDomain_switch(values()) 
 /* Start */
-/*如若需同步至 https://greasyfork.org/zh-CN 则需将本常量删除；
-这将导致审核不通过且脚本有被 GreasyFork 管理员 删除的风险；
-*/
-// uBlock Origin 脚本添加
+
+
+
+
 window.uBlockOrigin_add = function () {
     loadExternalResourceFireAndForget('script', uBlockOrigin.chn0abortcurrentscript, 'head', 'chn0abortcurrentscript');
     loadExternalResourceFireAndForget('script', uBlockOrigin.chn0setconstant, 'head');
@@ -2469,7 +2469,7 @@ window.uBlockOrigin_add = function () {
 }
 /* End */
 
-// 按根据父元素是否包含子元素而删除父元素
+
 function remove_parentElement_by_child(parentElement, child) {
     let remove_parentElement_by_child_interval = setInterval(() => {
         if (document.querySelector(parentElement + ">" + child)) {
@@ -2482,8 +2482,8 @@ function remove_parentElement_by_child(parentElement, child) {
         }
     }, 1000)
 }
-// 无数函数及方法的组合使脚本更灵活
-// 自动跳过 pornhub interstitial 插页式广告
+
+
 function pornhub_interstitialPass() {
     const ele_skip = "[onclick*='clearModalCookie']"
     const exist = document.querySelectorAll(ele_skip);
@@ -2492,21 +2492,21 @@ function pornhub_interstitialPass() {
         window.location = href;
     }
 }
-// 设置 cookie // 18comic Javascript
+
 function _18comic_adsRemove() {
     document.cookie = "cover=1";
     document.cookie = "shunt=1";
     document.cookie = "guide=1";
 }
-// 设置 cookie // missAv Javascript
+
 function missAv_adsRemove() {
     document.cookie = "_gat_UA-177787578-7; expires=Thu, 01 Jan 1970 00:00:00 GMT";
 }
-// 设置 Cookie // 任意
+
 function set_cookie(name, value) {
     document.cookie = name + '=' + value + '; Path=/;';
 }
-// 通过CSS选择器隐藏广告样式
+
 function selector_adsRemove(selector, time) {
     var i;
     setTimeout(() => {
@@ -2517,8 +2517,8 @@ function selector_adsRemove(selector, time) {
         }
     }, time)
 }
-// 设置 cookie 并移除特定元素
-function jable_adsRemove() { // Cookie 设定及注入
+
+function jable_adsRemove() { 
     document.cookie = "ts_popunder=1";
     document.cookie = "kt_tcookie=1";
     document.cookie = "asgsc262182=2";
@@ -2533,7 +2533,7 @@ function jable_adsRemove() { // Cookie 设定及注入
         }
     }
 }
-// 移除 某个 tag标签
+
 function tag_adsRemove(tagname, keyword) {
     var i;
     var tag = document.getElementsByTagName(tagname);
@@ -2546,7 +2546,7 @@ function tag_adsRemove(tagname, keyword) {
         }
     }
 }
-// 在页面动态插入元素并赋予相应元素
+
 
 function ele_dynamicAppend(selector, attribute, txt, style, func, id, array, tag) {
     let new_ele = document.createElement(tag);
@@ -2558,10 +2558,10 @@ function ele_dynamicAppend(selector, attribute, txt, style, func, id, array, tag
     if (here.length > 0) {
         here[0].insertBefore(new_ele, here[0].childNodes[array])
         //here[0].appendChild(new_ele);
-        console.log("按钮已添加")
+        console.log("\u6309\u94ae\u5df2\u6dfb\u52a0")
     }
 }
-// Cloudflare recaptcha 绕过
+
 function cloudflare_captchaBypass() {
     var title = document.title;
     if (title.search("Cloudflare") !== -1 || title.search("Attention") !== -1) {
@@ -2569,7 +2569,7 @@ function cloudflare_captchaBypass() {
         console.log("captchaBypass done;")
     };
 }
-// missav 广告移除后导致的空白
+
 function div_ad_missav() {
     let div_ad = document.querySelectorAll('div.mx-auto[style]')
     for (i = 0; i < div_ad.length; i++) {
@@ -2596,10 +2596,10 @@ function fileDownload(url, download = true) {
             tempLink.style.display = 'none';
             tempLink.href = blobUrl;
             if (download) {
-                //下载
+                
                 tempLink.setAttribute('download', filename);
             } else {
-                //预览
+                
                 tempLink.setAttribute('target', '_blank');
             }
             document.body.appendChild(tempLink);
@@ -2617,7 +2617,7 @@ function _91porny_dl() {
     const element = document.querySelector('div.videoPlayContainer div[data-src]');
     if (element && element.dataset.src) {
         console.log(element.dataset.src);
-        // 执行你的逻辑
+        
         {
             var css = document.createElement('style')
             css.innerHTML = '.copysuccess {background:green !important;color:white !important;}'
@@ -2631,21 +2631,21 @@ function _91porny_dl() {
                 mp4Download.id = 'mp4Download'
                 mp4Download.href = mp4URL
                 if ((/\b(android|iphone|ipad|ipod)\b/i.test(navigator.userAgent.toLowerCase()))) {
-                    mp4Download.textContent = '无广播放'
+                    mp4Download.textContent = '\u65e0\u5e7f\u64ad\u653e'
                 } else {
-                    mp4Download.textContent = '下载M3U8文件'
+                    mp4Download.textContent = '\u4e0b\u8f7dM3U8\u6587\u4ef6'
                 }
                 var button_download = document.createElement('button')
                 button_download.style = 'font-size:12px; padding:10px; position:static;right:0px;top:216px;border:0px; background:#3286cd;color:white;font-weight:bolder;height:38px;'
-                button_download.textContent = '复制本视频的M3U8文件地址'
+                button_download.textContent = '\u590d\u5236\u672c\u89c6\u9891\u7684M3U8\u6587\u4ef6\u5730\u5740'
                 button_download.id = 'copyURL'
                 var button_downloadOnline = document.createElement('button')
                 button_downloadOnline.style = 'font-size:12px; padding:10px; position:static;right:0px;top:337px;border:0px; background:rgb(34, 90, 137);color:white;font-weight:bolder;height:38px;'
-                button_downloadOnline.textContent = '在线下载本视频'
+                button_downloadOnline.textContent = '\u5728\u7ebf\u4e0b\u8f7d\u672c\u89c6\u9891'
                 button_downloadOnline.id = 'downloadOnline'
                 var button_hidden = document.createElement('button')
                 button_hidden.style = 'font-size:12px; padding:10px; position:static;right:0px;top:482px;border:0px; background:black;color:white;font-weight:bolder;height:38px;'
-                button_hidden.textContent = '隐藏按钮'
+                button_hidden.textContent = '\u9690\u85cf\u6309\u94ae'
                 button_hidden.id = 'hiddenButton'
                 const downloadOnlineurl = 'https://anyconv.com/m3u8-to-mp4-converter/' + "#" + mp4URL
                 /* button_downloadOnline.addEventListener('click', (() => {
@@ -2658,23 +2658,23 @@ function _91porny_dl() {
                 }))
                 button_download.addEventListener('click', (() => {
                     if (document.querySelector('div.videoPlayContainer  div[data-src]').dataset.src !== null) {
-                        const textarea = document.createElement('textarea') // 创建 textarea 元素 并将选中内容填充进去
+                        const textarea = document.createElement('textarea') 
                         textarea.id = 'fuck91porn'
                         document.querySelector('#copyURL').appendChild(textarea)
                         textarea.value = mp4URL
                         textarea.select();
-                        document.execCommand('copy', true); // 执行复制
-                        document.querySelector('#copyURL').classList.add('copysuccess')  // 复制成功提醒
-                        document.querySelector('#copyURL').textContent = '复制成功'
-                        setTimeout(() => { // ↩️按钮恢复原状
+                        document.execCommand('copy', true); 
+                        document.querySelector('#copyURL').classList.add('copysuccess')  
+                        document.querySelector('#copyURL').textContent = '\u590d\u5236\u6210\u529f'
+                        setTimeout(() => { 
                             document.querySelector('#copyURL').classList.remove('copysuccess')
-                            document.querySelector('#copyURL').textContent = '复制本视频的M3U8文件地址'
+                            document.querySelector('#copyURL').textContent = '\u590d\u5236\u672c\u89c6\u9891\u7684M3U8\u6587\u4ef6\u5730\u5740'
                         }, 2500)
-                        if (document.getElementById('fuck91porn')) { // 删除刚刚创建的 textarea 元素
+                        if (document.getElementById('fuck91porn')) { 
                             document.getElementById('ffuck91porn').remove()
                         }
                     } else {
-                        alert('未找到视频下载地址！')
+                        alert('\u672a\u627e\u5230\u89c6\u9891\u4e0b\u8f7d\u5730\u5740！')
                     }
                 }))
                 const container_el = document.querySelectorAll('h4.container-title')[0]
@@ -2682,13 +2682,13 @@ function _91porny_dl() {
                 container_el.parentNode.insertBefore(button_downloadOnline, container_el)
             }
             // online download button script
-            // 获取按钮
+            
             const button = document.getElementById('downloadOnline');
-            // 动态创建样式
+            
             function createStyles() {
                 const style = document.createElement('style');
                 style.textContent = `
-                        /* 遮罩层样式 */
+                        /* \u906e\u7f69\u5c42\u6837\u5f0f */
                         .overlay {
                             display: none;
                         position: fixed;
@@ -2699,7 +2699,7 @@ function _91porny_dl() {
                         background: rgba(0, 0, 0, 0.5);
                         z-index: 999;
                 }
-                        /* 悬浮窗样式 */
+                        /* \u60ac\u6d6e\u7a97\u6837\u5f0f */
                         .modal {
                         overflow: auto;
                         height: 75%;
@@ -2720,7 +2720,7 @@ function _91porny_dl() {
                         width: 90%;
                         animation: modalFadeIn 0.3s ease-out;
                 }
-                        /* 动画效果 */
+                        /* \u52a8\u753b\u6548\u679c */
                         @keyframes modalFadeIn {
                             from {
                             opacity: 0;
@@ -2773,58 +2773,58 @@ function _91porny_dl() {
                 document.head.appendChild(style);
                 return style;
             }
-            // 动态创建DOM元素
+            
             function createModalElements() {
-                // 创建遮罩层
+                
                 const overlay = document.createElement('div');
                 overlay.id = 'overlay';
                 overlay.className = 'overlay';
-                // 创建悬浮窗
+                
                 const modal = document.createElement('div');
                 modal.id = 'modal';
                 modal.className = 'modal';
                 modal.innerHTML = `
-                        <h3>✅ 已复制M3U8文件地址</h3>
-                        <p>1.点击下方按钮<span>跳转到在线解析网站 anyconv</>，<span>2.粘贴M3U8文件地址</>，3.然后点击<span>转换为MP4格式</>进行下载即可！<br><br>(P.S. 需要注意的是，使用在线解析下载长视频(大于128Mb)可能体验不佳或不如App，可查看更多下载方法选择合适的App下载长视频；点击页面上的非弹窗部分关闭本弹窗)</p>
-                        <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">跳转到下载网站 anyconv</a><br>
-                        <!-- <br><button class="close-btn" onclick="closeModal()">关闭</button> --!>
+                        <h3>✅ \u5df2\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740</h3>
+                        <p>1.\u70b9\u51fb\u4e0b\u65b9\u6309\u94ae<span>\u8df3\u8f6c\u5230\u5728\u7ebf\u89e3\u6790\u7f51\u7ad9 anyconv</>，<span>2.\u7c98\u8d34M3U8\u6587\u4ef6\u5730\u5740</>，3.\u7136\u540e\u70b9\u51fb<span>\u8f6c\u6362\u4e3aMP4\u683c\u5f0f</>\u8fdb\u884c\u4e0b\u8f7d\u5373\u53ef！<br><br>(P.S. \u9700\u8981\u6ce8\u610f\u7684\u662f，\u4f7f\u7528\u5728\u7ebf\u89e3\u6790\u4e0b\u8f7d\u957f\u89c6\u9891(\u5927\u4e8e128Mb)\u53ef\u80fd\u4f53\u9a8c\u4e0d\u4f73\u6216\u4e0d\u5982App，\u53ef\u67e5\u770b\u66f4\u591a\u4e0b\u8f7d\u65b9\u6cd5\u9009\u62e9\u5408\u9002\u7684App\u4e0b\u8f7d\u957f\u89c6\u9891；\u70b9\u51fb\u9875\u9762\u4e0a\u7684\u975e\u5f39\u7a97\u90e8\u5206\u5173\u95ed\u672c\u5f39\u7a97)</p>
+                        <a href="https://anyconv.com/m3u8-to-mp4-converter/" target="_blank">\u8df3\u8f6c\u5230\u4e0b\u8f7d\u7f51\u7ad9 anyconv</a><br>
+                        <!-- <br><button class="close-btn" onclick="closeModal()">\u5173\u95ed</button> --!>
                             `;
-                // 添加到页面
+                
                 document.body.appendChild(overlay);
                 document.body.appendChild(modal);
                 return { overlay, modal };
             }
-            // 执行函数
+            
             function executeFunction() {
                 document.getElementById('copyURL').click()
-                console.log('函数已执行');
-                // 创建样式（只创建一次）
+                console.log('\u51fd\u6570\u5df2\u6267\u884c');
+                
                 if (!document.querySelector('style[data-modal-styles]')) {
                     const style = createStyles();
                     style.setAttribute('data-modal-styles', 'true');
                 }
-                // 创建DOM元素（只创建一次）
+                
                 if (!document.getElementById('modal')) {
                     createModalElements();
                 }
-                // 显示悬浮窗
+                
                 showModal();
             }
-            // 按钮点击事件
+            
             button.addEventListener('click', executeFunction);
-            // 点击遮罩层关闭悬浮窗
+            
             document.addEventListener('click', function (e) {
                 if (e.target.id === 'overlay') {
                     closeModal();
                 }
             });
-            // ESC键关闭悬浮窗
+            
             document.addEventListener('keydown', function (e) {
                 if (e.key === 'Escape') {
                     closeModal();
                 }
             });
-            // 显示悬浮窗
+            
             function showModal() {
                 const overlay = document.getElementById('overlay');
                 const modal = document.getElementById('modal');
@@ -2833,7 +2833,7 @@ function _91porny_dl() {
                 if (modal !== null)
                     modal.style.display = 'block';
             }
-            // 关闭悬浮窗
+            
             function closeModal() {
                 const overlay = document.getElementById('overlay');
                 const modal = document.getElementById('modal');
@@ -2844,19 +2844,19 @@ function _91porny_dl() {
             }
         }
     } else {
-        console.log('未找到带有 data-src 的元素');
+        console.log('\u672a\u627e\u5230\u5e26\u6709 data-src \u7684\u5143\u7d20');
     }
 }
 
 
-function xchinadl() { // 小黄书下载m3u8视频
+function xchinadl() { 
     if (window.location.href.match('video')) {
         var css = document.createElement('style')
         css.innerHTML = '.copysuccess {background:green !important;color:white !important;}'
         css.id = 'xchina'
         document.body.appendChild(css)
         if (document.getElementById('mp4Download') == null) {
-            // 一键把 m3u8 地址保存到 mp4URL，绝不干扰后续代码
+            
             window.mp4URL = null;
             (() => {
                 const patterns = [
@@ -2872,13 +2872,13 @@ function xchinadl() { // 小黄书下载m3u8视频
                         const match = text.match(reg);
                         if (match) {
                             window.mp4URL = match[1] || match[0];
-                            console.log('m3u8 已成功保存 → mp4URL');
+                            console.log('m3u8 \u5df2\u6210\u529f\u4fdd\u5b58 → mp4URL');
                             console.log(window.mp4URL);
-                            return; // 这里只是退出函数，不会影响外面
+                            return; 
                         }
                     }
                 }
-                console.log('未找到 m3u8，mp4URL 仍是 null');
+                console.log('\u672a\u627e\u5230 m3u8，mp4URL \u4ecd\u662f null');
             })();
             var mp4Download = document.createElement('button')
             mp4Download.download = document.title.toString()
@@ -2888,42 +2888,42 @@ function xchinadl() { // 小黄书下载m3u8视频
                 window.open(mp4URL, '_blank');
             }
             if ((/\b(android|iphone|ipad|ipod)\b/i.test(navigator.userAgent.toLowerCase()))) {
-                mp4Download.textContent = '无广播放'
+                mp4Download.textContent = '\u65e0\u5e7f\u64ad\u653e'
             } else {
-                mp4Download.textContent = '无广播放'
+                mp4Download.textContent = '\u65e0\u5e7f\u64ad\u653e'
             }
-            // 创建 div 元素
+            
             const myContainer = document.createElement('div');
-            // 可选：给 div 添加 id、class、内容等
+            
             myContainer.id = 'myContainer';
             myContainer.style = "position:fixed;right:0px;z-index:114154;display:grid;top:55%;"
             var button_download = document.createElement('button')
             button_download.style = 'padding:12px; border:0px; background:#22c55e;color:white;font-weight:bolder;width:60px;'
             if (mp4URL.indexOf('.mp4') !== -1) {
-                button_download.textContent = '复制视频下载地址'
+                button_download.textContent = '\u590d\u5236\u89c6\u9891\u4e0b\u8f7d\u5730\u5740'
             } else {
-                button_download.textContent = '复制M3U8文件地址'
+                button_download.textContent = '\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740'
             }
             button_download.id = 'copyURL'
             button_download.addEventListener('click', (() => {
                 if (document.querySelectorAll('source')[0].src.match('\.mp4') !== null) {
-                    const textarea = document.createElement('textarea') // 创建 textarea 元素 并将选中内容填充进去
+                    const textarea = document.createElement('textarea') 
                     textarea.id = 'fuck91porn'
                     document.querySelector('#copyURL').appendChild(textarea)
                     textarea.value = mp4URL
                     textarea.select();
-                    document.execCommand('copy', true); // 执行复制
-                    document.querySelector('#copyURL').classList.add('copysuccess')  // 复制成功提醒
-                    document.querySelector('#copyURL').textContent = '复制成功'
-                    setTimeout(() => { // ↩️按钮恢复原状
+                    document.execCommand('copy', true); 
+                    document.querySelector('#copyURL').classList.add('copysuccess')  
+                    document.querySelector('#copyURL').textContent = '\u590d\u5236\u6210\u529f'
+                    setTimeout(() => { 
                         document.querySelector('#copyURL').classList.remove('copysuccess')
-                        document.querySelector('#copyURL').textContent = '复制M3U8文件地址'
+                        document.querySelector('#copyURL').textContent = '\u590d\u5236M3U8\u6587\u4ef6\u5730\u5740'
                     }, 2500)
-                    if (document.getElementById('fuck91porn')) { // 删除刚刚创建的 textarea 元素
+                    if (document.getElementById('fuck91porn')) { 
                         document.getElementById('ffuck91porn').remove()
                     }
                 } else {
-                    alert('未找到视频下载地址！')
+                    alert('\u672a\u627e\u5230\u89c6\u9891\u4e0b\u8f7d\u5730\u5740！')
                 }
             }))
             const ele_parent = document.querySelectorAll('div.content-box.player-container')[0]
@@ -2934,7 +2934,7 @@ function xchinadl() { // 小黄书下载m3u8视频
     }
 }
 
-function _91porn_dl() { // 下载视频
+function _91porn_dl() { 
     if (window.location.href.match('view_video')) {
         var css = document.createElement('style')
         css.innerHTML = '.copysuccess {background:green !important;color:white !important;}'
@@ -2948,42 +2948,42 @@ function _91porn_dl() { // 下载视频
             mp4Download.id = 'mp4Download'
             mp4Download.href = mp4URL
             if ((/\b(android|iphone|ipad|ipod)\b/i.test(navigator.userAgent.toLowerCase()))) {
-                mp4Download.textContent = '无广播放'
+                mp4Download.textContent = '\u65e0\u5e7f\u64ad\u653e'
             } else {
-                mp4Download.textContent = '下载视频'
+                mp4Download.textContent = '\u4e0b\u8f7d\u89c6\u9891'
             }
             var button_download = document.createElement('button')
             button_download.style = 'padding:12px; position:fixed;right:0px;top:216px;border:0px; background:yellowgreen;color:white;font-weight:bolder;width:60px;'
-            button_download.textContent = '复制视频下载地址'
+            button_download.textContent = '\u590d\u5236\u89c6\u9891\u4e0b\u8f7d\u5730\u5740'
             button_download.id = 'copyURL'
             var button_alert = document.createElement('button')
             button_alert.style = 'padding:12px; position:fixed;right:0px;top:322px;border:0px; background:yellowgreen;color:white;font-weight:bolder;width:60px;'
-            button_alert.textContent = '如何下载本视频？'
+            button_alert.textContent = '\u5982\u4f55\u4e0b\u8f7d\u672c\u89c6\u9891？'
             button_alert.id = 'alertDownload'
             button_alert.addEventListener('click', (() => {
-                //alert(' 1.复制视频下载地址；2.iOS用户推荐使用名叫 "Documents" 的 app 下载视频，打开 Documents app -> 浏览器 - 粘贴视频下载地址；Android 暂无建议；桌面浏览器用户在新的标签页打开下载地址，然后右键另存为即可；')
-                confirmndExecute('1.复制视频下载地址；2.iOS用户推荐使用名叫 "Documents" 的 app 下载视频，打开 Documents app -> 浏览器 - 粘贴视频下载地址；Android 暂无建议；桌面浏览器用户在新的标签页打开下载地址，然后右键另存为即可；', (() => {
+                
+                confirmndExecute('1.\u590d\u5236\u89c6\u9891\u4e0b\u8f7d\u5730\u5740；2.iOS\u7528\u6237\u63a8\u8350\u4f7f\u7528\u540d\u53eb "Documents" \u7684 app \u4e0b\u8f7d\u89c6\u9891，\u6253\u5f00 Documents app -> \u6d4f\u89c8\u5668 - \u7c98\u8d34\u89c6\u9891\u4e0b\u8f7d\u5730\u5740；Android \u6682\u65e0\u5efa\u8bae；\u684c\u9762\u6d4f\u89c8\u5668\u7528\u6237\u5728\u65b0\u7684\u6807\u7b7e\u9875\u6253\u5f00\u4e0b\u8f7d\u5730\u5740，\u7136\u540e\u53f3\u952e\u53e6\u5b58\u4e3a\u5373\u53ef；', (() => {
                 }));
             }))
             button_download.addEventListener('click', (() => {
                 if (document.querySelectorAll('source')[0].src.match('\.mp4') !== null) {
-                    const textarea = document.createElement('textarea') // 创建 textarea 元素 并将选中内容填充进去
+                    const textarea = document.createElement('textarea') 
                     textarea.id = 'fuck91porn'
                     document.querySelector('#copyURL').appendChild(textarea)
                     textarea.value = mp4URL
                     textarea.select();
-                    document.execCommand('copy', true); // 执行复制
-                    document.querySelector('#copyURL').classList.add('copysuccess')  // 复制成功提醒
-                    document.querySelector('#copyURL').textContent = '复制成功'
-                    setTimeout(() => { // ↩️按钮恢复原状
+                    document.execCommand('copy', true); 
+                    document.querySelector('#copyURL').classList.add('copysuccess')  
+                    document.querySelector('#copyURL').textContent = '\u590d\u5236\u6210\u529f'
+                    setTimeout(() => { 
                         document.querySelector('#copyURL').classList.remove('copysuccess')
-                        document.querySelector('#copyURL').textContent = '复制视频下载地址'
+                        document.querySelector('#copyURL').textContent = '\u590d\u5236\u89c6\u9891\u4e0b\u8f7d\u5730\u5740'
                     }, 2500)
-                    if (document.getElementById('fuck91porn')) { // 删除刚刚创建的 textarea 元素
+                    if (document.getElementById('fuck91porn')) { 
                         document.getElementById('ffuck91porn').remove()
                     }
                 } else {
-                    alert('未找到视频下载地址！')
+                    alert('\u672a\u627e\u5230\u89c6\u9891\u4e0b\u8f7d\u5730\u5740！')
                 }
             }))
             mp4Download.style = 'padding:12px; position:fixed;right:0px;top:150px;background:yellowgreen;color:white;font-weight:bolder;width:60px;'
@@ -2993,7 +2993,7 @@ function _91porn_dl() { // 下载视频
         }
     }
 }
-/* 循环播放 missAV */
+
 
 var timer = null;
 var timerlist = [];
@@ -3003,7 +3003,7 @@ function video_loopPlay(x) {
         intval = window.setInterval(missAv_playbutton, 1000)
     } else if (x === 'pause') {
         if (intval) {
-            timerlist.forEach((item, index) => { // 清理监听事件移除
+            timerlist.forEach((item, index) => { 
                 clearInterval(item);
             })
             video_pause();
@@ -3017,17 +3017,17 @@ function missAv_playbutton() {
     if (ele_catch.length > 0) {
         ele_catch[0].play();
         //ele_catch[1].play();
-        //console.log("视频已开启循环播放；")
+        
     }
 }
 
 
-// 快进快退 fastForward
+
 // ==UserScript==
-// @name         Jable.tv 视频页：单行快进快退（样式分离注入）
+// @name         Jable.tv video controls
 // @namespace    http://tampermonkey.net/
 // @version      1.8
-// @description  样式完全抽离为 <style>，单行平铺面板，插入 section 后，修复连续点击按钮不恢复问题
+// @description  Web advertising and intrusive page-element filtering.
 // @author       @limboprossr
 // @match        https://jable.tv/videos/*/
 // @match        https://jable.hk/videos/*/
@@ -3042,7 +3042,7 @@ function fastForward(videowrap, section) {
     const PANEL_ID = 'jable-skip-panel';
     const STYLE_ID = 'jable-skip-panel-style';
 
-    // === 1. 获取顶层 document ===
+    
     function getTopDocument() {
         let win = window;
 
@@ -3054,14 +3054,14 @@ function fastForward(videowrap, section) {
             }
             return win.document;
         } catch (error) {
-            console.warn('[Jable 快进快退] 无法访问顶层 document，使用当前 document');
+            console.warn('[Jable \u5feb\u8fdb\u5feb\u9000] \u65e0\u6cd5\u8bbf\u95ee\u9876\u5c42 document，\u4f7f\u7528\u5f53\u524d document');
             return document;
         }
     }
 
     const topDocument = getTopDocument();
 
-    // === 2. 递归查找视频：document / iframe / Shadow DOM ===
+    
     function findVideo() {
         const videos = [];
         const checked = new Set();
@@ -3094,22 +3094,22 @@ function fastForward(videowrap, section) {
                             );
                         }
                     } catch (error) {
-                        console.warn('[Jable 视频扫描] 跨域 iframe:', index);
+                        console.warn('[Jable \u89c6\u9891\u626b\u63cf] \u8de8\u57df iframe:', index);
                     }
                 });
             } catch (error) {
-                console.warn('[Jable 视频扫描] 扫描异常:', path, error);
+                console.warn('[Jable \u89c6\u9891\u626b\u63cf] \u626b\u63cf\u5f02\u5e38:', path, error);
             }
         }
 
         scan(topDocument);
 
         if (!videos.length) {
-            console.warn('[Jable 快进快退] 没有找到视频:', videowrap);
+            console.warn('[Jable \u5feb\u8fdb\u5feb\u9000] \u6ca1\u6709\u627e\u5230\u89c6\u9891:', videowrap);
             return null;
         }
 
-        // 优先选择当前播放器视频
+        
         const selected =
             videos.find(item =>
                 item.video.matches('.yzmplayer-video-current') &&
@@ -3127,7 +3127,7 @@ function fastForward(videowrap, section) {
             ) ||
             videos[0];
 
-        console.group('[Jable 快进快退] 视频扫描结果');
+        console.group('[Jable \u5feb\u8fdb\u5feb\u9000] \u89c6\u9891\u626b\u63cf\u7ed3\u679c');
 
         console.table(videos.map((item, index) => ({
             index,
@@ -3140,30 +3140,30 @@ function fastForward(videowrap, section) {
             isConnected: item.video.isConnected
         })));
 
-        console.log('选中视频:', selected.video);
-        console.log('视频所在位置:', selected.path);
+        console.log('\u9009\u4e2d\u89c6\u9891:', selected.video);
+        console.log('\u89c6\u9891\u6240\u5728\u4f4d\u7f6e:', selected.path);
         console.groupEnd();
 
         return selected;
     }
 
-    // === 3. 查找面板挂载目标：只查顶层 document ===
+    
     function findTarget() {
         try {
             return topDocument.querySelector(section);
         } catch (error) {
-            console.error('[Jable 面板] 目标选择器无效:', section, error);
+            console.error('[Jable \u9762\u677f] \u76ee\u6807\u9009\u62e9\u5668\u65e0\u6548:', section, error);
             return null;
         }
     }
 
-    // === 4. 防止重复创建面板 ===
+    
     if (topDocument.getElementById(PANEL_ID)) {
-        console.log('[Jable 快进快退] 面板已经存在，跳过创建');
+        console.log('[Jable \u5feb\u8fdb\u5feb\u9000] \u9762\u677f\u5df2\u7ecf\u5b58\u5728，\u8df3\u8fc7\u521b\u5efa');
         return;
     }
 
-    // === 5. 注入全局 CSS 样式（保留原始样式）===
+    
     if (!topDocument.getElementById(STYLE_ID)) {
         const style = topDocument.createElement('style');
         style.id = STYLE_ID;
@@ -3241,11 +3241,11 @@ function fastForward(videowrap, section) {
         (topDocument.head || topDocument.documentElement).appendChild(style);
     }
 
-    // === 6. 创建面板（始终属于顶层 document）===
+    
     const panel = topDocument.createElement('div');
     panel.id = PANEL_ID;
 
-    // === 7. 六个快进快退按钮 ===
+    
     const buttons = [
         { time: -600, text: '<< 10m', key: 'PageDown', type: 'backward' },
         { time: -60, text: '< 1m', key: 'ArrowDown', type: 'backward' },
@@ -3255,12 +3255,12 @@ function fastForward(videowrap, section) {
         { time: 600, text: '10m >>', key: 'PageUp', type: 'forward' }
     ];
 
-    // === 8. 快进快退操作 ===
+    
     function seekVideo(seconds) {
         const result = findVideo();
 
         if (!result || !result.video) {
-            console.warn('[Jable 快进快退] 找不到可操作的视频');
+            console.warn('[Jable \u5feb\u8fdb\u5feb\u9000] \u627e\u4e0d\u5230\u53ef\u64cd\u4f5c\u7684\u89c6\u9891');
             return;
         }
 
@@ -3271,7 +3271,7 @@ function fastForward(videowrap, section) {
             video.readyState === 0 ||
             !Number.isFinite(video.duration)
         ) {
-            console.warn('[Jable 快进快退] 视频尚未准备好');
+            console.warn('[Jable \u5feb\u8fdb\u5feb\u9000] \u89c6\u9891\u5c1a\u672a\u51c6\u5907\u597d');
             return;
         }
 
@@ -3285,15 +3285,15 @@ function fastForward(videowrap, section) {
         video.currentTime = newTime;
 
         console.log(
-            '[Jable 快进快退]',
-            seconds > 0 ? '快进' : '快退',
+            '[Jable \u5feb\u8fdb\u5feb\u9000]',
+            seconds > 0 ? '\u5feb\u8fdb' : '\u5feb\u9000',
             Math.abs(seconds) + 's',
             oldTime.toFixed(2) + 's →',
             newTime.toFixed(2) + 's'
         );
     }
 
-    // === 9. 创建按钮 ===
+    
     buttons.forEach(item => {
         const button = topDocument.createElement('button');
 
@@ -3311,7 +3311,7 @@ function fastForward(videowrap, section) {
         panel.appendChild(button);
     });
 
-    // === 10. 键盘快捷键 ===
+    
     function keyboardHandler(event) {
         if (event.defaultPrevented || event.repeat) return;
 
@@ -3337,7 +3337,7 @@ function fastForward(videowrap, section) {
 
     topDocument.addEventListener('keydown', keyboardHandler, true);
 
-    // === 11. 面板插入：始终只操作顶层 document ===
+    
     function insertPanel() {
         if (topDocument.getElementById(PANEL_ID)) {
             return true;
@@ -3345,11 +3345,11 @@ function fastForward(videowrap, section) {
 
         const target = findTarget();
 
-        console.group('[Jable 快进快退] 面板插入诊断');
+        console.group('[Jable \u5feb\u8fdb\u5feb\u9000] \u9762\u677f\u63d2\u5165\u8bca\u65ad');
 
-        console.log('目标选择器:', section);
-        console.log('目标元素:', target);
-        console.log('目标 document:', topDocument.URL);
+        console.log('\u76ee\u6807\u9009\u62e9\u5668:', section);
+        console.log('\u76ee\u6807\u5143\u7d20:', target);
+        console.log('\u76ee\u6807 document:', topDocument.URL);
 
         try {
             if (target && target.parentNode) {
@@ -3358,36 +3358,36 @@ function fastForward(videowrap, section) {
                     target.nextSibling
                 );
 
-                console.log('插入方式: 目标元素之后');
+                console.log('\u63d2\u5165\u65b9\u5f0f: \u76ee\u6807\u5143\u7d20\u4e4b\u540e');
             } else if (topDocument.body) {
                 topDocument.body.appendChild(panel);
 
-                console.warn('未找到目标元素，插入顶层 body');
+                console.warn('\u672a\u627e\u5230\u76ee\u6807\u5143\u7d20，\u63d2\u5165\u9876\u5c42 body');
             } else {
-                console.warn('顶层 body 尚未创建');
+                console.warn('\u9876\u5c42 body \u5c1a\u672a\u521b\u5efa');
                 console.groupEnd();
                 return false;
             }
 
-            console.log('面板所在 document:', panel.ownerDocument.URL);
-            console.log('面板是否连接 DOM:', panel.isConnected);
-            console.log('面板实际父元素:', panel.parentElement);
-            console.log('面板 HTML:', panel.outerHTML);
-            console.log('面板插入成功:', panel.isConnected);
+            console.log('\u9762\u677f\u6240\u5728 document:', panel.ownerDocument.URL);
+            console.log('\u9762\u677f\u662f\u5426\u8fde\u63a5 DOM:', panel.isConnected);
+            console.log('\u9762\u677f\u5b9e\u9645\u7236\u5143\u7d20:', panel.parentElement);
+            console.log('\u9762\u677f HTML:', panel.outerHTML);
+            console.log('\u9762\u677f\u63d2\u5165\u6210\u529f:', panel.isConnected);
 
             console.groupEnd();
 
             return panel.isConnected;
         } catch (error) {
-            console.error('[Jable 面板] 插入失败:', error);
+            console.error('[Jable \u9762\u677f] \u63d2\u5165\u5931\u8d25:', error);
             console.groupEnd();
             return false;
         }
     }
 
-    // === 12. 立即插入，目标动态出现时继续监听 ===
+    
     if (insertPanel()) {
-        console.log('[Jable 快进快退] 面板已挂载到顶层 document');
+        console.log('[Jable \u5feb\u8fdb\u5feb\u9000] \u9762\u677f\u5df2\u6302\u8f7d\u5230\u9876\u5c42 document');
         return;
     }
 
@@ -3396,7 +3396,7 @@ function fastForward(videowrap, section) {
             observer.disconnect();
             clearTimeout(observerTimeout);
 
-            console.log('[Jable 快进快退] 动态目标已找到，面板插入成功');
+            console.log('[Jable \u5feb\u8fdb\u5feb\u9000] \u52a8\u6001\u76ee\u6807\u5df2\u627e\u5230，\u9762\u677f\u63d2\u5165\u6210\u529f');
         }
     });
 
@@ -3405,7 +3405,7 @@ function fastForward(videowrap, section) {
         subtree: true
     });
 
-    // 最多等待 10 秒
+    
     const observerTimeout = setTimeout(() => {
         observer.disconnect();
 
@@ -3413,42 +3413,42 @@ function fastForward(videowrap, section) {
             topDocument.body.appendChild(panel);
 
             console.warn(
-                '[Jable 快进快退] 等待目标超时，面板已回退到顶层 body'
+                '[Jable \u5feb\u8fdb\u5feb\u9000] \u7b49\u5f85\u76ee\u6807\u8d85\u65f6，\u9762\u677f\u5df2\u56de\u9000\u5230\u9876\u5c42 body'
             );
         }
     }, 10000);
 
     console.log(
-        '[Jable 快进快退] 正在等待顶层 document 中的挂载目标:',
+        '[Jable \u5feb\u8fdb\u5feb\u9000] \u6b63\u5728\u7b49\u5f85\u9876\u5c42 document \u4e2d\u7684\u6302\u8f7d\u76ee\u6807:',
         section
     );
 }
 
-// === 原调用方式 ===
+
 //fastForward('video', 'h3');
 
 
 
 
-// 在番号详情页追加在线预览链接
+
 function tmd_land(parentSelector, code, titleText) {
     const formattedCode = code.replace(/-/g, '00');
     function createSearchLinks() {
         // Creates search links for various platforms
         const parentElement = document.querySelectorAll(parentSelector)[0];
-        const container = document.createElement('p'); // 创建容器
+        const container = document.createElement('p'); 
         container.id = 'previewContainer';
         container.style = 'margin:10px 0px 10px 0px; border-left:6px solid #38a3fd; font-size:14px; border-radius: 4px !important; box-shadow: rgb(151, 151, 151) 0px 0px 0px 0px inset; background:#10141f; color:chocolate; padding:0px 0px 0px 0px; word-break:break-all; border-radius:0px 0px 0px 0px';
-        const content = document.createElement('p'); // 创建内容包装器
+        const content = document.createElement('p'); 
         content.style = 'gap:3px; margin-bottom: 0px;display: flex;flex-wrap: wrap;justify-content: flex-start;align-items: center;text-align: left;font-weight: inherit;padding: 6px;word-break: break-all;font-size: inherit;border-radius: 0px;';
         content.id = 'contentWrapper';
-        container.appendChild(content); // 追加内容包装器到容器
+        container.appendChild(content); 
         parentElement.insertAdjacentElement('afterend', container);
-        const title = document.createElement('span'); // 创建标题
+        const title = document.createElement('span'); 
         title.style = 'font-weight:bolder; font-size:medium; color:bisque;';
         title.textContent = titleText;
         content.appendChild(title);
-        function addLinkToContainer(siteName, baseUrl, searchCode) { // 添加链接到容器
+        function addLinkToContainer(siteName, baseUrl, searchCode) { 
             const link = document.createElement('a');
             const label = document.createElement('label');
             label.style = 'font-weight:inherit; display:inline-block; max-width:100%; margin-right:10px;margin-bottom:0px;';
@@ -3459,21 +3459,21 @@ function tmd_land(parentSelector, code, titleText) {
             label.appendChild(link);
             content.appendChild(label);
         }
-        addLinkToContainer('MissAV[720P]', 'https://missav.ws/search', '/' + code); // 添加各个搜索链接
+        addLinkToContainer('MissAV[720P]', 'https://missav.ws/search', '/' + code); 
         addLinkToContainer('Jable[HD]', 'https://jable.tv/search', '/' + code + '/');
         addLinkToContainer('Supjav[ultraHD]', 'https://supjav.com/?s=', code);
-        addLinkToContainer('谷歌搜索🔍', 'https://www.google.com/search?q=', code);
+        addLinkToContainer('\u8c37\u6b4c\u641c\u7d22🔍', 'https://www.google.com/search?q=', code);
         addLinkToContainer('Javbus📖', 'https://www.javbus.com/search/', code + '&type=&parent=ce');
         addLinkToContainer('DMM🇯🇵', 'https://video.dmm.co.jp/av/list/?key=', formattedCode);
         console.log('Online preview links generated 🔗');
     }
     if (!document.querySelector('#previewContainer')) {
         console.log('Generating online preview links...');
-        createSearchLinks(); // 调用函数创建搜索链接
+        createSearchLinks(); 
     }
 }
-/* 悬浮窗  Start*/
-// 1. 注入 CMSNONE 样式
+
+
 (function () {
     const cmsNoneCSS = `
     .cmsnone {
@@ -3492,38 +3492,38 @@ function tmd_land(parentSelector, code, titleText) {
     }
     document.head.appendChild(styleElement);
 })();
-// 后续用于显示：mask_cre.classList.remove('cmsnone');
-// 后续用于隐藏：mask_cre.classList.add('cmsnone');
+
+
 
 const mask_cre = document.createElement('div');
 mask_cre.id = 'confirmMask';
 mask_cre.className = 'confirm-mask cmsnone';
 mask_cre.innerHTML = `
     <div class="confirm-dialog">
-      <div class="confirm-header">确认操作</div>
+      <div class="confirm-header">\u786e\u8ba4\u64cd\u4f5c</div>
       <div class="confirm-body"></div>
       <div class="confirm-footer">
-        <button class="cancel">取消</button>
-        <button class="ok">确认</button>
+        <button class="cancel">\u53d6\u6d88</button>
+        <button class="ok">\u786e\u8ba4</button>
       </div>
     </div>
   `;
 
 document.body.appendChild(mask_cre);
-/* ---------- 自定义弹窗逻辑 ---------- */
+
 const mask = document.getElementById('confirmMask');
 const cancel = mask.querySelector('.cancel');
 const ok = mask.querySelector('.ok');
 const maskText = document.querySelector('div.confirm-body');
 
-let resolvePromise;   // 用于 await 方式（可选）
+let resolvePromise;   
 
 function showConfirm() {
     mask.classList.remove('cmsnone')
     mask.classList.add('show');
     return new Promise(resolve => {
         resolvePromise = resolve;
-        // 点击遮罩关闭（可选）
+        
         mask.onclick = e => {
             if (e.target === mask) closeConfirm(false);
         };
@@ -3537,30 +3537,30 @@ function closeConfirm(result) {
     mask.onclick = cancel.onclick = ok.onclick = null;
     resolvePromise(result);
 }
-/* ---------- 确认后执行原逻辑 ---------- */
+
 async function confirmndExecute(itext = '', fun) {
-    // 更新提示文字
+    
     if (itext !== '') {
         maskText.textContent = itext;
     }
-    // 弹出确认框
+    
     const confirmed = await showConfirm();
-    if (!confirmed) return;   // 用户取消，直接退出
-    // 执行传入的回调（若有）
+    if (!confirmed) return;   
+    
     if (typeof fun === 'function') {
         try {
-            await fun();   // 支持同步或异步回调
+            await fun();   
         } catch (err) {
             console.error('confirmndExecute callback error:', err);
         }
     }
 }
 // End
-/* 播放 */
+
 function window_play() {
     window.player.play()
 }
-/* 播放 */
+
 function video_Play() {
     //setInterval(function () {
     var ele = ["video[preload='none'],video#player"];
@@ -3568,11 +3568,11 @@ function video_Play() {
     if (ele_catch.length > 0) {
         ele_catch[0].play();
         ele_catch[1].play();
-        console.log("视频已开始播放；")
+        console.log("\u89c6\u9891\u5df2\u5f00\u59cb\u64ad\u653e；")
     }
     //}, 1000)
 }
-/* 全屏 */
+
 function fullscreen() {
     const fullScreen = document.querySelector('button[data-plyr=\'fullscreen\']');
     fullScreen.click()
@@ -3580,7 +3580,7 @@ function fullscreen() {
     //const fullScreen = document.querySelector('div.plyr__video-wrapper');
     //fullScreen.requestFullscreen();
 }
-/* 全屏 */
+
 function fullscreen_backup() {
     //setInterval(function () {
     var ele = [".plyr--fullscreen-enabled [data-plyr=fullscreen]"];
@@ -3588,15 +3588,15 @@ function fullscreen_backup() {
     if (ele_catch.length > 0) {
         ele_catch[0].click();
         //ele_catch[1].click();
-        console.log("视频已全屏；")
+        console.log("\u89c6\u9891\u5df2\u5168\u5c4f；")
     }
     //}, 1000)
 }
-/* 暂停 */
+
 function window_pause() {
     window.player.pause()
 }
-/* 暂停 */
+
 function video_pause() {
     //setInterval(function () {
     var ele = ["video[preload='none'],video#player"];
@@ -3604,22 +3604,22 @@ function video_pause() {
     if (ele_catch.length > 0) {
         ele_catch[0].pause();
         ele_catch[1].pause();
-        console.log("视频已暂停；")
+        console.log("\u89c6\u9891\u5df2\u6682\u505c；")
     }
     //}, 1000)
 }
-/* 延后播放 */
+
 function video_delayPlay(time) {
     setTimeout(function () {
         var ele = ["video[preload='none'],video#player"];
         var ele_catch = document.querySelector(ele);
         if (ele_catch) {
             ele_catch.play()
-            console.log("视频已延后播放；")
+            console.log("\u89c6\u9891\u5df2\u5ef6\u540e\u64ad\u653e；")
         }
     }, time)
 }
-/* 添加监听器 bySelector*/
+
 function addListener(selector, funx) {
     setTimeout(() => {
         var ele = document.querySelectorAll(selector);
@@ -3628,7 +3628,7 @@ function addListener(selector, funx) {
         }
     }, 1000)
 }
-/* 添加监听器 byID */
+
 function addListenerById(id, funx, time) {
     setTimeout(() => {
         if (document.getElementById(id) !== null) {
@@ -3642,41 +3642,41 @@ function addListenerById(id, funx, time) {
 function loopq() {
     alert("Got it!")
 }
-/* 添加属性 */
+
 function setAttribute_after(x, y) {
     var index;
     var ele = document.querySelectorAll(x)
     for (index = 0; index < ele.length; index++) {
         ele[index].setAttribute("onclick", y);
-        console.log("属性设置中...");
+        console.log("\u5c5e\u6027\u8bbe\u7f6e\u4e2d...");
     }
 }
-/* 低端影视是否显示图像 */
+
 function cheat() {
     var ele = document.getElementById("holyx");
     ele.innerHTML = adsMax.css.ddrk_cheat;
     setTimeout(() => {
         ele.innerHTML = adsMax.css.ddrk_hidden;
-        console.log("正在切换剧集；")
+        console.log("\u6b63\u5728\u5207\u6362\u5267\u96c6；")
     }, 150);
 }
-// 禁止新页面跳转
+// \u7981\u6b62\u65b0\u9875\u9762\u8df3\u8f6c
 function hrefAttribute_set() {
     var href = document.querySelectorAll("a");
     var i;
     if (href.length > 0) {
-        console.log("新标签页打开链接已被禁止；")
+        console.log("\u65b0\u6807\u7b7e\u9875\u6253\u5f00\u94fe\u63a5\u5df2\u88ab\u7981\u6b62；")
         for (i = 0; i < href.length; i++) {
             href[i].target = "_self";
         }
     }
 }
-// 禁止新页面跳转另一种实现 循环
+
 function href_attributeSet(time, id) {
     document.getElementById(id).style.background = "black";
-    document.getElementById(id).innerHTML = "清理中! ♻️";
+    document.getElementById(id).innerHTML = "\u6e05\u7406\u4e2d! ♻️";
     setTimeout(() => {
-        // 监控页面是否有新的 button
+        
         let selector = "button[class*='Button PaginationButton']";
         let ele_button = document.querySelectorAll(selector);
         if (ele_button.length > 0) {
@@ -3684,7 +3684,7 @@ function href_attributeSet(time, id) {
         }
         let times = 0;
         let loop = setInterval(() => {
-            // 修改属性
+            
             times += 1;
             let href = document.querySelectorAll("a");
             let i;
@@ -3699,25 +3699,25 @@ function href_attributeSet(time, id) {
                 if (document.getElementById(id)) {
                     document.getElementById(id).innerHTML = "100%! ♻️";
                     document.getElementById(id).style.background = "green";
-                    console.log("循环第" + times + "遍；")
-                    console.log("清理完毕!");
+                    console.log("\u5faa\u73af\u7b2c" + times + "\u904d；")
+                    console.log("\u6e05\u7406\u5b8c\u6bd5!");
                 }
             }
         }, time)
     }, time)
 }
-// 动态创建引用外部js JavaScript
+
 function js_adsRemove(url) {
     var script = document.createElement("script");
     script.src = url;
     document.body.appendChild(script);
-    console.log("JavaScript脚本新增完毕！");
+    console.log("JavaScript\u811a\u672c\u65b0\u589e\u5b8c\u6bd5！");
 }
 
 
 
 function loadCSS(url, callback) {
-    // 避免重复加载
+    
     if (document.querySelector(`link[href="${url}"]`)) {
         callback && callback();
         return;
@@ -3726,26 +3726,26 @@ function loadCSS(url, callback) {
     link.rel = 'stylesheet';
     link.href = url;
     link.type = 'text/css';
-    // 可选：添加跨域属性（如果需要）
+    
     // link.crossOrigin = 'anonymous';
-    // 加载成功回调
+    
     link.onload = () => {
-        console.log('Adblock4limbo CSS 加载成功');
+        console.log('Adblock4limbo CSS \u52a0\u8f7d\u6210\u529f');
         callback && callback();
     };
-    // 加载失败处理
+    
     link.onerror = () => {
-        console.error('Adblock4limbo CSS 加载失败:', url);
+        console.error('Adblock4limbo CSS \u52a0\u8f7d\u5931\u8d25:', url);
     };
     document.head.appendChild(link);
 }
-// 使用
-/*
-loadCSS('https://limbopro.com/CSS/Adblock4limbo.user.css', () => {
-    console.log('CSS 已生效');
-});
-*/
-// 动态创建并引用外部资源 外部样式表 外部脚本
+// \u4f7f\u7528
+
+
+
+
+
+
 window.third_party_fileX = function third_party_fileX(tagname, url, where) {
     var ele_NewX = document.createElement(tagname);
     // script
@@ -3771,17 +3771,17 @@ window.third_party_fileX = function third_party_fileX(tagname, url, where) {
         }
     }, 1000)
 }
-// 动态创建引用内部资源 内嵌式样式 内嵌式脚本
+
 function css_adsRemove(newstyle, delaytime, id) {
     setTimeout(() => {
         var creatcss = document.createElement("style");
         creatcss.id = id;
         creatcss.innerHTML = newstyle;
         document.getElementsByTagName('head')[0].appendChild(creatcss)
-        console.log("CSS样式新增完毕！");
+        console.log("CSS\u6837\u5f0f\u65b0\u589e\u5b8c\u6bd5！");
     }, delaytime);
 }
-// 循环模拟模拟点击
+
 function button_dynamicRemove(selector, times) {
     var initCount = 0;
     var loop = setInterval(() => {
@@ -3795,8 +3795,8 @@ function button_dynamicRemove(selector, times) {
         }
     }, 0)
 }
-// 知乎循环跳转绕过登录页
-function indexLogin() { // 跳转至热门话题 Explore 或 随机
+
+function indexLogin() { 
     let url = document.location.href;
     let cssSelector = "a[href='//www.zhihu.com/'],a[href='//www.zhihu.com'],a[href='https://www.zhihu.com']";
     let rewrite_url = "https://www.zhihu.com/knowledge-plan/hot-question/hot/0/hour";
@@ -3804,7 +3804,7 @@ function indexLogin() { // 跳转至热门话题 Explore 或 随机
     if (url.search(reg) !== -1) {
         window.location = rewrite_url;
     }
-    setTimeout(() => { // 延时执行函数优化
+    setTimeout(() => { 
         var ele = document.querySelectorAll(cssSelector)
         if (ele.length > 0) {
             let i;
@@ -3879,12 +3879,12 @@ function abort_on_property_read() {
         }
     }.bind();
 };
-/* 视频页广告加速跳过 */
+
 window.videoAds_accelerateSkip = function videoAds_accelerateSkip(fasterx) {
     // https://github.com/gorhill/uBlock/wiki
     /// nano-setInterval-booster.js
     /// alias nano-sib.js
-    console.log("视频广告加速")
+    console.log("\u89c6\u9891\u5e7f\u544a\u52a0\u901f")
     let needleArg = '{{1}}';
     if (needleArg === '{{1}}') { needleArg = ''; }
     let delayArg = '{{2}}';
@@ -3918,7 +3918,7 @@ window.videoAds_accelerateSkip = function videoAds_accelerateSkip(fasterx) {
         }
     });
 };
-// overridePropertyRead 覆盖属性读取
+
 /// https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#set-constant
 
 function overridePropertyRead(property, value) {
@@ -4010,7 +4010,7 @@ function tag_ads_traversal(selector, i) {
     const css_Selctors = document.querySelectorAll(selector)
     css_Selctors[i].style.display = "none";
 }
-// Get Cookies 获取指定命名的cookie 的值
+
 function getCookie_(cname) {
     var name = cname + "=";
     var ca = document.cookie.split(';');
@@ -4020,18 +4020,18 @@ function getCookie_(cname) {
     }
     return "";
 }
-// 哔滴影视隐藏公告广告
+
 function notice_hidden(selector) { // bdys
-    document.querySelector(selector).classList.add("switch") // 隐藏公告
+    document.querySelector(selector).classList.add("switch") 
     document.cookie = "hidden=1";
-    document.getElementById("bdys").innerHTML = "查看公告";
+    document.getElementById("bdys").innerHTML = "\u67e5\u770b\u516c\u544a";
     addListenerById("bdys", () => { notice_show("div.col-12") }, 2000);
 }
-// 哔滴影视展示公告
+
 function notice_show(selector) {
-    document.querySelector(selector).classList.remove("switch") // 展示公告
+    document.querySelector(selector).classList.remove("switch") 
     document.cookie = "hidden=0";
-    document.getElementById("bdys").innerHTML = "隐藏公告";
+    document.getElementById("bdys").innerHTML = "\u9690\u85cf\u516c\u544a";
     addListenerById("bdys", () => { notice_hidden("div.col-12") }, 2000);
 }
 
@@ -4039,7 +4039,7 @@ function notice_show(selector) {
 
 
 
-// abort-current-script.js 打断内连函数
+
 function createAbortCurrentScript(target, needle, context) {
     return function () {
         if (target === '' || target === '{{1}}') { return; }
@@ -4136,14 +4136,14 @@ function createAbortCurrentScript(target, needle, context) {
         }.bind();
     };
 }
-// 用法示例：
+
 // createAbortCurrentScript('window.foo', 'someKeyword', '/inline/')();
-/* 广告视频加速 */
-/**
- * 高阶函数：设置链式属性为常量，并进行属性劫持
- * @param {string} chain - 目标属性链，如 'navigator.webdriver'
- * @param {*} value - 需要设置的值，可以为常见字符串或直接为目标类型
- */
+
+
+
+
+
+
 function setconstantV2(chain, value) {
     let cValue = value;
     const thisScript = document.currentScript;
@@ -4172,7 +4172,7 @@ function setconstantV2(chain, value) {
         if (isNaN(cValue)) { return; }
         if (Math.abs(cValue) > 0x7FFF) { return; }
     }
-    // 其它类型直接通过
+    
     let aborted = false;
     const mustAbort = function (v) {
         if (aborted) { return true; }
@@ -4259,20 +4259,20 @@ function setconstantV2(chain, value) {
     };
     trapChain(window, chain);
 }
-/*
-// 让所有 setInterval 的延时加速 20 倍（即 0.05 倍原时长）
-setIntervalBooster();
-// 让所有 setTimeout 的延时加速 5 倍
-setTimeoutBooster('.?', '*', 0.2);
-// 只加速包含 “ad” 关键字的定时器回调
-setIntervalBooster('ad', '*', 0.1);
-*/
-/**
- * setTimeoutBooster - 高阶函数，加速/减速 setTimeout
- * @param {string|RegExp} needle - 代码匹配用正则或字符串（可选，默认匹配全部）
- * @param {number|string} delayMatcher - 延时匹配（可选，默认 1000，* 代表任意）
- * @param {number} boostRatio - 倍速，0.5=快2倍，2=慢2倍（可选，默认 0.05=快20倍）
- */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 function setTimeoutBooster(needle = '.?', delayMatcher = 1000, boostRatio = 0.05) {
     let needleArg = needle;
     let delayArg = delayMatcher;
@@ -4305,12 +4305,12 @@ function setTimeoutBooster(needle = '.?', delayMatcher = 1000, boostRatio = 0.05
         }
     });
 }
-/**
- * setIntervalBooster - 高阶函数，加速/减速 setInterval
- * @param {string|RegExp} needle - 代码匹配用正则或字符串（可选，默认匹配全部）
- * @param {number|string} delayMatcher - 延时匹配（可选，默认 1000，* 代表任意）
- * @param {number} boostRatio - 倍速，0.5=快2倍，2=慢2倍（可选，默认 0.05=快20倍）
- */
+
+
+
+
+
+
 function setIntervalBooster(needle = '.?', delayMatcher = 1000, boostRatio = 0.05) {
     let needleArg = needle;
     let delayArg = delayMatcher;
@@ -4343,7 +4343,7 @@ function setIntervalBooster(needle = '.?', delayMatcher = 1000, boostRatio = 0.0
         }
     });
 }
-/* 广告视频加速 */
+
 function setConstant(
     chain = '',
     cValue = ''
@@ -4502,7 +4502,7 @@ function setConstant(
     };
     trapChain(window, chain);
 }
-// 泥巴影视手机版视频播放前20秒广告跳过 nbys nivod4
+
 // https://github.com/AdguardTeam/AdguardFilters/issues/146359
 
 function evaldataPrune() {
@@ -4671,28 +4671,28 @@ function addEventListener_defuser() {
         }
     );
 };
-/**
-* addEventListener 拦截器
-* @param {string} needle1 要匹配的事件类型
-* @param {string} needle2 要匹配的处理器源码
-*
-* 示例：
-* addEventListener_defuserV2('touchstart', 'window.open');
-* addEventListener_defuserV2('/^touchstart$/', '/\bwindow\s*\.\s*open\s*\(/');
-  */
+
+
+
+
+
+
+
+
+
 function addEventListener_defuserV2_original(needle1 = '', needle2 = '') {
-    // 将输入转换为正则表达式：
-    // 普通字符串按字面量匹配，/内容/ 则作为正则表达式
+    
+    
     function toRegExp(value) {
         value = String(value);
         if (value === '') {
             return /.?/;
         }
-        // /正则表达式/ 格式
+        
         if (/^\/.+\/$/.test(value)) {
             return new RegExp(value.slice(1, -1));
         }
-        // 普通字符串：转义正则元字符
+        
         return new RegExp(
             value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
         );
@@ -4713,7 +4713,7 @@ function addEventListener_defuserV2_original(needle1 = '', needle2 = '') {
                 } catch (ex) {
                     return target.apply(thisArg, args);
                 }
-                // 只有事件类型和处理器源码同时匹配，才拦截
+                
                 if (
                     reType.test(type) &&
                     reHandler.test(handler)
@@ -4729,18 +4729,18 @@ function addEventListener_defuserV2_original(needle1 = '', needle2 = '') {
 
 
 function addEventListener_defuserV2(needle1 = '', needle2 = '') {
-    // 将输入转换为正则表达式：
-    // 普通字符串按字面量匹配，/内容/ 则作为正则表达式
+    
+    
     function toRegExp(value) {
         value = String(value);
         if (value === '') {
             return /.?/;
         }
-        // /正则表达式/ 格式
+        
         if (/^\/.+\/$/.test(value)) {
             return new RegExp(value.slice(1, -1));
         }
-        // 普通字符串：转义正则元字符
+        
         return new RegExp(
             value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
         );
@@ -4749,7 +4749,7 @@ function addEventListener_defuserV2(needle1 = '', needle2 = '') {
     const reHandler = toRegExp(needle2);
     const originalAddEventListener =
         self.EventTarget.prototype.addEventListener;
-    // ===== 新增：LocalStorage 日志存储 =====
+    
     const storageKey = 'addEventListener_defuserV3_records';
     const maxRecords = 200;
     function saveLog(record) {
@@ -4767,20 +4767,20 @@ function addEventListener_defuserV2(needle1 = '', needle2 = '') {
                 records = [];
             }
             records.push(record);
-            // 最多保留最近 200 条，新进旧出
+            
             if (records.length > maxRecords) {
                 records = records.slice(-maxRecords);
             }
-            // 格式化 JSON 存储
+            
             localStorage.setItem(
                 storageKey,
                 JSON.stringify(records, null, 2)
             );
         } catch (ex) {
-            // 日志存储失败时，不影响原有逻辑
+            
         }
     }
-    // ===== 原始 Proxy 逻辑 =====
+    
     self.EventTarget.prototype.addEventListener = new Proxy(
         originalAddEventListener,
         {
@@ -4793,7 +4793,7 @@ function addEventListener_defuserV2(needle1 = '', needle2 = '') {
                 } catch (ex) {
                     return target.apply(thisArg, args);
                 }
-                // ===== 新增：记录监听器注册信息 =====
+                
                 try {
                     let elementInfo = '';
                     let elementId = '';
@@ -4823,9 +4823,9 @@ function addEventListener_defuserV2(needle1 = '', needle2 = '') {
                         time: new Date().toLocaleTimeString()
                     });
                 } catch (ex) {
-                    // 日志记录失败时，不影响原有逻辑
+                    
                 }
-                // 只有事件类型和处理器源码同时匹配，才拦截
+                
                 if (
                     reType.test(type) &&
                     reHandler.test(handler)
@@ -5049,7 +5049,7 @@ function noEvalIf(
 }
 /// abort-on-property-read.js
 /// alias aopr.js
-/// 当脚本尝试读取指定属性时中止脚本
+
 /// https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#abort-on-property-read
 
 function aopr() {
@@ -5102,16 +5102,16 @@ function aopr() {
         }
     }.bind();
 };
-// 设置 cookie 饼
+
 function settingCookie(cname, cvalue, exdays) { var d = new Date(); d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000)); var expires = "expires=" + d.toGMTString(); document.cookie = cname + "=" + cvalue + "; path=/;" + expires; }
-// 注入 prevent-setTimeout scriptlet
+
 function injectPreventSetTimeout() {
-    // 防止重复注入
+    
     if (window.__preventSetTimeoutInjected) return;
     window.__preventSetTimeoutInjected = true;
     const target = 'window.open';
     const hitLog = () => console.log(`%c[Blocked] ${target} via setTimeout`, 'color: #e74c3c; font-weight: bold;');
-    // 匹配 window.open 各种写法
+    
     const containsTarget = (str) => {
         if (typeof str !== 'string') return false;
         return /\bwindow\s*\.\s*open\s*\(/.test(str) ||
@@ -5121,49 +5121,49 @@ function injectPreventSetTimeout() {
     const nativeSetTimeout = window.setTimeout;
     window.setTimeout = function (callback, delay, ...args) {
         let code = '';
-        // 函数形式
+        
         if (typeof callback === 'function') {
             code = callback.toString();
         }
-        // 字符串形式（如 setTimeout("window.open(...)")）
+        
         else if (typeof callback === 'string') {
             code = callback;
         }
-        // 其他类型直接放行
+        
         else {
             return nativeSetTimeout.apply(this, arguments);
         }
-        // 检查是否包含 window.open
+        
         if (containsTarget(code)) {
             hitLog();
-            return; // 静默阻止
+            return; 
         }
-        // 正常执行
+        
         return nativeSetTimeout.call(this, callback, delay, ...args);
     };
-    console.log('%c[Scriptlet] prevent-setTimeout 已注入，保护当前站点', 'color: #2ecc71; font-weight: bold;');
+    console.log('%c[Scriptlet] prevent-setTimeout \u5df2\u6ce8\u5165，\u4fdd\u62a4\u5f53\u524d\u7ad9\u70b9', 'color: #2ecc71; font-weight: bold;');
 }
-/**
- * 使用 Trusted Types 安全地加载 CSS 样式表。
- * * @param {string} cssUrl - 要加载的 CSS 文件的完整 URL。
- * @param {string} policyName - 创建 Trusted Type Policy 的名称（必须唯一）。
- * @param {string} urlPrefix - 允许加载 CSS 文件的 URL 前缀。
- */
+
+
+
+
+
+
 window.loadStylesheetWithTrustedTypes = function loadStylesheetWithTrustedTypes(cssUrl, policyName, urlPrefix) {
     if (!cssUrl || !policyName || !urlPrefix) {
-        console.error("加载 CSS 失败：请提供 cssUrl, policyName 和 urlPrefix 三个参数。");
+        console.error("\u52a0\u8f7d CSS \u5931\u8d25：\u8bf7\u63d0\u4f9b cssUrl, policyName \u548c urlPrefix \u4e09\u4e2a\u53c2\u6570。");
         return;
     }
     const link = document.createElement('link');
     link.rel = 'stylesheet';
     link.type = 'text/css';
     let finalLinkHref = cssUrl;
-    // 检查并应用 Trusted Types
+    
     if (window.trustedTypes && trustedTypes.createPolicy) {
         try {
-            // 创建一个 Trusted Type 策略来验证 URL
+            
             const policy = trustedTypes.createPolicy(policyName, {
-                // 使用 createScriptURL 来验证源 URL
+                
                 createScriptURL: (url) => {
                     if (url.startsWith(urlPrefix)) {
                         return url;
@@ -5171,172 +5171,172 @@ window.loadStylesheetWithTrustedTypes = function loadStylesheetWithTrustedTypes(
                     throw new Error(`Attempted to load untrusted CSS URL: ${url}. Does not start with ${urlPrefix}`);
                 }
             });
-            // 将 URL 字符串转换为 TrustedScriptURL 对象
+            
             finalLinkHref = policy.createScriptURL(cssUrl);
-            console.log(`[Trusted Types] 成功使用策略 "${policyName}" 验证 CSS 链接。`);
+            console.log(`[Trusted Types] \u6210\u529f\u4f7f\u7528\u7b56\u7565 "${policyName}" \u9a8c\u8bc1 CSS \u94fe\u63a5。`);
         } catch (e) {
-            console.warn(`[Trusted Types] 无法创建或应用策略 "${policyName}"，回退到普通字符串赋值。`, e);
+            console.warn(`[Trusted Types] \u65e0\u6cd5\u521b\u5efa\u6216\u5e94\u7528\u7b56\u7565 "${policyName}"，\u56de\u9000\u5230\u666e\u901a\u5b57\u7b26\u4e32\u8d4b\u503c。`, e);
             finalLinkHref = cssUrl;
         }
     }
-    // 赋值并插入 DOM
+    
     link.href = finalLinkHref;
     (document.head || document.body || document.documentElement).appendChild(link);
-    console.log(`CSS 加载请求已发送: ${cssUrl}`);
+    console.log(`CSS \u52a0\u8f7d\u8bf7\u6c42\u5df2\u53d1\u9001: ${cssUrl}`);
 }
-/**
- * 尝试从完整主机名中提取主域名（Root Domain）。
- * 此方法避免使用完整的 Public Suffix List (PSL)，仅包含常见规则，不保证 100% 准确。
- * @param {string} hostname - 完整的主机名 (e.g., "www.news.bbc.co.uk")
- * @returns {string} 主域名 (e.g., "bbc.co.uk")
- */
+
+
+
+
+
+
 window.getRootDomain = function getRootDomain(hostname) {
     if (!hostname) return '';
-    // 1. 预处理：移除 www. 前缀
+    
     let siteName = hostname.toLowerCase();
     if (siteName.startsWith('www.')) {
         siteName = siteName.substring(4);
     }
-    // 2. 将域名分解成段 (Label)
+    
     let parts = siteName.split('.');
-    // 3. 定义常见的复杂公共后缀 (Public Suffix List - PSL 的简化版)
-    // 如果这些后缀存在，我们需要保留其前两个标签（主域名 + TLD/SLD）
+    
+    
     const complexTLDs = [
         'co.uk', 'com.cn', 'co.jp', 'com.au', 'com.hk', 'com.tw',
         'nom.co', 'com.br', 'gov.cn', 'ac.jp'
     ];
-    // 4. 检查是否匹配复杂的公共后缀
+    
     if (parts.length > 2) {
-        // 检查最后两段是否是一个复杂的 TLD (e.g., "co.uk")
+        
         const lastTwo = parts.slice(-2).join('.');
         if (complexTLDs.includes(lastTwo)) {
-            // 如果是复杂的 TLD，我们取最后三段作为主域名
+            
             // e.g., ["news", "bbc", "co", "uk"] -> parts.length=4, slice(-3) -> "bbc.co.uk"
             return parts.slice(-3).join('.');
         }
     }
-    // 5. 默认行为 (简单 TLD，如 .com)
-    // 取最后两段作为主域名
+    
+    
     // e.g., ["news", "bbc", "com"] -> slice(-2) -> "bbc.com"
     // e.g., ["google", "com"] -> slice(-2) -> "google.com"
     return parts.slice(-2).join('.');
 }
-/**
- * 初始化广告拦截 CSS 加载器。
- */
+
+
+
 
 window.initAdblockLoader = function initAdblockLoader() {
-    // --- 配置 ---
+    
     const BASE_CSS_URL = 'https://limbopro.com/CSS/';
-    const TT_POLICY_NAME = 'adblock-css-loader'; // 确保策略名称唯一
-    const TT_URL_PREFIX = BASE_CSS_URL; // 信任的前缀就是 CSS 文件的基础路径
-    // --- 配置结束 ---
+    const TT_POLICY_NAME = 'adblock-css-loader'; 
+    const TT_URL_PREFIX = BASE_CSS_URL; 
+    
     if (typeof window === 'undefined' || !document.head) {
-        return; // 非浏览器环境或 DOM 未就绪
+        return; 
     }
-    // 1. 获取当前页面的主机名 (例如: "www.bbc.com", "news.reuters.com")
+    
     const hostname = window.location.hostname;
-    // **核心：获取主域名**
+    
     const siteName = getRootDomain(hostname);
-    // 3. 构建 CSS 文件名和完整的 URL
+    
     const cssFileName = siteName + '.css'; // // example reddit.com.css
     const cssUrl = BASE_CSS_URL + cssFileName; // // example http://limbopro.com/CSS/reddit.com.css
-    // 3.1. 构建自定义 CSS 文件名和完整的 URL
+    
     const cssFileNameByhand = "limbopro." + siteName + '.css'; // // example limbopro.reddit.com.css
     const cssUrlByhand = BASE_CSS_URL + cssFileNameByhand; // example http://limbopro.com/CSS/limbopro.reddit.com.css
-    // 4. 使用安全的函数加载样式表
+    
     loadStylesheetWithTrustedTypes(cssUrl, TT_POLICY_NAME, TT_URL_PREFIX); // example http://limbopro.com/CSS/reddit.com.css
     loadStylesheetWithTrustedTypes(cssUrlByhand, TT_POLICY_NAME, TT_URL_PREFIX); // example http://limbopro.com/CSS/limbopro.reddit.com.css
     //alert(cssUrl)
     loadCSS(cssUrl, () => {
-        //console.log('CSS 已生效');
+        
     })
-    console.log(`[Adblock Loader] 尝试根据域名 "${hostname}" 加载 "${cssFileName}"`);
+    console.log(`[Adblock Loader] \u5c1d\u8bd5\u6839\u636e\u57df\u540d "${hostname}" \u52a0\u8f7d "${cssFileName}"`);
 }
-// 启动加载器
+
 initAdblockLoader();
 window.attemptFixScrolling = function attemptFixScrolling() {
     const targets = [document.documentElement, document.body];
     let fixedCount = 0;
     targets.forEach(element => {
-        const name = element.tagName; // HTML 或 BODY
+        const name = element.tagName; 
         const style = window.getComputedStyle(element);
-        // --- 诊断阶段 ---
+        
         const isOverflowHidden =
             style.overflow === 'hidden' ||
             style.overflowX === 'hidden' ||
             style.overflowY === 'hidden';
         if (isOverflowHidden) {
-            console.warn(`[ScrollFixer] ⚠️ 发现问题：${name} 元素上的 Overflow 属性被设置为 hidden。`);
-            // --- 自动修复阶段 ---
-            // 1. 尝试覆盖内联样式，强制启用滚动
+            console.warn(`[ScrollFixer] ⚠️ \u53d1\u73b0\u95ee\u9898：${name} \u5143\u7d20\u4e0a\u7684 Overflow \u5c5e\u6027\u88ab\u8bbe\u7f6e\u4e3a hidden。`);
+            
+            
             element.style.overflow = 'auto';
             element.style.overflowX = 'auto';
             element.style.overflowY = 'auto';
-            // 2. 移除常见的禁用滚动类名 (可根据需要添加更多)
+            
             element.classList.remove('modal-open', 'no-scroll');
-            console.log(`[ScrollFixer] ✅ 自动修复尝试完成：${name} 的 overflow 已设为 auto。`);
+            console.log(`[ScrollFixer] ✅ \u81ea\u52a8\u4fee\u590d\u5c1d\u8bd5\u5b8c\u6210：${name} \u7684 overflow \u5df2\u8bbe\u4e3a auto。`);
             fixedCount++;
         }
     });
     if (fixedCount > 0) {
-        console.log(`--- 总结：成功自动修复了 ${fixedCount} 个元素上的滚动禁用问题。 ---`);
+        console.log(`--- \u603b\u7ed3：\u6210\u529f\u81ea\u52a8\u4fee\u590d\u4e86 ${fixedCount} \u4e2a\u5143\u7d20\u4e0a\u7684\u6eda\u52a8\u7981\u7528\u95ee\u9898。 ---`);
     } else {
-        console.log('--- 总结：HTML 和 BODY 上的常见滚动禁用问题未发现。 ---');
+        console.log('--- \u603b\u7ed3：HTML \u548c BODY \u4e0a\u7684\u5e38\u89c1\u6eda\u52a8\u7981\u7528\u95ee\u9898\u672a\u53d1\u73b0。 ---');
     }
 }
-// 立即执行整个自动修复流程
+
 
 setInterval(() => {
     if (document.querySelectorAll("div:has(a[href*='admiral'])").length >= 1) {
         attemptFixScrolling();
     }
 }, 5000)
-// 动态移除鸟鸟韩漫透明弹窗
-// 动态移除符合选择器的任何元素
 
 
-/**
- * 动态监听并自动移除符合选择器的元素
- * @param {string} selector - CSS 选择器字符串（例如：'[id*="model"]' 或 '.ad-box'）
- */
+
+
+
+
+
+
 function autoRemoveElements(selector) {
-    // 1. 定义清理逻辑
+    
     const removeTargets = () => {
         const targets = document.querySelectorAll(selector);
         targets.forEach(el => el.remove());
     };
-    // 2. 页面加载完成后先立即执行一次清理（清理现有 DOM）
+    
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', removeTargets);
     } else {
         removeTargets();
     }
-    // 3. 创建 MutationObserver 实例监听后续动态插入的节点
+    
     const observer = new MutationObserver((mutations) => {
         let shouldClean = false;
         for (const mutation of mutations) {
-            // 检查是否有新节点被添加到 DOM 树中
+            
             if (mutation.addedNodes.length > 0) {
                 shouldClean = true;
                 break;
             }
         }
-        // 若有新节点生成，触发一次清理
+        
         if (shouldClean) {
             removeTargets();
         }
     });
-    // 4. 开启监听（配置监听 body 及其所有后代节点的变化）
+    
     observer.observe(document.documentElement || document.body, {
-        childList: true, // 监听子节点的添加和删除
-        subtree: true    // 深度监听所有后代节点
+        childList: true, 
+        subtree: true    
     });
-    // 返回观察者实例，方便需要时随时停止监听 (observer.disconnect())
+    
     return observer;
 }
-// ==================== 使用示例 ====================
-// 示例 1：移除所有 ID 包含 "model" 的元素
+
+
 // autoRemoveElements('[id*="model"]');
-// 示例 2：同时移除多个选择器匹配的广告/弹窗元素
+
 // autoRemoveElements('div[style*="300px"], a[href*="//bit.ly/"], .pop-up-banner');

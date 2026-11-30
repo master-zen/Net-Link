@@ -1,6 +1,6 @@
 #!name=QQ Music AD Blacklist
-#!desc=V1.0.2 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
 [Rule]
@@ -32,7 +32,7 @@ DOMAIN-SUFFIX,tmeadcomm.y.qq.com,REJECT
 ^https?://y\.gtimg\.cn/music/common/upload/targeted_ads(?:/[^?#]*)?(?:\?[^#]*)?$ data-type=tiny-gif status-code=200
 
 [Script]
-qqmusic.hall = type=http-response,pattern=^https?://u\.y\.qq\.com/cgi-bin/musicu\.fcg(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/qqmusic-ad.js?v=1.0.0,requires-body=true,max-size=8388608,timeout=15
+qqmusic.hall = type=http-response,pattern=^https?://u\.y\.qq\.com/cgi-bin/musicu\.fcg(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/qqmusic-ad.js?v=5f8a5a900771,requires-body=true,max-size=8388608,timeout=15
 
 [MITM]
 hostname = %APPEND% music.y.qq.com, u.y.qq.com, y.gtimg.cn

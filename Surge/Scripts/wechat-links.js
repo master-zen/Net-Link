@@ -35,7 +35,7 @@
                 if (x) {
                     const blocked = x.type === 'block';
                     const options = blocked ? {action:'clipboard',text:x.url} : {action:'open-url',url:x.url};
-                    $notification.post('微信外部链接',x.host,blocked?'微信已拦截该链接。确认后复制原地址；请自行核验风险。':'请核对目标域名，点击通知在浏览器打开。',options);
+                    $notification.post('WeChat external link',x.host,blocked?'WeChat blocked this link. Confirm before copying the original URL and assess the risk independently.':'Verify the destination domain before opening it in your browser.',options);
                 }
             }
         } catch (_) {}

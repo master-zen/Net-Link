@@ -544,7 +544,7 @@
     }
     return false;
   }
-  const PLAYABLE_FEED_LABELS=['Playables','YouTube Playables','游戏大本营','遊戲大本營','遊戲角落','遊戲專區'].map(utf8);
+  const PLAYABLE_FEED_LABELS=['Playables','YouTube Playables','\u6e38\u620f\u5927\u672c\u8425','\u904a\u6232\u5927\u672c\u71df','\u904a\u6232\u89d2\u843d','\u904a\u6232\u5c08\u5340'].map(utf8);
   const PLAYABLE_FEED_IDS=['FEmini_app_destination','miniAppEndpoint','miniAppPlayEndpoint','playablesEndpoint','miniGameEndpoint'].map(utf8);
   function playableShelfEvidence(item) {
     let label=false, layout=false, endpoint=false;
@@ -574,7 +574,7 @@
     'FEshorts', 'FEmini_app_destination',
     'yt_outline_gaming', 'yt_outline_experimental_gaming',
     'yt_outline_tic_tac_toe', 'yt_outline_experimental_playables',
-    'Gaming', 'Playables', '游戏', '游戏大本营', '遊戲', '遊戲大本營', '遊戲專區',
+    'Gaming', 'Playables', '\u6e38\u620f', '\u6e38\u620f\u5927\u672c\u8425', '\u904a\u6232', '\u904a\u6232\u5927\u672c\u71df', '\u904a\u6232\u5c08\u5340',
   ].map(utf8);
   function guideEvidence(data, depth = 0, budget = { count: 0 }) {
     if (!data.length || data.length > 262144 || depth > 6 || ++budget.count > 2048) return false;
@@ -629,9 +629,9 @@
     return false;
   }
   const PLAYABLE_TAB_IDS = ['FEmini_app_destination'];
-  const PLAYABLE_TAB_LABELS = ['Playables', '游戏大本营', '遊戲大本營', '遊戲角落'].map(utf8);
-  const MORE_TAB_LABELS = ['More', '更多'].map(utf8);
-  const MENU_LABELS = ['Gaming','游戏','遊戲','Playables','游戏大本营','遊戲大本營','遊戲角落'].map(utf8);
+  const PLAYABLE_TAB_LABELS = ['Playables', '\u6e38\u620f\u5927\u672c\u8425', '\u904a\u6232\u5927\u672c\u71df', '\u904a\u6232\u89d2\u843d'].map(utf8);
+  const MORE_TAB_LABELS = ['More', '\u66f4\u591a'].map(utf8);
+  const MENU_LABELS = ['Gaming','\u6e38\u620f','\u904a\u6232','Playables','\u6e38\u620f\u5927\u672c\u8425','\u904a\u6232\u5927\u672c\u71df','\u904a\u6232\u89d2\u843d'].map(utf8);
   function tabEvidence(tab, markers) {
     return tab.fields.some(field => !field.child && field.number !== 4 && field.wire === 2 && menuEvidence(field.data, markers));
   }
@@ -895,7 +895,7 @@
   }
   const JSON_PLAYABLE_RENDERERS=new Set(['miniAppRenderer','miniAppCardRenderer','miniAppShelfRenderer','miniGameRenderer','miniGameCardRenderer','miniGameShelfRenderer','playablesShelfRenderer','playablesCardRenderer','playableGameRenderer','playableGameCardRenderer']);
   const JSON_SHELF_RENDERERS=new Set(['richShelfRenderer','shelfRenderer','horizontalCardListRenderer','reelShelfRenderer','carouselShelfRenderer']);
-  const JSON_PLAYABLE_LABELS=new Set(['playables','youtube playables','游戏大本营','遊戲大本營','遊戲角落','遊戲專區']);
+  const JSON_PLAYABLE_LABELS=new Set(['playables','youtube playables','\u6e38\u620f\u5927\u672c\u8425','\u904a\u6232\u5927\u672c\u71df','\u904a\u6232\u89d2\u843d','\u904a\u6232\u5c08\u5340']);
   function jsonText(v){
     if(typeof v==='string')return v;
     if(!v||typeof v!=='object')return '';

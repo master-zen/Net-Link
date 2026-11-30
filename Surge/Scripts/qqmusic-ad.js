@@ -20,7 +20,7 @@ function isAdCard(c){
 }
 function focusShape(d){
  if(!obj(d)||!obj(d.shelf)||!Array.isArray(d.shelf.v_card)&&!Array.isArray(d.shelf.v_niche))return false;
- return [d.shelf.title_template,d.shelf.title_content].some(v=>typeof v==='string'&&/^(?:首页焦点图|焦点图|焦点|focus)$/i.test(v.trim()));
+ return [d.shelf.title_template,d.shelf.title_content].some(v=>typeof v==='string'&&/^(?:\u9996\u9875\u7126\u70b9\u56fe|\u7126\u70b9\u56fe|\u7126\u70b9|focus)$/i.test(v.trim()));
 }
 function transform(req,body){
  if(!req||!ROUTE.test(String(req.url))||typeof body!=='string'||body.length>8388608)return body;
