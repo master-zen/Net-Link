@@ -3396,10 +3396,12 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
 https://tr.burnabyhighstar.com/announce
+https://tr.burnabyhighstar.com:443/announce
 https://tr.doogh.club/announce
 https://tr.fuckbitcoin.xyz/announce
 https://tr.highstar.shop/announce
@@ -3500,7 +3502,6 @@ https://tracker.iriseden.fr/announce
 https://tracker.isbigdick.cc.cd/announce
 https://tracker.itscraftsoftware.my.id/announce
 https://tracker.jdx3.org/announce
-https://tracker.jdx3.org:443/announce
 https://tracker.jiesen.life:8443/announce
 https://tracker.jobser.eu/announce
 https://tracker.kawaii.id/announce
