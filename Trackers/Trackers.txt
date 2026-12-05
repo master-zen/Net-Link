@@ -545,6 +545,7 @@ udp://23.163.56.66:6969/announce
 udp://23.168.232.9:1337/announce
 udp://23.175.184.30:23333/announce
 udp://23.81.36.29:6969/announce
+udp://23.81.36.49:6969/announce
 udp://23.94.174.203:1337/announce
 udp://27.151.84.116:2710/announce
 udp://27.151.84.116:6969/announce
@@ -3084,7 +3085,6 @@ http://tracker.xfapi.top:9999/announce
 http://tracker.xfsub.com:6868/announce
 http://tracker.xiaoduola.xyz:6969/announce
 http://tracker.xn--djrq4gl4hvoi.top/announce
-http://tracker.xn--djrq4gl4hvoi.top:80/announce
 http://tracker.ygg.okade.pro:1337/announce
 http://tracker.ygsub.com:6969/announce
 http://tracker.ykat.xyz:6969/announce
@@ -3396,7 +3396,6 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
-https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -3502,6 +3501,7 @@ https://tracker.iriseden.fr/announce
 https://tracker.isbigdick.cc.cd/announce
 https://tracker.itscraftsoftware.my.id/announce
 https://tracker.jdx3.org/announce
+https://tracker.jdx3.org:443/announce
 https://tracker.jiesen.life:8443/announce
 https://tracker.jobser.eu/announce
 https://tracker.kawaii.id/announce

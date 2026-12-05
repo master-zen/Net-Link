@@ -2104,6 +2104,7 @@ IP-CIDR,23.163.56.66/32,no-resolve
 IP-CIDR,23.168.232.9/32,no-resolve
 IP-CIDR,23.175.184.30/32,no-resolve
 IP-CIDR,23.81.36.29/32,no-resolve
+IP-CIDR,23.81.36.49/32,no-resolve
 IP-CIDR,23.94.174.203/32,no-resolve
 IP-CIDR,27.151.84.116/32,no-resolve
 IP-CIDR,27.151.84.136/32,no-resolve
