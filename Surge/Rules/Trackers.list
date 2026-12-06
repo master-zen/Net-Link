@@ -600,6 +600,7 @@ DOMAIN,stairs.lat
 DOMAIN,stargrave.org
 DOMAIN,static.46.73.46.78.clients.your-server.de
 DOMAIN,static.54.161.216.95.clients.your-server.de
+DOMAIN,static.nyap2p.com
 DOMAIN,staticfile-bobcat.wasmer.app
 DOMAIN,storage.groupees.com
 DOMAIN,su-data.com
@@ -884,6 +885,7 @@ DOMAIN,tracker.expli.top
 DOMAIN,tracker.fansub.id
 DOMAIN,tracker.farted.net
 DOMAIN,tracker.fastdownload.xyz
+DOMAIN,tracker.fastpeer.top
 DOMAIN,tracker.fatkhoala.org
 DOMAIN,tracker.fdn.fr
 DOMAIN,tracker.feb217.tk
@@ -1266,6 +1268,7 @@ DOMAIN,ttk.pp.ua
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,ttr.croco.net
 DOMAIN,ttracker.just-h.party
+DOMAIN,tycho.sytes.net
 DOMAIN,u.peer-exchange.download
 DOMAIN,u4.trakx.crim.ist
 DOMAIN,u6.trakx.crim.ist
@@ -1683,6 +1686,7 @@ IP-CIDR,177.112.215.129/32,no-resolve
 IP-CIDR,177.112.215.131/32,no-resolve
 IP-CIDR,177.112.215.133/32,no-resolve
 IP-CIDR,177.112.215.160/32,no-resolve
+IP-CIDR,177.112.215.226/32,no-resolve
 IP-CIDR,177.112.215.4/32,no-resolve
 IP-CIDR,177.112.215.99/32,no-resolve
 IP-CIDR,177.139.44.145/32,no-resolve

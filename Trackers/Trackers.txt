@@ -166,6 +166,7 @@ udp://177.112.215.129:6969/announce
 udp://177.112.215.131:6969/announce
 udp://177.112.215.133:6969/announce
 udp://177.112.215.160:6969/announce
+udp://177.112.215.226:6969/announce
 udp://177.112.215.4:6969/announce
 udp://177.112.215.99:6969/announce
 udp://177.139.44.145:6969/announce
@@ -1373,6 +1374,7 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.ex.ua:80/announce
 udp://tracker.exe.in.th:6969/announce
 udp://tracker.farted.net:6969/announce
+udp://tracker.fastpeer.top:6969/announce
 udp://tracker.fatkhoala.org:13710/announce
 udp://tracker.fatkhoala.org:13790/announce
 udp://tracker.filemail.com:6969/announce
@@ -1886,6 +1888,7 @@ http://177.112.215.129:6969/announce
 http://177.112.215.131:6969/announce
 http://177.112.215.133:6969/announce
 http://177.112.215.160:6969/announce
+http://177.112.215.226:6969/announce
 http://177.112.215.4:6969/announce
 http://177.112.215.99:6969/announce
 http://177.139.44.145:6969/announce
@@ -2799,6 +2802,7 @@ http://smurfsoft.com:6969/announce
 http://sound-park.world:443/announce
 http://sparkle.ghostchu-services.top:443/announce
 http://speedtest.iperson.xyz:6969/announce
+http://static.nyap2p.com:8080/announce
 http://sugoi.pomf.se/announce
 http://sukebei.tracker.wf:8888/announce
 http://supertracker.cc.cd/announce
@@ -3396,6 +3400,7 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -3480,6 +3485,7 @@ https://tracker.foreverpirates.co:443/announce
 https://tracker.fr.eu.org/announce
 https://tracker.gbitt.info/announce
 https://tracker.gcrenwp.top/announce
+https://tracker.gcrenwp.top:443/announce
 https://tracker.gcrreen.xyz/announce
 https://tracker.ghostchu-services.top/announce
 https://tracker.grepler.com:6969/announce
@@ -3625,6 +3631,8 @@ https://trakx.herokuapp.com/announce
 https://trunker.ghostchu-services.top/announce
 https://ttk.pp.ua/announce
 https://ttracker.just-h.party/announce
+https://tycho.sytes.net/announce
+https://tycho.sytes.net:443/announce
 https://voxhost.fr/announce
 https://w.wwwww.wtf/announce
 https://wolf.parrot.run/announce
