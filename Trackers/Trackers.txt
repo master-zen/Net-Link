@@ -2777,7 +2777,6 @@ http://retracker.telecom.by/announce
 http://retracker.x2k.ru/announce
 http://retracker.xxtor.com/announce
 http://retracker01-msk-virt.corbina.net/announce
-http://retracker01-msk-virt.corbina.net:80/announce
 http://rfc5746.mywaifu.best:6969/announce
 http://rotracker.ohys.net/announce
 http://rstracker.ohys.net/announce
@@ -3402,7 +3401,6 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
-https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
@@ -3607,7 +3605,6 @@ https://tracker.yoshi210.com:6969/announce
 https://tracker.yume-hatsuyuki.moe/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 https://tracker.zhuqiy.com/announce
-https://tracker.zhuqiy.com:443/announce
 https://tracker.zhuqiy.top/announce
 https://tracker.zhuque.in/announce
 https://tracker01.ilovelemonhd.me/announce
