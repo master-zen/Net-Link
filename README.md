@@ -43,7 +43,7 @@ A personal network configuration and distribution repository containing curated 
 
 - **App Start Up AD Blacklist:** Dedicated opening-screen and startup advertising, including reviewed preload mechanisms.
 - **Application-specific AD Blacklists:** Reviewed advertising endpoints and response fields associated with individual applications.
-- **General AD Blacklist:** Shared advertising networks, common advertising endpoints, and web advertising filters.
+- **General AD Blacklist:** Common advertising endpoints and web advertising filters. Use the independent `Surge/Rules/AdblockSet.list` separately for domain and IP blocking.
 
 Enable the relevant layers together for the intended coverage. Ownership is assigned by advertising function rather than simply by hostname. Shared transport and mixed-purpose endpoints may require separate, narrowly scoped handlers. General rules are prevented from masking reviewed application-specific responses where identified by validation.
 
