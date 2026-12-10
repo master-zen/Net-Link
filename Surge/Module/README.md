@@ -7,7 +7,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | Module | Version | Subscription |
 |---|---|---|
 | Amap AD Blacklist | 1.1.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AmapADBlacklist.sgmodule) |
-| App Start Up AD Blacklist | 2.3.5 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
+| App Start Up AD Blacklist | 2.3.6 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
 | Bilibili AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/BilibiliADBlacklist.sgmodule) |
 | CaiYun AD Blacklist | 2.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CaiYunADBlacklist.sgmodule) |
 | Ctrip AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CtripADBlacklist.sgmodule) |
@@ -28,7 +28,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | Umetrip AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/UmetripADBlacklist.sgmodule) |
 | WeChat AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/WeChatADBlacklist.sgmodule) |
 | Xianyu AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/XianyuADBlacklist.sgmodule) |
-| Xiaohongshu AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/XiaohongshuADBlacklist.sgmodule) |
+| Xiaohongshu AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/XiaohongshuADBlacklist.sgmodule) |
 | Ximalaya AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/XimalayaADBlacklist.sgmodule) |
 | YouTube AD Blacklist | — | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/YouTubeADBlacklist.sgmodule) |
 | Youku AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/YoukuADBlacklist.sgmodule) |

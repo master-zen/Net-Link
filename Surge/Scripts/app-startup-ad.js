@@ -9,7 +9,7 @@ function scrub(mode, value) {
         }
     }
     if (mode === "bili") {
-        for (const key of ["list", "show", "event_list"]) clear(data, key);
+        for (const key of ["list", "show", "event_list", "keep_ids", "preload"]) clear(data, key);
     } else if (mode === "vg") {
         if (data && Object.prototype.hasOwnProperty.call(data, "ad") && data.ad !== null) {
             data.ad = null;
@@ -129,8 +129,10 @@ function scrub(mode, value) {
 
 try {
     const body = $response.body;
-    const status = $response.status || $response.statusCode || 200;
-    if (typeof body !== "string" || status < 200 || status >= 300) {
+    const rawStatus = $response.status ?? $response.statusCode ?? 200;
+    const match = /^HTTP\/\d(?:\.\d)?\s+(\d{3})(?:\s|$)/.exec(String(rawStatus));
+    const status = Number(match ? match[1] : rawStatus);
+    if (typeof body !== "string" || !Number.isInteger(status) || status < 200 || status >= 300) {
         $done({});
     } else {
         const value = JSON.parse(body);

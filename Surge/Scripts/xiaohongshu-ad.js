@@ -19,7 +19,7 @@ function transform(url,body){
   if(r[0].startsWith('splash-')){
    if(obj(d)){filter(d,'ads_groups',()=>true);del(d,'splash');del(d,'loading_img');}
   }else if(r[0]==='startup-config'){
-   del(d,'splash');del(d,'loading_img');
+   filter(d,'ads_groups',()=>true);del(d,'splash');del(d,'loading_img');
   }else if(['home','follow','video','search'].includes(r[0])){
    filter(x,'data');clean(d);clean(x);
    if(Array.isArray(x.data))for(const item of x.data)clean(item);
