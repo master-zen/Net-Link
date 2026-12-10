@@ -1,20 +1,8 @@
 #!name=Xiaohongshu AD Blacklist
-#!desc=V1.0.2 - Xiaohongshu splash, sponsored feed and promotional popup filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Xiaohongshu splash, sponsored feed and promotional popup filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ads-img-al.xhscdn.com,REJECT,extended-matching,pre-matching
-DOMAIN,ads-img-qc.xhscdn.com,REJECT,extended-matching,pre-matching
-DOMAIN,ads-video-al.xhscdn.com,REJECT,extended-matching,pre-matching
-DOMAIN,ads-video-qc.xhscdn.com,REJECT,extended-matching,pre-matching
-DOMAIN,ads-vp5.xhscdn.com,REJECT,extended-matching,pre-matching
-DOMAIN,t-ads.xiaohongshu.com,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,ads-img-al.xhscdn.com,REJECT
-DOMAIN-SUFFIX,ads-img-qc.xhscdn.com,REJECT
-DOMAIN-SUFFIX,ads-video-al.xhscdn.com,REJECT
-DOMAIN-SUFFIX,ads-video-qc.xhscdn.com,REJECT
-DOMAIN-SUFFIX,ads-vp5.xhscdn.com,REJECT
 
 [Map Local]
 ^https?://edith\.(?:xiaohongshu|rnote)\.com/api/sns/v[0-9]+/surprisebox/(?:get_style|open)/?(?:\?[^#]*)?$ data-type=text data="{}" status-code=200 header="Content-Type:application/json"

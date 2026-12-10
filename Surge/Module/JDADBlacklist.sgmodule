@@ -1,14 +1,8 @@
 #!name=JD AD Blacklist
-#!desc=V1.0.2 - JD splash and scoped promotional advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - JD splash and scoped promotional advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.3.cn,REJECT,extended-matching,pre-matching
-DOMAIN,dsp-x.jd.com,REJECT,extended-matching,pre-matching
-DOMAIN,bdsp-x.jd.com,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,ad.3.cn,REJECT
-DOMAIN-SUFFIX,dsp-x.jd.com,REJECT
 
 [URL Rewrite]
 ^https?://img[0-9]+\.360buyimg\.com/jddjadvertise/[^?#]+(?:\?[^#]*)?$ _ reject

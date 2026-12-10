@@ -1476,6 +1476,7 @@ DOMAIN,ad-nb.mgid.com
 DOMAIN,ad-sdk.altamob.xiaoying.co
 DOMAIN,ad-server-lb-294150285.ap-southeast-1.elb.amazonaws.com
 DOMAIN,ad-stat.ksosoft.com
+DOMAIN,ad-track.fliggy.com
 DOMAIN,ad.21cn.com
 DOMAIN,ad.adapter.kaffnet.com
 DOMAIN,ad.adstailor.com
@@ -1501,6 +1502,7 @@ DOMAIN,ad.crwdcntrl.com
 DOMAIN,ad.de.doubleclick.net
 DOMAIN,ad.dev.admitad.com
 DOMAIN,ad.dk.doubleclick.net
+DOMAIN,ad.e.waimai.sankuai.com
 DOMAIN,ad.ee.doubleclick.net
 DOMAIN,ad.eg.doubleclick.net
 DOMAIN,ad.es.doubleclick.net
@@ -1545,6 +1547,8 @@ DOMAIN,ad.sin2.auditude.com
 DOMAIN,ad.sk.doubleclick.net
 DOMAIN,ad.smi2.net
 DOMAIN,ad.stg.auditude.com
+DOMAIN,ad.tencentvideo.com
+DOMAIN,ad.test.ximalaya.com
 DOMAIN,ad.th.doubleclick.net
 DOMAIN,ad.tr.doubleclick.net
 DOMAIN,ad.turn.com.akadns.net
@@ -1569,6 +1573,7 @@ DOMAIN,adaptv-match.dotomi.com
 DOMAIN,adaptv.advertising.com
 DOMAIN,adaptv.vidible.tv
 DOMAIN,adback.adform.net
+DOMAIN,adbehavior.wsa.ximalaya.com
 DOMAIN,adbinks.offerstrack.net
 DOMAIN,adblockerkillswebsites.pw
 DOMAIN,adbrau.com
@@ -1745,6 +1750,7 @@ DOMAIN,ads-direct-wc.adaptv.advertising.com
 DOMAIN,ads-east1.p.veruta.com
 DOMAIN,ads-ec.adaptv.advertising.com
 DOMAIN,ads-eu.adaptv.advertising.com
+DOMAIN,ads-fa.spotify.com
 DOMAIN,ads-icl.googleusercontent.com
 DOMAIN,ads-intl.everesttech.net
 DOMAIN,ads-nc.dotomi.com
@@ -2031,6 +2037,7 @@ DOMAIN,adsparc.adswizz.com
 DOMAIN,adsplay.in
 DOMAIN,adsradios.adswizz.com
 DOMAIN,adstailor.com
+DOMAIN,adstats.tencentvideo.com
 DOMAIN,adstune.com
 DOMAIN,adsup.togothermany.cn
 DOMAIN,adsvideo1.addealsnetwork.com
@@ -2089,6 +2096,8 @@ DOMAIN,advrts.onelouder.com
 DOMAIN,advrts.s3.amazonaws.com
 DOMAIN,advshield.goforandroid.com
 DOMAIN,adw.mobvista.com
+DOMAIN,adweb.test.ximalaya.com
+DOMAIN,adweb.ximalaya.com
 DOMAIN,adweek-sales.s3.amazonaws.com
 DOMAIN,adwerx-marketing-assets.s3.amazonaws.com
 DOMAIN,adwords.appsflyer.com
@@ -2096,6 +2105,7 @@ DOMAIN,adwords.unbounce.com
 DOMAIN,adx-api.hupu.com
 DOMAIN,adx-asia-imp.aarki.net
 DOMAIN,adx-asia.aarki.net
+DOMAIN,adx-core.youku.com
 DOMAIN,adx-west-imp.aarki.net
 DOMAIN,adx.adform.net
 DOMAIN,adx.callback.batmobi.net
@@ -9552,6 +9562,7 @@ DOMAIN,iptools.su
 DOMAIN,iptrkboffhf.com
 DOMAIN,ipytvgqfh.bid
 DOMAIN,iqdigital.demdex.net
+DOMAIN,iqiyim.adtrack.enlightent.cn
 DOMAIN,iqmjedevvojm.com
 DOMAIN,iqonique.offerstrack.net
 DOMAIN,iqpfextjfphjnn.com
@@ -10900,6 +10911,7 @@ DOMAIN,mads-eu.amazon.com
 DOMAIN,mads-fe.amazon-adsystem.com
 DOMAIN,mads.advertising.com
 DOMAIN,mads.amazon-adsystem.com
+DOMAIN,mads.meituan.com
 DOMAIN,madseu.advertising.com
 DOMAIN,madvertise-d.openx.net
 DOMAIN,mafndqbvdgkm.com
@@ -15331,10 +15343,12 @@ DOMAIN,spinnaker.amplitude.com
 DOMAIN,spire.aarki.net
 DOMAIN,splash.getadmiral.com
 DOMAIN,splash18.offerstrack.net
+DOMAIN,splashimgretrybssdl.cloud.kugou.com
 DOMAIN,splashqqlive.gtimg.com
 DOMAIN,spoc-pool-gtm.norton.com
 DOMAIN,spolecznosci-d.openx.net
 DOMAIN,spomwstrgood.com
+DOMAIN,sponsored-recommendations.spotify.com
 DOMAIN,sporcle-d.openx.net
 DOMAIN,sportchek.ca.ssl.d1.sc.omtrdc.net
 DOMAIN,sports.mgid.com
@@ -15950,6 +15964,7 @@ DOMAIN,szvzzuffxatb.com
 DOMAIN,szxkkefabenx.bid
 DOMAIN,szynlslqxerx.com
 DOMAIN,szzxtanwoptm.bid
+DOMAIN,t-ads.xiaohongshu.com
 DOMAIN,t-test.unbounce.com
 DOMAIN,t.actionx.com
 DOMAIN,t.admitad.com
@@ -16353,6 +16368,7 @@ DOMAIN,tm-test-omniture-std2.d1.sc.omtrdc.net
 DOMAIN,tm.everesttech.net
 DOMAIN,tm.inmobi.com
 DOMAIN,tmbi.tt.omtrdc.net
+DOMAIN,tmeadquic.y.qq.com
 DOMAIN,tmexywfvjoei.com
 DOMAIN,tmfkuesmlpto.com
 DOMAIN,tmgcffep.bid
@@ -19058,6 +19074,7 @@ DOMAIN,wxjqyqvagefw.com
 DOMAIN,wxmzfxthsnrgpu.bid
 DOMAIN,wxnuobpxkjgk.bid
 DOMAIN,wxonmzkkldhu.com
+DOMAIN,wxsmsdy.video.qq.com
 DOMAIN,wxwxpxtoqmipif.com
 DOMAIN,wydwkpjomckb.com
 DOMAIN,wyjyuahcunm.bid
@@ -28410,6 +28427,7 @@ DOMAIN-SUFFIX,ad.1ting.com
 DOMAIN-SUFFIX,ad.22betpartners.com
 DOMAIN-SUFFIX,ad.23blogs.com
 DOMAIN-SUFFIX,ad.24h.com.vn
+DOMAIN-SUFFIX,ad.3.cn
 DOMAIN-SUFFIX,ad.320320.net
 DOMAIN-SUFFIX,ad.363.in
 DOMAIN-SUFFIX,ad.3dnews.ru
@@ -28444,7 +28462,10 @@ DOMAIN-SUFFIX,ad.altervista.org
 DOMAIN-SUFFIX,ad.angel-live.com
 DOMAIN-SUFFIX,ad.animehub.ac
 DOMAIN-SUFFIX,ad.anuntis.com
+DOMAIN-SUFFIX,ad.api.3g.tudou.com
+DOMAIN-SUFFIX,ad.api.3g.youku.com
 DOMAIN-SUFFIX,ad.api.adwiser.kr
+DOMAIN-SUFFIX,ad.api.mobile.youku.com
 DOMAIN-SUFFIX,ad.api.moji.com
 DOMAIN-SUFFIX,ad.api.youshiad.cn
 DOMAIN-SUFFIX,ad.api.yyapi.net
@@ -28495,6 +28516,7 @@ DOMAIN-SUFFIX,ad.correioweb.com.br
 DOMAIN-SUFFIX,ad.cpcstar.com
 DOMAIN-SUFFIX,ad.csdn.net
 DOMAIN-SUFFIX,ad.cub.red
+DOMAIN-SUFFIX,ad.cyapi.cn
 DOMAIN-SUFFIX,ad.cyycoy.com
 DOMAIN-SUFFIX,ad.danawa.com
 DOMAIN-SUFFIX,ad.datadeliver.net
@@ -28518,6 +28540,7 @@ DOMAIN-SUFFIX,ad.dokrmob.com
 DOMAIN-SUFFIX,ad.domainfactory.de
 DOMAIN-SUFFIX,ad.donanimhaber.com
 DOMAIN-SUFFIX,ad.doorigo.co.kr
+DOMAIN-SUFFIX,ad.doubanio.com
 DOMAIN-SUFFIX,ad.douga-kan.com
 DOMAIN-SUFFIX,ad.doyouad.com
 DOMAIN-SUFFIX,ad.dqwjzm.com
@@ -28668,6 +28691,7 @@ DOMAIN-SUFFIX,ad.love.hu
 DOMAIN-SUFFIX,ad.lqalm.com
 DOMAIN-SUFFIX,ad.lupa.cz
 DOMAIN-SUFFIX,ad.lyricswire.com
+DOMAIN-SUFFIX,ad.m.iqiyi.com
 DOMAIN-SUFFIX,ad.magokoro-care-shoku.com
 DOMAIN-SUFFIX,ad.mail.ru
 DOMAIN-SUFFIX,ad.mail.sohu.com
@@ -28684,6 +28708,7 @@ DOMAIN-SUFFIX,ad.megapeer.ru
 DOMAIN-SUFFIX,ad.mi.com
 DOMAIN-SUFFIX,ad.missena.io
 DOMAIN-SUFFIX,ad.mnt123.com
+DOMAIN-SUFFIX,ad.mobile.youku.com
 DOMAIN-SUFFIX,ad.mobiuspace.net
 DOMAIN-SUFFIX,ad.mojisead.co.kr
 DOMAIN-SUFFIX,ad.molitv.cn
@@ -28778,7 +28803,6 @@ DOMAIN-SUFFIX,ad.sensismediasmart.com
 DOMAIN-SUFFIX,ad.sensismediasmart.com.au
 DOMAIN-SUFFIX,ad.sexplex.com
 DOMAIN-SUFFIX,ad.shinjuku-mens-chuoh.com
-DOMAIN-SUFFIX,ad.shunchangzhixing.com
 DOMAIN-SUFFIX,ad.shuoshuomi.com
 DOMAIN-SUFFIX,ad.simgames.net
 DOMAIN-SUFFIX,ad.simpledesign.ltd
@@ -28801,6 +28825,7 @@ DOMAIN-SUFFIX,ad.tatatimes.com
 DOMAIN-SUFFIX,ad.technews-iran.com
 DOMAIN-SUFFIX,ad.tehno-rating.ru
 DOMAIN-SUFFIX,ad.tempstaff.co.jp
+DOMAIN-SUFFIX,ad.tencentmusic.com
 DOMAIN-SUFFIX,ad.terra.com
 DOMAIN-SUFFIX,ad.terra.com.mx
 DOMAIN-SUFFIX,ad.theatre.co.jp
@@ -28870,6 +28895,7 @@ DOMAIN-SUFFIX,ad.yixin.im
 DOMAIN-SUFFIX,ad.ymcdn.org
 DOMAIN-SUFFIX,ad.yna.co.kr
 DOMAIN-SUFFIX,ad.yonhapnews.co.kr
+DOMAIN-SUFFIX,ad.youku.com
 DOMAIN-SUFFIX,ad.zaman.com
 DOMAIN-SUFFIX,ad.zankhana.ltd
 DOMAIN-SUFFIX,ad.zdworks.com
@@ -29027,7 +29053,6 @@ DOMAIN-SUFFIX,adapd.com
 DOMAIN-SUFFIX,adapex.io
 DOMAIN-SUFFIX,adapf.com
 DOMAIN-SUFFIX,adapi.about.co.kr
-DOMAIN-SUFFIX,adapi.izuiyou.com
 DOMAIN-SUFFIX,adapi.lenovogame.com
 DOMAIN-SUFFIX,adapi.tuyensinh247.com
 DOMAIN-SUFFIX,adapi.yynetwk.com
@@ -29162,6 +29187,7 @@ DOMAIN-SUFFIX,adbd.liuxue86.com
 DOMAIN-SUFFIX,adbeacon.com
 DOMAIN-SUFFIX,adbean.ru
 DOMAIN-SUFFIX,adbedgeexp.aircanada.com
+DOMAIN-SUFFIX,adbehavior.ximalaya.com
 DOMAIN-SUFFIX,adbers.com
 DOMAIN-SUFFIX,adbestnet.com
 DOMAIN-SUFFIX,adbetclickin.pink
@@ -29246,6 +29272,7 @@ DOMAIN-SUFFIX,adbrite.com
 DOMAIN-SUFFIX,adbrix.io
 DOMAIN-SUFFIX,adbro.me
 DOMAIN-SUFFIX,adbroker.de
+DOMAIN-SUFFIX,adbs.ximalaya.com
 DOMAIN-SUFFIX,adbsmetrics.beyond.co.kr
 DOMAIN-SUFFIX,adbsmetrics.cnpmall.com
 DOMAIN-SUFFIX,adbsmetrics.drgroot.co.kr
@@ -29305,6 +29332,8 @@ DOMAIN-SUFFIX,adcct.advancecctvbd.com
 DOMAIN-SUFFIX,adcdn.gamemeca.com
 DOMAIN-SUFFIX,adcdn.goo.ne.jp
 DOMAIN-SUFFIX,adcdn.hpplay.cn
+DOMAIN-SUFFIX,adcdn.tencentmusic.com
+DOMAIN-SUFFIX,adcdn6.tencentmusic.com
 DOMAIN-SUFFIX,adcdnx.com
 DOMAIN-SUFFIX,adcel.co
 DOMAIN-SUFFIX,adcel.vrvm.com
@@ -29329,6 +29358,7 @@ DOMAIN-SUFFIX,adclear.net
 DOMAIN-SUFFIX,adclerks.com
 DOMAIN-SUFFIX,adclick.com
 DOMAIN-SUFFIX,adclick.pk
+DOMAIN-SUFFIX,adclick.tencentmusic.com
 DOMAIN-SUFFIX,adclicka.com
 DOMAIN-SUFFIX,adclickad.com
 DOMAIN-SUFFIX,adclickafrica.com
@@ -29596,6 +29626,7 @@ DOMAIN-SUFFIX,ader.mobi
 DOMAIN-SUFFIX,adespresso.com
 DOMAIN-SUFFIX,adetracking.com
 DOMAIN-SUFFIX,adeumssp.com
+DOMAIN-SUFFIX,adeventtracker.spotify.com
 DOMAIN-SUFFIX,adeventtrackermonitoring.spotify.com
 DOMAIN-SUFFIX,adevppl.com
 DOMAIN-SUFFIX,adewpxnzsnvib.site
@@ -29617,6 +29648,7 @@ DOMAIN-SUFFIX,adexcite.com
 DOMAIN-SUFFIX,adexmedias.com
 DOMAIN-SUFFIX,adexp.chinaliftoff.io
 DOMAIN-SUFFIX,adexpansion.com
+DOMAIN-SUFFIX,adexpo.tencentmusic.com
 DOMAIN-SUFFIX,adexpose.com
 DOMAIN-SUFFIX,adexprt.com
 DOMAIN-SUFFIX,adexprt.me
@@ -30636,7 +30668,9 @@ DOMAIN-SUFFIX,ads-i2.xhscdn.com
 DOMAIN-SUFFIX,ads-i3.xhscdn.com
 DOMAIN-SUFFIX,ads-i4.xhscdn.com
 DOMAIN-SUFFIX,ads-image.production-public.tubi.io
+DOMAIN-SUFFIX,ads-img-al.xhscdn.com
 DOMAIN-SUFFIX,ads-img-bak.xhscdn.com
+DOMAIN-SUFFIX,ads-img-qc.xhscdn.com
 DOMAIN-SUFFIX,ads-img.mozilla.org
 DOMAIN-SUFFIX,ads-impressions.com
 DOMAIN-SUFFIX,ads-integration.rustore.ru
@@ -30679,9 +30713,13 @@ DOMAIN-SUFFIX,ads-tm-glb.click
 DOMAIN-SUFFIX,ads-tracking.collectiveaudience.co
 DOMAIN-SUFFIX,ads-tracking.com
 DOMAIN-SUFFIX,ads-trk.vidible.tv
+DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads-uo.api.leiniao.com
 DOMAIN-SUFFIX,ads-ut.api.leiniao.com
+DOMAIN-SUFFIX,ads-video-al.xhscdn.com
+DOMAIN-SUFFIX,ads-video-qc.xhscdn.com
+DOMAIN-SUFFIX,ads-vp5.xhscdn.com
 DOMAIN-SUFFIX,ads-yallo-production.imgix.net
 DOMAIN-SUFFIX,ads.123net.jp
 DOMAIN-SUFFIX,ads.1mindrama.net
@@ -31748,6 +31786,7 @@ DOMAIN-SUFFIX,adsdk.vivo.com.cn
 DOMAIN-SUFFIX,adsdk.vrvm.com
 DOMAIN-SUFFIX,adsdk.yandex.ru
 DOMAIN-SUFFIX,adsdot.ph
+DOMAIN-SUFFIX,adse.test.ximalaya.com
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com
 DOMAIN-SUFFIX,adsearch.pl
 DOMAIN-SUFFIX,adsearch.wp.pl
@@ -32225,6 +32264,7 @@ DOMAIN-SUFFIX,adstat.cp11.ott.cibntv.net
 DOMAIN-SUFFIX,adstat.izuiyou.com
 DOMAIN-SUFFIX,adstatic.kozoom.com
 DOMAIN-SUFFIX,adstatistics.av380.net
+DOMAIN-SUFFIX,adstats.tencentmusic.com
 DOMAIN-SUFFIX,adstean.com
 DOMAIN-SUFFIX,adsterra.com
 DOMAIN-SUFFIX,adsterraserver.com
@@ -32441,6 +32481,7 @@ DOMAIN-SUFFIX,adtrack.ovotaris.com
 DOMAIN-SUFFIX,adtrack.quark.cn
 DOMAIN-SUFFIX,adtrack.ucweb.com
 DOMAIN-SUFFIX,adtrack.voicestar.com
+DOMAIN-SUFFIX,adtrack.xiaojukeji.com
 DOMAIN-SUFFIX,adtracker.jpchd.veraxen.com
 DOMAIN-SUFFIX,adtracker.mkjigsaw.com
 DOMAIN-SUFFIX,adtracker.oilpainting.colorbynumber.veraxen.com
@@ -32786,6 +32827,7 @@ DOMAIN-SUFFIX,adwangmai.com
 DOMAIN-SUFFIX,adwasu.wasu.tv
 DOMAIN-SUFFIX,adway.org
 DOMAIN-SUFFIX,adways.com
+DOMAIN-SUFFIX,adwbs.ximalaya.com
 DOMAIN-SUFFIX,adwebone.com
 DOMAIN-SUFFIX,adwebster.com
 DOMAIN-SUFFIX,adwell.app
@@ -32820,6 +32862,7 @@ DOMAIN-SUFFIX,adx-drcn.op.dbankcloud.cn
 DOMAIN-SUFFIX,adx-dre.op.hicloud.com
 DOMAIN-SUFFIX,adx-exchange.toast.com
 DOMAIN-SUFFIX,adx-in.ads.heytapmobile.com
+DOMAIN-SUFFIX,adx-open-service.youku.com
 DOMAIN-SUFFIX,adx-os.bridgeoos.com
 DOMAIN-SUFFIX,adx-saas.advlion.com
 DOMAIN-SUFFIX,adx-sg-req.bridgeoos.com
@@ -33064,6 +33107,7 @@ DOMAIN-SUFFIX,aesthetist.org
 DOMAIN-SUFFIX,aestivator.com
 DOMAIN-SUFFIX,aests.aesthency.com
 DOMAIN-SUFFIX,aesus.so-net.ne.jp
+DOMAIN-SUFFIX,aet.spotify.com
 DOMAIN-SUFFIX,aetgalgamothed.cfd
 DOMAIN-SUFFIX,aets22.com
 DOMAIN-SUFFIX,aets88.com
@@ -33661,6 +33705,7 @@ DOMAIN-SUFFIX,afoykb.ebook.de
 DOMAIN-SUFFIX,afp.ai
 DOMAIN-SUFFIX,afp.alicdn.com
 DOMAIN-SUFFIX,afp.chinanews.com
+DOMAIN-SUFFIX,afp.iqiyi.com
 DOMAIN-SUFFIX,afp.m1905.com
 DOMAIN-SUFFIX,afp.pplive.com
 DOMAIN-SUFFIX,afp.qiyi.com
@@ -51284,6 +51329,7 @@ DOMAIN-SUFFIX,cactusheadroomscaling.com
 DOMAIN-SUFFIX,cactusmatsue.cyou
 DOMAIN-SUFFIX,cactusmedia.com
 DOMAIN-SUFFIX,cad.chosun.com
+DOMAIN-SUFFIX,cad.youku.com
 DOMAIN-SUFFIX,cadaver.org
 DOMAIN-SUFFIX,cadc0f0d3d.8dc76b41b6.com
 DOMAIN-SUFFIX,cadencebenefit.com
@@ -75807,6 +75853,7 @@ DOMAIN-SUFFIX,dsp.io
 DOMAIN-SUFFIX,dsp.newsbreak.com
 DOMAIN-SUFFIX,dsp.programmatics.net
 DOMAIN-SUFFIX,dsp.reacheffect.com
+DOMAIN-SUFFIX,dsp.simba.taobao.com
 DOMAIN-SUFFIX,dsp.splad.co
 DOMAIN-SUFFIX,dsp.toutiao.com
 DOMAIN-SUFFIX,dsp.treatmentperspectivesengine.com
@@ -132677,6 +132724,7 @@ DOMAIN-SUFFIX,m.shopprecouriers.com
 DOMAIN-SUFFIX,m.shoppreparcels.com
 DOMAIN-SUFFIX,m.showaddict.com
 DOMAIN-SUFFIX,m.shwedar.com.cn
+DOMAIN-SUFFIX,m.simba.taobao.com
 DOMAIN-SUFFIX,m.siwyom.com
 DOMAIN-SUFFIX,m.sjaidu.com
 DOMAIN-SUFFIX,m.sjkfe.com
@@ -133050,6 +133098,7 @@ DOMAIN-SUFFIX,m9ch5.oopl4cigu9m95goihb2.cyou
 DOMAIN-SUFFIX,m9p22pi97nu1kxel71.cfd
 DOMAIN-SUFFIX,m9sm6th48c.com
 DOMAIN-SUFFIX,m9ylqs5rn.com
+DOMAIN-SUFFIX,ma-adx.ctrip.com
 DOMAIN-SUFFIX,ma-catinfo.com
 DOMAIN-SUFFIX,ma-code.ru
 DOMAIN-SUFFIX,ma-kaeser.ch
@@ -153722,6 +153771,7 @@ DOMAIN-SUFFIX,optimonk.com
 DOMAIN-SUFFIX,optimost.com
 DOMAIN-SUFFIX,optimove.net
 DOMAIN-SUFFIX,optimum-xyz.com
+DOMAIN-SUFFIX,optimus-ads.amap.com
 DOMAIN-SUFFIX,optin-machine.com
 DOMAIN-SUFFIX,optinly.net
 DOMAIN-SUFFIX,optinmonster.com
@@ -185397,6 +185447,7 @@ DOMAIN-SUFFIX,sim.usebotanex.com
 DOMAIN-SUFFIX,simaba.m.taobao.com
 DOMAIN-SUFFIX,simaba.taobao.com
 DOMAIN-SUFFIX,simba.6.cn
+DOMAIN-SUFFIX,simba.m.taobao.com
 DOMAIN-SUFFIX,simblinkootcha.com
 DOMAIN-SUFFIX,simblumstaired.cyou
 DOMAIN-SUFFIX,simconbutanefear.cfd
@@ -192086,7 +192137,6 @@ DOMAIN-SUFFIX,socalledpushedcollege.com
 DOMAIN-SUFFIX,soccernet.lilkickers.com
 DOMAIN-SUFFIX,socde.com
 DOMAIN-SUFFIX,socdem-enrich.getshop.tv
-DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,socehdiygqknp.site
 DOMAIN-SUFFIX,socgate.ru
 DOMAIN-SUFFIX,sochetat.net
@@ -193523,6 +193573,7 @@ DOMAIN-SUFFIX,splash.appsgeyser.com
 DOMAIN-SUFFIX,splash.bonavistaleisurescapes.com
 DOMAIN-SUFFIX,splashandroll.com
 DOMAIN-SUFFIX,splashfailed.com
+DOMAIN-SUFFIX,splashimgbssdl.yun.kugou.com
 DOMAIN-SUFFIX,splatky.aquatrend.sk
 DOMAIN-SUFFIX,splay.maerkbare.dk
 DOMAIN-SUFFIX,spleennest.com
@@ -222389,6 +222440,9 @@ DOMAIN-SUFFIX,tmdn2015x9.com
 DOMAIN-SUFFIX,tmdwrfidwrdml.space
 DOMAIN-SUFFIX,tmdwsuxytmmcj.site
 DOMAIN-SUFFIX,tmea116.oss-cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,tmead.y.qq.com
+DOMAIN-SUFFIX,tmeadbak.y.qq.com
+DOMAIN-SUFFIX,tmeadcomm.y.qq.com
 DOMAIN-SUFFIX,tmedapgqtmqhs.store
 DOMAIN-SUFFIX,tmedk.idlespeedwatersports.co
 DOMAIN-SUFFIX,tmematamakah.com
@@ -251187,6 +251241,7 @@ DOMAIN-SUFFIX,yk-ssp-ad.cp31.ott.cibntv.net
 DOMAIN-SUFFIX,yk37wagdg.life
 DOMAIN-SUFFIX,yk9t90dlfx.com
 DOMAIN-SUFFIX,ykad-data.cp31.ott.cibntv.net
+DOMAIN-SUFFIX,ykad-data.youku.com
 DOMAIN-SUFFIX,ykad-gateway.youku.com
 DOMAIN-SUFFIX,ykaosgkutirim.website
 DOMAIN-SUFFIX,ykaphydsqfbkv.site
@@ -255453,3 +255508,21 @@ IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
 IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve
 IP-CIDR6,2402:db40:5100:1011::5/128,no-resolve
 IP-CIDR6,240e:928:1400:10::25/128,no-resolve
+AND,((DOMAIN,api.douban.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,frodo.douban.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,i.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,iacc.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,iacc.stgw.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,m.youtube.com),(PROTOCOL,UDP))
+AND,((DOMAIN,music.youtube.com),(PROTOCOL,UDP))
+AND,((DOMAIN,pre.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,tacc.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,vv.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443))
+AND,((DOMAIN,www.youtube.com),(PROTOCOL,UDP))
+AND,((DOMAIN,youtubei.googleapis.com),(PROTOCOL,UDP))
+AND,((DOMAIN-SUFFIX,ad.shunchangzhixing.com),(NOT,((DOMAIN,ad.shunchangzhixing.com))))
+AND,((DOMAIN-SUFFIX,adapi.izuiyou.com),(NOT,((DOMAIN,adapi.izuiyou.com))))
+AND,((DOMAIN-SUFFIX,dsp-x.jd.com),(NOT,((DOMAIN,dsp-x.jd.com))))
+AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,UDP))
+AND,((DOMAIN-SUFFIX,socdm.com),(NOT,((DOMAIN,d.socdm.com))))
+AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,UDP))

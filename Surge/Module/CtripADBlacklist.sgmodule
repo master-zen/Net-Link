@@ -1,6 +1,6 @@
 #!name=Ctrip AD Blacklist
-#!desc=V1.0.2 - Ctrip ad endpoints; optional business MITM and legacy splash filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Ctrip ad endpoints; optional business MITM and legacy splash filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 #!arguments=business_host:ma-adx.ctrip.com,trip_ads:(?!)
 #!arguments-desc=Default avoids business MITM. Set business_host to m.ctrip.com to test getAdsList. Set trip_ads to tripAds only if needed; may affect images. Restore defaults if booking or images fail.
@@ -9,9 +9,6 @@
 ^https?://mbd\.baidu\.com/newspage/api/getmobads\?(?:[^#&]*&)*page=landingshare(?:&[^#]*)?$ _ reject
 ^https?://m\.ctrip\.com/restapi/soa2/[0-9]+/json/getAdsList/?(?:\?[^#]*)?$ _ reject
 ^https?://m\.ctrip\.com/restapi/soa2/13916/(?:json/|scjson/)?{{{trip_ads}}}/?(?:\?[^#]*)?$ _ reject
-
-[Rule]
-DOMAIN-SUFFIX,ma-adx.ctrip.com,REJECT
 
 [MITM]
 hostname = %APPEND% ma-adx.ctrip.com, mbd.baidu.com, {{{business_host}}}

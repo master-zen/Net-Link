@@ -1,16 +1,10 @@
 #!name=YouTube AD Blacklist
-#!desc=YouTube and YouTube Music ads, background playback, Shorts and Playables; upstream core with local supplement.
+#!desc=YouTube and YouTube Music ads, background playback, Shorts and Playables; upstream core with local supplement. | Use with App Start Up AD Blacklist and General AD Blacklist
 #!category=Advertising
 #!arguments=WorkerMode:false,LocalFallback:true
 #!arguments-desc=WorkerMode sends playback key and URL to Maasea's external Worker when matched; opt in only. LocalFallback attempts native player fallback; disable if playback stalls.
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/YouTube.png
 
-[Rule]
-AND,((DOMAIN,youtubei.googleapis.com),(PROTOCOL,UDP)),REJECT
-AND,((DOMAIN,music.youtube.com),(PROTOCOL,UDP)),REJECT
-AND,((DOMAIN,www.youtube.com),(PROTOCOL,UDP)),REJECT
-AND,((DOMAIN,m.youtube.com),(PROTOCOL,UDP)),REJECT
-AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,UDP)),REJECT
 
 [Map Local]
 ^https:\/\/(?:youtubei\.googleapis\.com|(?:www|m|music)\.youtube\.com)\/youtubei\/v1\/player\/ad_break(?:\?[^#]*)?$ data-type=text data="" status-code=200

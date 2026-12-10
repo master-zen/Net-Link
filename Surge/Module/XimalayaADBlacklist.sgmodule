@@ -1,21 +1,8 @@
 #!name=Ximalaya AD Blacklist
-#!desc=V1.0.2 - Ximalaya splash, feed, banner and player ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Ximalaya splash, feed, banner and player ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.test.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adbehavior.wsa.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adbehavior.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adbs.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adse.test.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adwbs.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adweb.test.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN,adweb.ximalaya.com,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,adbehavior.ximalaya.com,REJECT
-DOMAIN-SUFFIX,adbs.ximalaya.com,REJECT
-DOMAIN-SUFFIX,adse.test.ximalaya.com,REJECT
-DOMAIN-SUFFIX,adwbs.ximalaya.com,REJECT
 
 [URL Rewrite]
 ^https?://(?:mobile|mobilehera|mobwsa)\.ximalaya\.com(?::(?:80|443))?/api/v[0-9]+/adRealTime(?:/[^?#]*)?(?:\?[^#]*)?$ _ reject

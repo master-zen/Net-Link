@@ -1,10 +1,8 @@
 #!name=WeChat AD Blacklist
-#!desc=V1.0.3 - Official account and mini-program ads; external link assistance. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.3
+#!desc=V1.0.4 - Official account and mini-program ads; external link assistance. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.4
 #!category=Advertising
 
-[Rule]
-DOMAIN,wxsmsdy.video.qq.com,REJECT
 
 [URL Rewrite]
 ^https://aag\.enmonster\.com/apa/index/advert/skin(?:\?[^#]*)?$ _ reject

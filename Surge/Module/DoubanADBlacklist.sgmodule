@@ -1,12 +1,8 @@
 #!name=Douban AD Blacklist
-#!desc=V1.0.3 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.3
+#!desc=V1.0.4 - Douban dedicated ad APIs and assets; preserve trailer, search and marketplace. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.4
 #!category=Advertising
 
-[Rule]
-AND,((DOMAIN,api.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,frodo.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-DOMAIN-SUFFIX,ad.doubanio.com,REJECT
 
 [URL Rewrite]
 ^https?://img1\.doubanio\.com/view/dale-online/dale_ad/[^?#]+(?:\?[^#]*)?$ _ reject

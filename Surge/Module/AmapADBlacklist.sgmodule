@@ -1,11 +1,8 @@
 #!name=Amap AD Blacklist
-#!desc=V1.1.3 - Amap splash, search and navigation advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.1.3
+#!desc=V1.1.4 - Amap splash, search and navigation advertising filters. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.1.4
 #!category=Advertising
 
-[Rule]
-DOMAIN,optimus-ads.amap.com,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,optimus-ads.amap.com,REJECT
 
 [URL Rewrite]
 

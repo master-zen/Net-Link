@@ -1,10 +1,8 @@
 #!name=Fliggy AD Blacklist
-#!desc=V1.0.2 - Fliggy splash, prefetch and dedicated CRM advertising. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Fliggy splash, prefetch and dedicated CRM advertising. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad-track.fliggy.com,REJECT,extended-matching,pre-matching
 
 [URL Rewrite]
 ^https?://acs\.m\.taobao\.com/gw/mtop\.fliggy\.crm\.popresource(?:/[0-9]+(?:\.[0-9]+)*)?/?(?:\?[^#]*)?$ _ reject

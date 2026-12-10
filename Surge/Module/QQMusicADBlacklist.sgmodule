@@ -1,28 +1,8 @@
 #!name=QQ Music AD Blacklist
-#!desc=V1.0.3 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.3
+#!desc=V1.0.4 - QQ Music splash, advertising assets and music hall ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.4
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,adcdn.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,adcdn6.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,adclick.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,adexpo.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,adstats.tencentmusic.com,REJECT,extended-matching,pre-matching
-DOMAIN,tmead.y.qq.com,REJECT,extended-matching,pre-matching
-DOMAIN,tmeadbak.y.qq.com,REJECT,extended-matching,pre-matching
-DOMAIN,tmeadcomm.y.qq.com,REJECT,extended-matching,pre-matching
-DOMAIN,tmeadquic.y.qq.com,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,ad.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,adcdn.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,adcdn6.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,adclick.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,adexpo.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,adstats.tencentmusic.com,REJECT
-DOMAIN-SUFFIX,tmead.y.qq.com,REJECT
-DOMAIN-SUFFIX,tmeadbak.y.qq.com,REJECT
-DOMAIN-SUFFIX,tmeadcomm.y.qq.com,REJECT
 
 [URL Rewrite]
 ^https?://music\.y\.qq\.com/maproxy/getPbCompressAd/?(?:\?[^#]*)?$ _ reject

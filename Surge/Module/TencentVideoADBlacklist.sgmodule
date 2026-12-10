@@ -1,17 +1,8 @@
 #!name=Tencent Video AD Blacklist
-#!desc=V1.2.2 - Tencent Video scoped splash preload, QUIC fallback and tRPC/JCE filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.2.2
+#!desc=V1.2.3 - Tencent Video scoped splash preload, QUIC fallback and tRPC/JCE filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.2.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.tencentvideo.com,REJECT,extended-matching,pre-matching
-DOMAIN,adstats.tencentvideo.com,REJECT,extended-matching,pre-matching
-AND,((DOMAIN,i.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,pre.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,iacc.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,iacc.stgw.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,tacc.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,vv.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
 
 [URL Rewrite]
 ^http://(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?::[0-9]+)?/vmind\.qqvideo\.tc\.qq\.com/[^?#]+(?:\?[^#]*)?$ _ reject

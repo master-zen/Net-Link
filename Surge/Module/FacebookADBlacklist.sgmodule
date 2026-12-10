@@ -1,10 +1,9 @@
 #!name=Facebook AD Blacklist
-#!desc=V1.0.2 - Facebook web sponsored feed, search and Marketplace filtering; Audience Network domain blocking. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Facebook web sponsored feed, search and Marketplace filtering; Audience Network domain blocking. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 #!icon=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Icon/MetaFacebook.png
 
-[Rule]
 
 [Script]
 facebook.ad.response = type=http-response,pattern=^https:\/\/(?:www|web|m)\.facebook\.com\/api\/graphql\/?(\?[^#]*)?$,requires-body=true,binary-body-mode=false,max-size=16777216,timeout=15,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/facebook-ad.js?v=1

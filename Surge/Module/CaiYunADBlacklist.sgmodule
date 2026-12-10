@@ -1,11 +1,8 @@
 #!name=CaiYun AD Blacklist
-#!desc=V2.0.3 - Caiyun weather ads, activity promotions and operational cards; preserve forecasts and account. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=2.0.3
+#!desc=V2.0.4 - Caiyun weather ads, activity promotions and operational cards; preserve forecasts and account. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=2.0.4
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.cyapi.cn,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,ad.cyapi.cn,REJECT
 
 [Script]
 caiyun.activity = type=http-response,pattern=^https?://(?:api\.caiyunapp\.com|cdn-w\.caiyunapp\.com|wrapper\.cyapi\.cn)/v[0-9]+/activity/?(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/caiyun-ad.js?v=f616941dfe84,requires-body=true,max-size=-1,timeout=30

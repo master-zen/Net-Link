@@ -1,17 +1,7 @@
 #!name=App Start Up AD Blacklist
-#!desc=V2.3.4 - App opening-screen ads and dedicated preload only. Reviewed endpoints; no general ad or tracking interception. | Opening-screen only
-#!version=2.3.4
+#!desc=V2.3.5 - App opening-screen ads and dedicated preload only. Reviewed endpoints; no general ad or tracking interception. | Opening-screen only
+#!version=2.3.5
 
-[Rule]
-DOMAIN,splashimgretrybssdl.cloud.kugou.com,REJECT
-AND,((DOMAIN,i.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,pre.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,iacc.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,iacc.stgw.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,tacc.video.qq.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,api.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-AND,((DOMAIN,frodo.douban.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
-DOMAIN-SUFFIX,splashimgbssdl.yun.kugou.com,REJECT
 
 [URL Rewrite]
 ^https?://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt/?(?:\?[^#]*)?$ _ reject

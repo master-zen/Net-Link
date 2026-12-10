@@ -1,6 +1,6 @@
 #!name=General AD Blacklist
-#!desc=V1.1.7 - Reviewed app advertising endpoints and hardened Adblock4limbo web filtering. | Shared advertising and web filtering
-#!version=1.1.7
+#!desc=V1.1.8 - Reviewed app advertising endpoints and hardened Adblock4limbo web filtering. | Shared advertising and web filtering
+#!version=1.1.8
 #!category=Advertising
 #!homepage=https://github.com/master-zen/Net-Link
 #!author=Net-Link; Adblock4limbo by limbopro
@@ -8,8 +8,6 @@
 [URL Rewrite]
 ^https?://ad\.xiaotucc\.com/advert(?:\?[^#]*)?$ _ reject
 ^https?://adsoss\.zhinengxiyifang\.cn/ads(?:\?[^#]*)?$ _ reject
-^https?://api\-access\.pangolin\-sdk\-toutiao\.com/api/ad/union/sdk/get_ads(?:\?[^#]*)?$ _ reject
-^https?://api\-access\.pangolin\-sdk\-toutiao\.com/api/ad/union/server_bidding/pre_fetch/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://api\.21ec74\.com/v2\.5/ad(?:\?[^#]*)?$ _ reject
 ^https?://api\.21jingji\.com/ad/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://api\.bjxkhc\.com/index\.php/app/ios/ads/[^?#]*(?:\?[^#]*)?$ _ reject
@@ -23,7 +21,6 @@
 ^https?://app\.api\.d3yuiw4\.com/api/app/ad(?:\?[^#]*)?$ _ reject
 ^https?://app\.variflight\.com/ad/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://dili\.bdatu\.com/jiekou/ad/[^?#]*(?:\?[^#]*)?$ _ reject
-^https?://dsp\.toutiao\.com/api/xunfei/ads/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://explorer\.tratao\.com/api/client/v4/xtransfer/ad/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://gateway\.36kr\.com/api/adx/ad/show(?:\?[^#]*)?$ _ reject
 ^https?://gw\.line\.naver\.jp/lass/api/v1/ads(?:\?[^#]*)?$ _ reject
@@ -39,19 +36,12 @@
 ^https?://open\.fitdays\.cn/uploads/ad/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://p\.kuaidi100\.com/advertisement/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://qadx\.qinlinad\.com/ad/[^?#]*(?:\?[^#]*)?$ _ reject
-^https?://saad\.ms\.zhangyue\.net/ad(?:\?[^#]*)?$ _ reject
 ^https?://smkmp\.96225\.com/smkcenter/ad/[^?#]*(?:\?[^#]*)?$ _ reject
-^https?://t\-dsp\.pinduoduo\.com/dspcb/i/mrk_[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://tk\.lanjiyin\.com\.cn/ad/getAdList(?:\?[^#]*)?$ _ reject
-^https?://tower\.ubixioe\.com/mob/mediation(?:\?[^#]*)?$ _ reject
-^https?://video\-dsp\.pddpic\.com/market\-dsp\-video/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://webboot\.zhangyue\.com/zycl/api/ad/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://zua\.zhidiantianxia\.cn/api/adverts(?:\?[^#]*)?$ _ reject
 ^https?:\/\/www\.novel543\.com\/log\/ad\.html - reject
-^https?:\/\/stat\.gn01\.top\/js\/script\.js - reject
-^https?:\/\/adc\.tamedia\.com\.tw\/rmadp/static/js/gm-sdk8-mobile\.js - reject
 ^https?:\/\/.*?.gliacloud.com.*?www\.novel543\..* - reject
-^https?:\/\/cdn\.holmesmind\.com\/js\/init\.js - reject
 ^https://m.diyibanzhu.me/js/js4.js - reject
 ^https:\/\/kanav\.ad\/ url request-header (\r\n)Accept-Encoding:.+(\r\n) request-header $1Accept-Encoding: identity$2
 js\.wpadmngr\.com\/static\/adManager\.js - reject

@@ -1,6 +1,6 @@
 #!name=Umetrip AD Blacklist
-#!desc=V1.0.3 - Umetrip startup assets and scoped native ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.3
+#!desc=V1.0.4 - Umetrip startup assets and scoped native ad filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.4
 #!category=Advertising
 
 [URL Rewrite]

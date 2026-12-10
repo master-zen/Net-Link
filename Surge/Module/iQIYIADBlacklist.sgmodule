@@ -1,14 +1,8 @@
 #!name=iQIYI AD Blacklist
-#!desc=V1.0.3 - iQIYI splash, mixer ad slots and scoped advertising cards. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.3
+#!desc=V1.0.4 - iQIYI splash, mixer ad slots and scoped advertising cards. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.4
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.m.iqiyi.com,REJECT,extended-matching,pre-matching
-DOMAIN,afp.iqiyi.com,REJECT,extended-matching,pre-matching
-DOMAIN,iqiyim.adtrack.enlightent.cn,REJECT,extended-matching,pre-matching
-DOMAIN-SUFFIX,ad.m.iqiyi.com,REJECT
-DOMAIN-SUFFIX,afp.iqiyi.com,REJECT
 
 [Script]
 iqiyi.mixer = type=http-response,pattern=^https?://(?:kjp|t7z)\.cupid\.iqiyi\.com/mixer(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Scripts/iqiyi-ad.js?v=1.0.1,requires-body=true,max-size=4194304,timeout=10

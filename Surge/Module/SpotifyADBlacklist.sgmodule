@@ -1,14 +1,8 @@
 #!name=Spotify AD Blacklist
-#!desc=V3.0.2 - Spotify ads and playback controls; complete configuration response handling. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=3.0.2
+#!desc=V3.0.3 - Spotify ads and playback controls; complete configuration response handling. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=3.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ads-fa.spotify.com,REJECT
-DOMAIN,sponsored-recommendations.spotify.com,REJECT
-AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,UDP)),REJECT
-DOMAIN-SUFFIX,adeventtracker.spotify.com,REJECT
-DOMAIN-SUFFIX,aet.spotify.com,REJECT
 
 [Header Rewrite]
 http-request ^https:\/\/(?:spclient(?:\.wg)?|[A-Za-z0-9-]+-spclient(?:\.wg)?)\.spotify\.com(?::443)?\/(?:bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize|nebula\/v[0-9]+\/configuration\/attributes|remote-config-resolver\/v[0-9]+\/configuration)\/?(?:\?[^#]*)?$ header-del if-none-match

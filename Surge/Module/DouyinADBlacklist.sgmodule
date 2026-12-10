@@ -1,6 +1,6 @@
 #!name=Douyin AD Blacklist
-#!desc=V0.1.2 - Experimental mainland Douyin splash and explicit feed ads; device validation pending. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=0.1.2
+#!desc=V0.1.3 - Experimental mainland Douyin splash and explicit feed ads; device validation pending. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=0.1.3
 #!category=Advertising
 
 [URL Rewrite]

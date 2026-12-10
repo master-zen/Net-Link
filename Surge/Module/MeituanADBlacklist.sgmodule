@@ -1,11 +1,8 @@
 #!name=Meituan AD Blacklist
-#!desc=V1.0.2 - Meituan and shared delivery splash and dedicated ad material filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
-#!version=1.0.2
+#!desc=V1.0.3 - Meituan and shared delivery splash and dedicated ad material filtering. | Use with App Start Up AD Blacklist and General AD Blacklist
+#!version=1.0.3
 #!category=Advertising
 
-[Rule]
-DOMAIN,ad.e.waimai.sankuai.com,REJECT,extended-matching,pre-matching
-DOMAIN,mads.meituan.com,REJECT,extended-matching,pre-matching
 
 [URL Rewrite]
 ^https?://s3plus\.meituan\.net/v[0-9]+/mss_[A-Za-z0-9_-]+/brandcpt-vedio/[A-Za-z0-9_-]+\.zip(?:\?[^#]*)?$ _ reject
