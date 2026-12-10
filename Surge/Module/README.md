@@ -7,7 +7,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | Module | Version | Subscription |
 |---|---|---|
 | Amap AD Blacklist | 1.1.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AmapADBlacklist.sgmodule) |
-| App Start Up AD Blacklist | 2.3.6 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
+| App Start Up AD Blacklist | 2.3.7 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/AppStartUpADBlacklist.sgmodule) |
 | Bilibili AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/BilibiliADBlacklist.sgmodule) |
 | CaiYun AD Blacklist | 2.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CaiYunADBlacklist.sgmodule) |
 | Ctrip AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/CtripADBlacklist.sgmodule) |
@@ -18,7 +18,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | Facebook AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FacebookADBlacklist.sgmodule) |
 | Fliggy AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/FliggyADBlacklist.sgmodule) |
 | General AD Blacklist | 1.1.8 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/GeneralADBlacklist.sgmodule) |
-| JD AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/JDADBlacklist.sgmodule) |
+| JD AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/JDADBlacklist.sgmodule) |
 | Meituan AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/MeituanADBlacklist.sgmodule) |
 | QQ Music AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/QQMusicADBlacklist.sgmodule) |
 | Spotify AD Blacklist | 3.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/SpotifyADBlacklist.sgmodule) |

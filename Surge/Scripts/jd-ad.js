@@ -16,7 +16,24 @@ function transform(url,body){
   function filter(o,k,fn){if(!obj(o)||!Array.isArray(o[k]))return;const a=o[k].filter(v=>!fn(v));if(a.length!==o[k].length){o[k]=a;changed=true;}}
   const id=r[0];
   if(id.startsWith('start')){
-   if(Array.isArray(x.images))for(const group of x.images)if(Array.isArray(group))for(const image of group)zero(image,'showTimes');
+   function dateValue(s){
+    if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(s))return null;
+    const normalized=s.replace(' ','T')+'Z',v=Date.parse(normalized);
+    if(!Number.isFinite(v)||new Date(v).toISOString().slice(0,19)!==normalized.slice(0,19))return null;
+    return v;
+   }
+   function expire(image){
+    if(!obj(image))return;
+    zero(image,'showTimes');
+    const begin=dateValue(image.onlineTime),end=dateValue(image.referralsTime);
+    if(begin!==null&&end!==null&&begin<=end&&(image.onlineTime!=='2000-01-01 00:00:00'||image.referralsTime!=='2000-01-02 00:00:00')){
+     image.onlineTime='2000-01-01 00:00:00';image.referralsTime='2000-01-02 00:00:00';changed=true;
+    }
+   }
+   if(Array.isArray(x.images))for(const group of x.images){
+    if(Array.isArray(group))for(const image of group)expire(image);
+    else expire(group);
+   }
    zero(x,'showTimesDaily');
   }else if(id==='welcomeHome'){
    filter(x,'floorList',v=>['bottomXview','float','photoCeiling','tabBarAtmosphere'].includes(v?.type));
