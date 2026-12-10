@@ -1,6 +1,6 @@
 #!name=General AD Blacklist
-#!desc=V1.1.5 - General ad networks, reviewed app ads and hardened Adblock4limbo web filtering. | Shared advertising and web filtering
-#!version=1.1.5
+#!desc=V1.1.6 - General ad networks, reviewed app ads and hardened Adblock4limbo web filtering. | Shared advertising and web filtering
+#!version=1.1.6
 #!category=Advertising
 #!homepage=https://github.com/master-zen/Net-Link
 #!author=Net-Link; Adblock4limbo by limbopro
@@ -11,7 +11,7 @@ DOMAIN,adsmind.gdtimg.com,REJECT,extended-matching,pre-matching
 DOMAIN,lives.l.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,news.l.qq.com,REJECT,extended-matching,pre-matching
 DOMAIN,pgdt.gtimg.cn,REJECT,extended-matching,pre-matching
-RULE-SET,https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Rules/AdblockSet.list,REJECT
+RULE-SET,https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Rules/AdblockSet.list,REJECT,no-resolve
 
 [URL Rewrite]
 ^https?://ad\.xiaotucc\.com/advert(?:\?[^#]*)?$ _ reject
