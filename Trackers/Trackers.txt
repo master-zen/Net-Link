@@ -3156,7 +3156,6 @@ http://wg.mortis.me:6969/announce
 http://widemus.de:6969/announce
 http://wtorrent.manalejandro.com:443/announce
 http://www.all4nothin.net/announce
-http://www.all4nothin.net:80/announce.php
 http://www.ansktracker.net/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
 http://www.bit-hdtv.com:2710/announce
