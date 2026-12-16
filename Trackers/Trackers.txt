@@ -1241,6 +1241,7 @@ udp://t.zerg.pw:6969/announce
 udp://t1.chfs.ch:6969/announce
 udp://t1.itrus.su:1212/announce
 udp://t1.pow7.com:6969/announce
+udp://t1.torrentstream.org:2710/announce
 udp://t2.itrus.su:1212/announce
 udp://t2.leech.ie:1337/announce
 udp://t2.pow7.com:6969/announce
@@ -1458,6 +1459,7 @@ udp://tracker.open-internet.nl:6969/announce
 udp://tracker.openbittorrent.com:6969/announce
 udp://tracker.openbittorrent.com:80/announce
 udp://tracker.openbtba.com:6969/announce
+udp://tracker.openface.co:6969/announce
 udp://tracker.opentorrent.top:6969/announce
 udp://tracker.opentrackr.com:1337/announce
 udp://tracker.opentrackr.com:6969/announce
@@ -2776,7 +2778,6 @@ http://retracker.telecom.by/announce
 http://retracker.x2k.ru/announce
 http://retracker.xxtor.com/announce
 http://retracker01-msk-virt.corbina.net/announce
-http://retracker01-msk-virt.corbina.net:80/announce
 http://rfc5746.mywaifu.best:6969/announce
 http://rotracker.ohys.net/announce
 http://rstracker.ohys.net/announce
@@ -3090,7 +3091,6 @@ http://tracker.xfapi.top:9999/announce
 http://tracker.xfsub.com:6868/announce
 http://tracker.xiaoduola.xyz:6969/announce
 http://tracker.xn--djrq4gl4hvoi.top/announce
-http://tracker.xn--djrq4gl4hvoi.top:80/announce
 http://tracker.ygg.okade.pro:1337/announce
 http://tracker.ygsub.com:6969/announce
 http://tracker.ykat.xyz:6969/announce
@@ -3155,6 +3155,7 @@ http://wg.mortis.me:6969/announce
 http://widemus.de:6969/announce
 http://wtorrent.manalejandro.com:443/announce
 http://www.all4nothin.net/announce
+http://www.all4nothin.net:80/announce.php
 http://www.ansktracker.net/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
 http://www.bit-hdtv.com:2710/announce
@@ -3295,6 +3296,7 @@ https://docker-tracker-production.up.railway.app/announce
 https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).udp:/open.stealth.si:80/announce
 https://edge-team.cc/announce
 https://edgev.duckdns.org/announce
+https://edgev.duckdns.org:443/announce
 https://evening-badlands-6215.herokuapp.com/announce
 https://explodie.org:6969/announce
 https://fbiagent.cyou/announce
@@ -3401,12 +3403,10 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
-https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
 https://tr.burnabyhighstar.com/announce
-https://tr.burnabyhighstar.com:443/announce
 https://tr.doogh.club/announce
 https://tr.fuckbitcoin.xyz/announce
 https://tr.highstar.shop/announce

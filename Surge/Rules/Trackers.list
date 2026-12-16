@@ -632,6 +632,7 @@ DOMAIN,t1.itrus.su
 DOMAIN,t1.leech.ie
 DOMAIN,t1.pow7.com
 DOMAIN,t1.tokhmi.xyz
+DOMAIN,t1.torrentstream.org
 DOMAIN,t2.itrus.su
 DOMAIN,t2.leech.ie
 DOMAIN,t2.pow7.com
@@ -1041,6 +1042,7 @@ DOMAIN,tracker.openbittorrent.com
 DOMAIN,tracker.openbittorrrent.com
 DOMAIN,tracker.openbtba.com
 DOMAIN,tracker.opendev.cloud
+DOMAIN,tracker.openface.co
 DOMAIN,tracker.opentorrent.top
 DOMAIN,tracker.opentracker.se
 DOMAIN,tracker.opentrackr.com
