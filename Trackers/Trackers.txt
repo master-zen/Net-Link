@@ -74,6 +74,7 @@ udp://135.125.106.92:6969/announce
 udp://135.125.198.235:1984/announce
 udp://135.125.202.143:6969/announce
 udp://135.125.236.64:6969/announce
+udp://135.126.26.82:6969/announce
 udp://135.181.197.114:1337/announce
 udp://138.124.183.78:6969/announce
 udp://138.186.10.167:1337/announce
@@ -227,6 +228,7 @@ udp://178.33.73.26:2710/announce
 udp://179.118.129.138:6969/announce
 udp://179.118.129.194:6969/announce
 udp://179.118.132.77:6969/announce
+udp://179.118.133.24:6969/announce
 udp://179.146.54.147:6969/announce
 udp://179.146.54.238:6969/announce
 udp://179.175.247.60:6969/announce
@@ -343,6 +345,7 @@ udp://189.79.13.198:6969/announce
 udp://190.146.242.81:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
+udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
 udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
@@ -373,6 +376,7 @@ udp://193.148.251.93:6969/announce
 udp://193.164.155.221:6969/announce
 udp://193.177.162.187:6969/announce
 udp://193.187.90.12:6969/announce
+udp://193.218.118.90:1337/announce
 udp://193.233.161.213:6969/announce
 udp://193.34.92.5:80/announce
 udp://193.37.214.12:6969/announce
@@ -805,6 +809,7 @@ udp://84.54.51.78:6969/announce
 udp://85.121.148.217:2710/announce
 udp://85.121.5.80:6969/announce
 udp://85.159.231.214:1212/announce
+udp://85.17.12.232:6969/announce
 udp://85.17.19.180:80/announce
 udp://85.17.55.112:6969/announce
 udp://85.239.33.28:6969/announce
@@ -820,6 +825,7 @@ udp://88.99.2.212:6969/announce
 udp://89.110.76.229:6969/announce
 udp://89.117.57.95:1337/announce
 udp://89.127.235.120:6969/announce
+udp://89.149.242.167:6969/announce
 udp://89.234.156.205:451/announce
 udp://89.234.156.205:80/announce
 udp://89.36.216.8:6969/announce
@@ -1773,6 +1779,7 @@ http://123.245.62.21:6969/announce
 http://123.245.62.37:6969/announce
 http://123.245.62.39:6969/announce
 http://123.245.62.3:6969/announce
+http://123.245.62.40:6969/announce
 http://123.245.62.41:6969/announce
 http://123.245.62.47:6969/announce
 http://123.245.62.50:6969/announce
@@ -1955,6 +1962,7 @@ http://179.118.129.138:6969/announce
 http://179.118.129.194:6969/announce
 http://179.118.132.77:6969/announce
 http://179.118.133.224:6969/announce
+http://179.118.133.24:6969/announce
 http://179.146.54.147:6969/announce
 http://179.146.54.238:6969/announce
 http://179.175.247.60:6969/announce
@@ -2076,6 +2084,7 @@ http://189.79.13.111:6969/announce
 http://189.79.13.198:6969/announce
 http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
+http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
 http://190.22.59.205:1337/announce
 http://191.23.121.129:6969/announce
@@ -2467,6 +2476,7 @@ http://83.6.233.63:6969/announce
 http://83.6.234.75:6969/announce
 http://83.6.237.118:6969/announce
 http://85.121.5.80:6969/announce
+http://85.17.12.232:6969/announce
 http://85.17.19.180/announce
 http://87.110.238.140:6969/announce
 http://87.248.186.252:8080/announce
@@ -3402,10 +3412,12 @@ https://tr.aag.moe/announce
 https://tr.abiir.top/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga/announce
+https://tr.abir.ga:443/announce
 https://tr.abirxo.cf/announce
 https://tr.bangumi.moe:6969/announce
 https://tr.bangumi.moe:9696/announce
 https://tr.burnabyhighstar.com/announce
+https://tr.burnabyhighstar.com:443/announce
 https://tr.doogh.club/announce
 https://tr.fuckbitcoin.xyz/announce
 https://tr.highstar.shop/announce
