@@ -347,6 +347,7 @@ udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
 udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
+udp://190.22.56.137:1337/announce
 udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
 udp://191.23.121.129:6969/announce
@@ -2086,6 +2087,7 @@ http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
 http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
+http://190.22.56.137:1337/announce
 http://190.22.59.205:1337/announce
 http://191.23.121.129:6969/announce
 http://191.23.62.111:6969/announce
@@ -3102,6 +3104,7 @@ http://tracker.xfapi.top:9999/announce
 http://tracker.xfsub.com:6868/announce
 http://tracker.xiaoduola.xyz:6969/announce
 http://tracker.xn--djrq4gl4hvoi.top/announce
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
 http://tracker.ygg.okade.pro:1337/announce
 http://tracker.ygsub.com:6969/announce
 http://tracker.ykat.xyz:6969/announce
@@ -3306,6 +3309,7 @@ https://docker-tracker-production.up.railway.app/announce
 https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).udp:/open.stealth.si:80/announce
 https://edge-team.cc/announce
 https://edgev.duckdns.org/announce
+https://edgev.duckdns.org:443/announce
 https://evening-badlands-6215.herokuapp.com/announce
 https://explodie.org:6969/announce
 https://fbiagent.cyou/announce
@@ -3540,7 +3544,6 @@ https://tracker.lenition.de/announce
 https://tracker.lilithraws.cf/announce
 https://tracker.lilithraws.org/announce
 https://tracker.linvk.com/announce
-https://tracker.linvk.com:443/announce
 https://tracker.logirl.moe/announce
 https://tracker.loli.co.nz/announce
 https://tracker.loligirl.cn/announce
