@@ -21,7 +21,7 @@ Use the stable main-branch raw URLs. Configure MITM only when required by a modu
 | JD AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/JDADBlacklist.sgmodule) |
 | Meituan AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/MeituanADBlacklist.sgmodule) |
 | QQ Music AD Blacklist | 1.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/QQMusicADBlacklist.sgmodule) |
-| Spotify AD Blacklist | 3.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/SpotifyADBlacklist.sgmodule) |
+| Spotify AD Blacklist | 3.0.4 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/SpotifyADBlacklist.sgmodule) |
 | Taobao AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/TaobaoADBlacklist.sgmodule) |
 | Tencent Video AD Blacklist | 1.2.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/TencentVideoADBlacklist.sgmodule) |
 | Twitter AD Blacklist | 1.0.3 | [Raw](https://raw.githubusercontent.com/master-zen/Net-Link/main/Surge/Module/TwitterADBlacklist.sgmodule) |

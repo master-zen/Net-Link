@@ -1,0 +1,3 @@
+devchristian1337/loon-plugins, revision a9d979200ba633cadc79d193aef6f37d67cece96
+Scripts/Spotify: spot-proto-ev3.js, spot-NoHomeAd.js, spot-NoScrollAd.js, spot-NoSearchAd.js
+Modified to suppress logs, check response status and handle repeated sponsored fields.

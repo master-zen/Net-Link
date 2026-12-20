@@ -30,7 +30,7 @@
 
 
 
-const JS_URL = "https://cdn.jsdelivr.net/gh/master-zen/Net-Link@main/Surge/Scripts/Adblock4limbo.user.js?v=6f529d2f598a";
+const JS_URL = "https://cdn.jsdelivr.net/gh/master-zen/Net-Link@main/Surge/Scripts/Adblock4limbo.user.js?v=6f4efb4c81ec";
 
 
 // const TITLE_INJECTION_BASE = `<link rel="stylesheet" href="${CSS_URL}" type="text/css" />
@@ -123,7 +123,7 @@ function main() {
                 
                 body = body.toString('utf8');
             } catch (e) {
-                console.log("Failed to decode body");
+                (()=>{})("Failed to decode body");
                 $done({});
                 return;
             }
@@ -196,7 +196,7 @@ function main() {
         $done({ body: newBody });
 
     } catch (error) {
-        console.log(`Adblock4limbo Error: ${error.message}`);
+        (()=>{})(`Adblock4limbo Error: ${error.message}`);
         $done({});
     }
 }
