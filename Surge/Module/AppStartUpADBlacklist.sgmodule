@@ -1,6 +1,6 @@
 #!name=App Start Up AD Blacklist
-#!desc=V2.3.7 - App opening-screen ads and dedicated preload only. Reviewed endpoints; no general ad or tracking interception. | Opening-screen only
-#!version=2.3.7
+#!desc=V2.3.8 - App opening-screen ads and dedicated preload only. Reviewed endpoints; no general ad or tracking interception. | Opening-screen only
+#!version=2.3.8
 
 
 [URL Rewrite]
@@ -20,36 +20,36 @@
 ^https?://sso\.ifanr\.com/jiong/IOS/appso/splash/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://mime\.baidu\.com/v5/start_screen_ads/list(?:\?[^#]*)?$ _ reject
 ^https?://channel\.beitaichufang\.com/channel/api/v[0-9]+/promote/ios/start/page(?:\?[^#]*)?$ _ reject
-^https?://www\.bodivis\.com\.cn/app/splashAdvertise(?:\?[^#]*)?$ _ reject
+^https?://www\.bodivis\.com\.cn/app/splashAdvertise/?(?:\?[^#]*)?$ _ reject
 ^https?://m\.caijing\.com\.cn/startup_ad_ios\.html(?:\?[^#]*)?$ _ reject
 ^https?://app\.10099\.com\.cn/contact-web/api/version/getFlashScreenPage(?:\?[^#]*)?$ _ reject
-^https?://gw\.csdn\.net/cms-app/v[0-9]+/home_page/open_advertisement(?:\?[^#]*)?$ _ reject
-^https?://app-gw\.csdn\.net/cms-app/v[0-9]+/home_page/open_advertisement(?:\?[^#]*)?$ _ reject
+^https?://gw\.csdn\.net/cms-app/v[0-9]+/home_page/open_advertisement/?(?:\?[^#]*)?$ _ reject
+^https?://app-gw\.csdn\.net/cms-app/v[0-9]+/home_page/open_advertisement/?(?:\?[^#]*)?$ _ reject
 ^https?://imagepc\.ctaiot\.com/dlabel/0/startpage(?:\?[^#]*)?$ _ reject
-^https?://daoyu\.sdo\.com/api/userCommon/getAppStartAd(?:\?[^#]*)?$ _ reject
-^https?://mapi\.dianping\.com/mapi/operating/loadsplashconfig(?:\?[^#]*)?$ _ reject
+^https?://daoyu\.sdo\.com/api/userCommon/getAppStartAd/?(?:\?[^#]*)?$ _ reject
+^https?://mapi\.dianping\.com/mapi/operating/loadsplashconfig/?(?:\?[^#]*)?$ _ reject
 ^https?://dudian-oss\.oss-cn-shenzhen\.aliyuncs\.com/dlabel/1/startpage(?:\?[^#]*)?$ _ reject
 ^https?://pic\.edaijia\.cn/adsplash/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://api\.fengshows\.com/api/launchAD(?:\?[^#]*)?$ _ reject
 ^https?://zone\.guiderank-app\.com/guiderank-web/app/ad/listLaunchADByCity\.do(?:\?[^#]*)?$ _ reject
 ^https?://api-mifit-cn2\.huami\.com/discovery/mi/cards/startpage_ad(?:\?[^#]*)?$ _ reject
-^https?://api\.internetofcity\.cn/api/resource/anon/popups/getSplashList(?:\?[^#]*)?$ _ reject
+^https?://api\.internetofcity\.cn/api/resource/anon/popups/getSplashList/?(?:\?[^#]*)?$ _ reject
 ^https?://switch\.jumpvg\.com/jump/getlaunchad(?:\?[^#]*)?$ _ reject
-^https?://gw\.kaola\.com/gw/dgmobile/newOpenAd(?:\?[^#]*)?$ _ reject
+^https?://gw\.kaola\.com/gw/dgmobile/newOpenAd/?(?:\?[^#]*)?$ _ reject
 ^https?://api\.laifeng\.com/v[0-9]+/start/ads(?:\?[^#]*)?$ _ reject
-^https?://api\.club\.lenovo\.cn/common/open_ad(?:\?[^#]*)?$ _ reject
+^https?://api\.club\.lenovo\.cn/common/open_ad/?(?:\?[^#]*)?$ _ reject
 ^https?://mangaapi\.manhuaren\.com/v[0-9]+/public/getStartPageAds(?:\?[^#]*)?$ _ reject
-^https?://api\.mcd\.cn/bff/portal/home/splash(?:\?[^#]*)?$ _ reject
+^https?://api\.mcd\.cn/bff/portal/home/splash/?(?:\?[^#]*)?$ _ reject
 ^https?://mea\.meitudata\.com/kaiping/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://mea\.meitudata\.com/kaiping(?:\?[^#]*)?$ _ reject
 ^https?://grpc\.moegirl\.org\.cn/moegirl\.moepad\.MoepadService/GetLaunchAdPage(?:\?[^#]*)?$ _ reject
-^https?://capi\.mwee\.cn/app-api/V[0-9]+/app/getstartad(?:\?[^#]*)?$ _ reject
-^https?://api\.pinduoduo\.com/api/cappuccino/splash(?:\?[^#]*)?$ _ reject
+^https?://capi\.mwee\.cn/app-api/V[0-9]+/app/getstartad/?(?:\?[^#]*)?$ _ reject
+^https?://api\.pinduoduo\.com/api/cappuccino/splash/?(?:\?[^#]*)?$ _ reject
 ^https?://notch\.qdaily\.com/api/v[0-9]+/boot_ad(?:\?[^#]*)?$ _ reject
 ^https?://app3\.qdaily\.com/app3/boot_advertisements\.json(?:\?[^#]*)?$ _ reject
-^https?://mage\.if\.qidian\.com/argus/api/v[0-9]+/client/getsplashscreen(?:\?[^#]*)?$ _ reject
-^https?://magev6\.if\.qidian\.com/argus/api/v[0-9]+/client/getsplashscreen(?:\?[^#]*)?$ _ reject
-^https?://qt\.qq\.com/lua/mengyou/get_splash_screen_info(?:\?[^#]*)?$ _ reject
+^https?://mage\.if\.qidian\.com/argus/api/v[0-9]+/client/getsplashscreen/?(?:\?[^#]*)?$ _ reject
+^https?://magev6\.if\.qidian\.com/argus/api/v[0-9]+/client/getsplashscreen/?(?:\?[^#]*)?$ _ reject
+^https?://qt\.qq\.com/lua/mengyou/get_splash_screen_info/?(?:\?[^#]*)?$ _ reject
 ^https?://4gimg\.map\.qq\.com/mwaSplash/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://y\.gtimg\.cn/music/common/upload/t_splash_info/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://client\.qunar\.com/pitcher-proxy\?(?:[^#&]*&)*qrt=p_splashAd(?:&[^#]*)?$ _ reject
@@ -57,17 +57,17 @@
 ^https?://api\.szy\.cn/appOpenServer/ad(?:\?[^#]*)?$ _ reject
 ^https?://acs\.m\.taobao\.com/gw/mtop\.film\.mtopadvertiseapi\.queryloadingbanner/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://cloud\.189\.cn/include/splash/[^?#]*(?:\?[^#]*)?$ _ reject
-^https?://c\.tieba\.baidu\.com/c/f/ad/getSplashAd(?:\?[^#]*)?$ _ reject
-^https?://tiebac\.baidu\.com/c/f/ad/getSplashAd(?:\?[^#]*)?$ _ reject
+^https?://c\.tieba\.baidu\.com/c/f/ad/getSplashAd/?(?:\?[^#]*)?$ _ reject
+^https?://tiebac\.baidu\.com/c/f/ad/getSplashAd/?(?:\?[^#]*)?$ _ reject
 ^https?://client\.tujia\.com/bnbapp-node/app/portal/getStartPictureAdvertising(?:\?[^#]*)?$ _ reject
 ^https?://m\.tuniu\.com/api/operation/splash/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://startup\.umetrip\.com/gateway/api/umetrip/native(?:\?[^#]*)?$ _ reject
 ^https?://open3\.vistastory\.com/v[0-9]+/api/index/loading_ad(?:\?[^#]*)?$ _ reject
-^https?://api\.waitwaitpay\.com//api/splash(?:\?[^#]*)?$ _ reject
+^https?://api\.waitwaitpay\.com//api/splash/?(?:\?[^#]*)?$ _ reject
 ^https?://weibointl\.api\.weibo\.cn/portal\.php\?(?:[^#&]*&)*a=get_coopen_ads(?:&[^#]*)?$ _ reject
 ^https?://thor\.weidian\.com/ares/home\.splash/[^?#]*(?:\?[^#]*)?$ _ reject
 ^https?://app\.xinpianchang\.com/open_screen(?:\?[^#]*)?$ _ reject
-^https?://api\.yangkeduo\.com/api/cappuccino/splash(?:\?[^#]*)?$ _ reject
+^https?://api\.yangkeduo\.com/api/cappuccino/splash/?(?:\?[^#]*)?$ _ reject
 ^https?://gongdu\.youshu\.cc/m/open_screen/list_by_udid(?:\?[^#]*)?$ _ reject
 ^https?://api\.zcool\.com\.cn/v[0-9]+\.[0-9]+\.[0-9]+/common/open-screen(?:\?[^#]*)?$ _ reject
 ^https?://api-mifit-cn2\.zepp\.com/discovery/mi/cards/startpage_ad(?:\?[^#]*)?$ _ reject
